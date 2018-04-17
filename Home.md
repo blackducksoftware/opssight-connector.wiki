@@ -2,6 +2,7 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 # Contents
 **Getting Started**
+
 1. [Setting up the hub for opsight](installhttps://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide)
 
 2. [Installing the Opssight Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide)
