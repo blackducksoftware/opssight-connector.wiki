@@ -11,13 +11,13 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 **Basic Administration**
 
-4. [Configuration and Performance tuning](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
+4. [Configuration](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
 
-5. [Understanding the core components of Opssight](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
+5. [BOM](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
 
-6. (Custom image sources)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-Image-facade]
+6. (Image Sources)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-Image-facade]
 
-7. (Metrics, Troubleshooting)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide]
+7. (Metrics)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide]
 
 **About**
 
