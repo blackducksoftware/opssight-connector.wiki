@@ -27,16 +27,3 @@ The opssight-scanner container is basically a wrapper around the Black Duck scan
 ImageFacade is responsible for getting access to images as .tar files, and making them available to the scanner container.  It does this by using the local docker daemon to export images, and saves them to a shared mount that the scanner is also able to access.  
 
 Because the stock ImageFacade requires access to the node's Docker daemon, it requires privileged access.  However, if allowing containers privileged access is not desired or not permitted, the stock ImageFacade may be easily replaced by an alternate implementation which does not require privileged access, without affecting the rest of the OpsSight solution.
-
-# How to set up
-
-OpsSight depends on there already being:
-
- - a Kubernetes or OpenShift cluster, and a correctly-configured `kubectl` or `oc` client (respectively) which is able to talk to the cluster
- - a performant Black Duck Hub instance, which is 
-
-# How to use metrics
-
-Each OpsSight container publishes Prometheus metrics from an HTTP endpoint `/metrics`.  The OpsSight installer can be used to deploy an additional container, a Prometheus master which scrapes metrics from each OpsSight container.  This also provides a simplistic, default UI.  However, advanced users may desire a metrics UI with preset dashboards.  This can be easily layered on top of the prometheus master using a solution such as Grafana.
-
-The OpsSight metrics provide a very information-dense view of what is happening in the cluster, in the hub, and in OpsSight.
