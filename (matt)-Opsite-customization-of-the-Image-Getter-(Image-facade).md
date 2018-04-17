@@ -1,2 +1,0 @@
-The opsite image-getter, also referred to as the image-facade, abstracts the acquisition of a container's contents from the process of scanning that container, such that this implementation can easily be replaced by another component which suits your organizations needs.
-
