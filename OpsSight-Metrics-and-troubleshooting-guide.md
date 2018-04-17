@@ -23,11 +23,11 @@ Visiting this URL in your browser will load a barebones, default Prometheus UI.
 
 Metrics are a great help in finding and triaging issues.
 
-Here's a really useful metric -- pull it up in the Prometheus UI.  It will tell you whether anything is getting processed, and whether there are errors (and if so, where).
+Here's a really useful metric -- try pulling it up in the Prometheus UI using `perceptor_core_status_gauge`.  It will tell you whether anything is getting processed, and whether there are errors (and if so, where).
 
 ![perceptor core](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/perceptor_core.png) 
 
 Also check for metrics whose names include `http` and `error` -- these can give a good idea of problem areas.
 
-[The perceptor_core_http_hub_requests metric](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/hub_errors.png) shows whether or not the OpsSight-Core is able to talk to the hub.  As you can see in the image, at some point, the number of HTTP errors between the core and the Hub rapidly increases.  Later, the number levels off as connectivity between the core and the Hub is restored.
+![hub errors](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/hub_errors.png)The perceptor_core_http_hub_requests metric shows whether or not the OpsSight-Core is able to talk to the hub.  As you can see in the image, at some point, the number of HTTP errors between the core and the Hub rapidly increases.  Later, the number levels off as connectivity between the core and the Hub is restored.
 
