@@ -26,23 +26,30 @@ Changing these settings is only for advanced users, consult with blackduck suppo
 **Knobs**
 
 _**CPU usage**_
+
 Each container in a pod can specify the amount of CPU it requests on a node. The scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicore. While initializing the container, in case of any issue related to CPU usage, modify the default CPU parameter of _viper-input_ config-map in _blackduck-opssight_ project. In the next restart, the containers will automatically get fixed.
 
 _**Memory usage**_
+
 Each container in a pod can specify the amount of memory it requests on a node. The default Memory request is 1.3G. While initializing the container, in case of any issue related to memory usage, modify the default memory parameter of _viper-input_ config map in _blackduck-opssight_ project. In the next restart, the containers will automatically get fixed. 
 
 _**Log Level**_
+
 The default Log level is "info". In order to better understand the workflow or to debug the issue, change the Log level to "debug" in all config maps and restart all pods. 
 
 _**Hub Client Timeout of opssight-core container**_
+
 The default Hub client timeout to talk with the Hub API is "120 seconds". In case of any errors related to client timeout in opssight-core container, increase the Hub client timeout of _perceptor-config_ config map in _blackduck-opssight_ project and delete the _opssight-core_ pod. Sometimes this issue may occur due to the starvation of Postgres database, restart the webapp could fix this issue.
 
 _**Hub Client Timeout of opssight-scanner container**_
+
 The default Hub client timeout to download the scan client is "120 seconds". In case of any errors related to client timeout in _opssight-scanner_ container then increase the Hub client timeout of _perceptor-scanner-config_ config map in _blackduck-opssight_ project and delete the _opssight-scanner_ pod.
 
 _**Concurrent scan limit**_
+
 The default concurrent scan limit is "7". In case of any slow Hub or more scans are in error state in Black Duck Hub, reduce the number of concurrent scan in _viper-config_ config map to ensure the scans are completing successfully.
 
 _**OpenShift Internal Docker Registry**_
+
 The opssight-image-getter can able to pull any images that are not restricted. It will also use the list of internal registries that are defined in this parameter to pull the images. 
 _Note:_ It will use Docker username as _admin_ and password as _perceptor-scanner-sa_ service account secret.
