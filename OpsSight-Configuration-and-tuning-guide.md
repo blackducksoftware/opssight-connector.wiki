@@ -51,5 +51,5 @@ The default concurrent scan limit is "7". In case of any slow Hub or more scans 
 
 _**OpenShift Internal Docker Registry**_
 
-The opssight-image-getter can able to pull any images that are not restricted. It will also use the list of internal registries that are defined in this parameter to pull the images. 
-_Note:_ It will use Docker username as _admin_ and password as _perceptor-scanner-sa_ service account secret.
+The opssight-image-getter (privileged container) can able to pull any images that are not restricted. It will also able to pull the images that are listed in this internal registry parameter. 
+_Note:_ It will use Docker username as _admin_ and password as _perceptor-scanner-sa_ service account secret. 
