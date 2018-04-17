@@ -11,13 +11,15 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 **Basic Administration**
 
-4. [Configuration](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
+4. [The core components of Opssight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
 
-5. [Image Sources](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images)
+5. [Configuration of Opssight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
 
-6. [BOM](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
+**Building your own distributed scanning platform on top of opsight**
 
-7. [Metrics](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide)
+6. [Image Sources for Opssight and how to modify them](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images)
+
+7. [Using Metrics for alerts, troubleshooting, and throughput analysis](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide)
 
 **About**
 
