@@ -11,9 +11,10 @@ Although these will largely be correct for most users, for the specific document
 
 If you're interested in learning more about the OpsSight Connector, getting a demo, or purchasing support for it, please contact us! 
 
- - ngoldman@synopsys.com
- - jbeakley@synopsys.com
- - jvyas@synopsys.com
+- ngoldman@synopsys.com, jbeakley@synopsys.com
+ 
+If you're interested in engineering/architecutre/deployment questions or concerns, you can contact: 
+- jvyas@synopsys.com, rrati@synopsys.com, rpacheco@synopsys.com
 
 # Collaboration
 
