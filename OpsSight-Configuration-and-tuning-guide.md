@@ -49,7 +49,7 @@ _**Concurrent scan limit**_
 
 The default concurrent scan limit is "7". 
 * In case of any slow Hub or more scans are in error state in Black Duck Hub, reduce the number of concurrent scan in _viper-config_ config map to ensure the scans are completing successfully. 
-* In case of high performance Black Duck Hub (Hub with at least 4 scanners, 4 jobrunners, 32GB of memory (4 cores) for the webapp, 10GB of memory (2 or more cores) for Postgres), increase the number of concurrent scan in _viper-config_ config map to see the highly performing OpsSight solution
+* In case of highly performing Black Duck Hub (Hub with at least 4 scanners, 4 jobrunners, 32GB of memory (4 cores) for the webapp, 10GB of memory (2 or more cores) for Postgres), increase the number of concurrent scan in _viper-config_ config map to see the highly performing OpsSight solution
 
 _**OpenShift Internal Docker Registry**_
 
