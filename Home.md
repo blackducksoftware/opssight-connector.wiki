@@ -17,7 +17,9 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 **Advanced Administration**
 
-6. (Extending: Custom image sources) [https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-Image-facade]
+
+6. (Extending: Custom image sources)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-Image-facade]
+
 
 7. (Tuning your configuration and troubleshooting)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide]
 
