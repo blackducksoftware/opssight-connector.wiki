@@ -13,9 +13,9 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 4. [Configuration](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
 
-5. [BOM](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
+5. (Image Sources)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-Image-facade]
 
-6. (Image Sources)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-Image-facade]
+6. [BOM](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
 
 7. (Metrics)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide]
 
