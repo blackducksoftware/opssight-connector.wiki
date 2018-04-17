@@ -3,25 +3,24 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 # Contents
 
 **Getting Started**
+1. (Setting up the hub for opsight)[installhttps://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide]
 
-1. https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide
+2. (Installing the Opssight Cloud Native components)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide]
 
-2. https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide
-
-3. https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Post-Installation-Guide
+3. (Verifying your installation, and basic administration)[https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Post-Installation-Guide]
 
 **Basic Administration**
 
-4. https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide
+4. (Configuration and Performance tuning)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide]
 
-5. https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions
+5. (Understanding the core components of Opssight)[https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions]
 
 **Advanced Administration**
 
-6. https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-(Image-facade)
+6. (Extending: Custom image sources, removing the need for the stock Image getter)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-the-Image-Getter-(Image-facade)]
 
-7. https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide
+7. (Tuning your configuration and troubleshooting)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide]
 
 **About**
 
-8. https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-About
+8. (Get involved with the creators)[https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-About]
