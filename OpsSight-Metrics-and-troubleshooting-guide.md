@@ -21,7 +21,11 @@ Visiting this URL in your browser will load a barebones, default Prometheus UI.
 
 # Troubleshooting
 
-[`perceptor_core_status_gauge`](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/perceptor_core.png) ![perceptor core](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/perceptor_core.png) is a really useful metric -- pull it up in the Prometheus UI.  It will tell you whether anything is getting processed, and whether there are errors (and if so, where).
+Metrics are a great help in finding and triaging issues.
+
+Here's a really useful metric -- pull it up in the Prometheus UI.  It will tell you whether anything is getting processed, and whether there are errors (and if so, where).
+
+![perceptor core](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/perceptor_core.png) 
 
 Also check for metrics whose names include `http` and `error` -- these can give a good idea of problem areas.
 
