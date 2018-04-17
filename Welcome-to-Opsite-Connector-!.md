@@ -15,7 +15,7 @@ If you're interested in learning more about the OpsSight Connector, getting a de
 
 # Collaboration
 
-If you're interested in open source collaboration, checkout https://github.com/blackducksoftware/perceptor, and file an issue introducing yourself, and where you'd like to get involved.
+If you're interested in open source collaboration, check out https://github.com/blackducksoftware/perceptor, and file an issue introducing yourself, and where you'd like to get involved.
 
 # What about ose-scanner?
 
