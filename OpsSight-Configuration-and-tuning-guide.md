@@ -35,15 +35,18 @@ By default, a container is able to consume as much memory on the node as possibl
 
 _**Log Level**_
 
-The default Log level is _'info'_. In order to better understand the workflow or to debug the issue, change the Log level to _'debug'_ in all config maps and restart all pods. 
+The default Log level is _'info'_. 
+In order to better understand the workflow or to debug the issue, change the Log level to _'debug'_ in all config maps and restart all pods. 
 
 _**Hub Client Timeout of opssight-core container**_
 
-The default Hub client timeout to talk with the Hub API is _'120 seconds'_. If the Black Duck Hub is in different data center, there is a scenario where each connection might take more time to retrieve the response or sometimes the client timeout issue may occur due to the starvation of Postgres database, restart the _'webapp'_ container in Black Duck Hub could fix this issue. In case of any errors related to client timeout in _'opssight-core'_ container log, then increase the Hub client timeout of _'perceptor-config'_ config map in _'blackduck-opssight'_ project and delete the _'opssight-core'_ pod.
+The default Hub client timeout to talk with the Hub API is _'120 seconds'_. 
+If the Black Duck Hub is in different data center, there is a scenario where each connection might take more time to retrieve the response or sometimes the client timeout issue may occur due to the starvation of Postgres database, restart the _'webapp'_ container in Black Duck Hub could fix this issue. In case of any errors related to client timeout in _'opssight-core'_ container log, then increase the Hub client timeout of _'perceptor-config'_ config map in _'blackduck-opssight'_ project and delete the _'opssight-core'_ pod.
 
 _**Hub Client Timeout of opssight-scanner container**_
 
-The default Hub client timeout to download the scan client is _'120 seconds'_.  If the Black Duck Hub is in different data center, there is a scenario where each connection might take more time to download the scan client. In case of any errors related to client timeout in _'opssight-scanner'_ container log, then increase the Hub client timeout of _'perceptor-scanner-config'_ config map in _'blackduck-opssight'_ project and delete the _'opssight-scanner'_ pod.
+The default Hub client timeout to download the scan client is _'120 seconds'_.  
+If the Black Duck Hub is in different data center, there is a scenario where each connection might take more time to download the scan client. In case of any errors related to client timeout in _'opssight-scanner'_ container log, then increase the Hub client timeout of _'perceptor-scanner-config'_ config map in _'blackduck-opssight'_ project and delete the _'opssight-scanner'_ pod.
 
 _**Concurrent scan limit**_
 
