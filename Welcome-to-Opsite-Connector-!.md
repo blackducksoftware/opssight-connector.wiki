@@ -7,7 +7,11 @@ This wiki is the home of our open technical documentation for the master branch.
 This document is managed by Synopsys (Blackduck).
 Although these will largely be correct for most users, for the specific documentation for your product, make sure and contact blackduck software directly.
 
-If you're interested in learning more about the OpsSight Connector, getting a demo, or purchasing support for it, please contact us! ngoldman@synopsys.com, jbeakley@synopsys.com, or jvyas@synopsys.com.
+If you're interested in learning more about the OpsSight Connector, getting a demo, or purchasing support for it, please contact us! 
+
+ - ngoldman@synopsys.com
+ - jbeakley@synopsys.com
+ - jvyas@synopsys.com
 
 # Collaboration
 
