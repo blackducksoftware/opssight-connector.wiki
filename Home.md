@@ -1,6 +1,4 @@
-Welcome to the opssight-connector wiki!
-
-OpsSight Connector is a cloud-native, operations oriented product for blackduck-hub users.  This wiki site maintains the technical details of the Opssight Connector as it exists in this repository, in its current state.  It is not a replacement for documentation for any specific version of Opssight per-se. 
+Welcome to the opssight-connector wiki!  This is a great place to learn about and quickly get started with the Opssight product and its various configuration settings.  Contact your blackduck support team for formal documentation or specific questions.  See the about page if you want to learn more about this product, and aren't quite sure who to ask.
 
 # Contents
 
