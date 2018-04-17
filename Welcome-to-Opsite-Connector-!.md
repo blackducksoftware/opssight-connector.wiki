@@ -2,8 +2,9 @@ Opsite connector is the downstream product that is supported by Synopsys Inc. (B
 
 These are our open technical documentation for the master branch.
 
-**** 
+**Who should use this doc?** 
 
+This document is managed by Synopsys (Blackduck) 
 Although these will largely be correct for most users, for the specific documentation for your product, make sure and contact blackduck software directly.
 
 If you're interested in learning more about the opsite connector, getting a demo, purchasing support for it, contact us! ngoldman@synopsys.com, jbeakley@synopsys.com, or jvyas@synopsys.com.
