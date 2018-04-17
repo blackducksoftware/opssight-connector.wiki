@@ -13,12 +13,12 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 4. [Configuration](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
 
-5. (Image Sources)[https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images]
+5. [Image Sources](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images)
 
 6. [BOM](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
 
-7. (Metrics)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide]
+7. [Metrics](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide)
 
 **About**
 
-8. (Get involved with the creators)[https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-About]
+8. [Get involved with the creators](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-About)
