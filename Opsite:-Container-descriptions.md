@@ -1,6 +1,6 @@
 Opsite's "Bill of materials" can be found at https://github.com/blackducksoftware/opssight-connector for any given release.
 
-** Container dependencies **
+**Container dependencies**
 
 The opsight connector containers are naive with respect to the overall systems functionality, which allows them to easily be replaced with different implementations that might fit a certain use case.
 
