@@ -14,7 +14,7 @@ If you're interested in learning more about the OpsSight Connector, getting a de
 - ngoldman@synopsys.com, jbeakley@synopsys.com
  
 If you're interested in engineering/architecture/deployment questions or concerns, you can contact: 
-- jvyas@synopsys.com, rrati@synopsys.com, rpacheco@synopsys.com
+- jvyas@synopsys.com, rrati@synopsys.com, rpacheco@synopsys.com, mfenwick@synopsys.com
 
 # Collaboration
 
