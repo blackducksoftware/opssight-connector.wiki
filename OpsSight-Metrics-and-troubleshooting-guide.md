@@ -19,7 +19,9 @@ OpenShift:
 
 Visiting this URL in your browser will load a barebones, default Prometheus UI.
 
-# Key metrics
+# Troubleshooting
 
-`perceptor_core_status_gauge`
+`perceptor_core_status_gauge` is a really useful metric -- pull it up in the Prometheus UI.  It will tell you whether anything is getting processed, and whether there are errors (and if so, where).
+
+Also check for metrics whose names include `http` and `error` -- these can give a good idea of problem areas.
 
