@@ -29,7 +29,7 @@ The simplest way to install the OpsSight connector is to run the install script 
 
 ./install --prompt
 
-- Note: It's strongly encouraged that users pass the `-M` flag to install the Prometheus Metrics as part of the OpsSight Connector installation.
+Note: It's strongly encouraged that users pass the `-M` flag to install the Prometheus Metrics as part of the OpsSight Connector installation.
 
 This will start the OpsSight Connector installation process and prompt for 5 pieces of information:
 
