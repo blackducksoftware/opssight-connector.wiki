@@ -1,4 +1,4 @@
-Welcome to the opssight-connector wiki!  This is a great place to learn about and quickly get started with the Opssight product and its various configuration settings.  Contact your blackduck support team for formal documentation or specific questions.  See the about page if you want to learn more about this product, and aren't quite sure who to ask.
+Welcome to the opssight-connector wiki!  This is a great place to learn about and quickly get started with the Opssight product and its various configuration settings.  Contact your blackduck support team for formal documentation or specific questions.  See the About page if you want to learn more about this product, and aren't quite sure who to ask.
 
 # Contents
 
@@ -18,13 +18,13 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 **Basic Administration**
 
-6. [The core components of Opssight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions). Reading time: 10 minutes.
+6. [The core components of OpsSight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions). Reading time: 10 minutes.
 
 7. [Configuration of OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide). Reading time: 5 minutes.
 
 **Building your own distributed scanning platform on top of opsight**
 
-8. [Image Sources for Opssight and how to modify them](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images).  Reading time: 1 minute.
+8. [Image Sources for OpsSight and how to modify them](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images).  Reading time: 1 minute.
 
 9. [Using Metrics for alerts, troubleshooting, and throughput analysis](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide). Reading time: 3 minutes.
 
