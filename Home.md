@@ -28,7 +28,7 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 9. [Using Metrics for alerts, troubleshooting, and throughput analysis](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide)
 
-10. [Dealing with non-homogenous data center topologies](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Scanning-complex-data-center-zones-and-topologies)
+10. [Dealing with non-homogenous data center topologies](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Scanning-complex-data-center-zones-and-topologies.)
 
 **About**
 
