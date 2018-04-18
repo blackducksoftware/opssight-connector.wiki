@@ -1,25 +1,25 @@
-# What does OpsSight ask for, in Kubernetes and Openshift, from a security perspective?
+# What does OpsSight ask for, in Kubernetes and OpenShift, from a security perspective?
 
-OpsSight's core architecture is agnostic to Kubernetes / openshift.
-When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-processor' which is specific to, and only meaningful, in an Openshift environment).
+OpsSight's core architecture is agnostic to Kubernetes/OpenShift.
+When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the OpenShift version of OpsSight, you will have an 'image-processor' which is specific to, and only meaningful, in an OpenShift environment).
 
 Although these developer documents do not intend to replace the documentation for your cluster manager, since OpsSight is a security product, we will give a fairly thorough treatment of at least two aspects of cloud native security authorization: service accounts and RBAC implementation.
 
-# How are security ACL's granted/utilized by OpsSight in Kubernetes/Openshift ?
+# How are security ACL's granted/utilized by OpsSight in Kubernetes/OpenShift ?
 
-In order to understand how OpsSight will be leveraging privileged security ACLs, you must first understand the basic primitives of Openshift and Kubernetes security.
+In order to understand how OpsSight will be leveraging privileged security ACLs, you must first understand the basic primitives of OpenShift and Kubernetes security.
 
 At the root of both OpenShift, and Kubernetes, is the concept of (1) Service Accounts and (2) RBAC: Role Based Access Control.  
 
 ![RBAC Diagram](https://raw.githubusercontent.com/blackducksoftware/opssight-connector/master/docs/images/rbac-eg.jpg)
 
-## How do Openshift 'policies' which OpsSight grants map to the equivalent kubernetes RBAC data model ?
+## How do OpenShift 'policies' which OpsSight grants map to the equivalent Kubernetes RBAC data model ?
 
 An `oc policy` command simply adds a role, or a security context constraint to a particular user type.  In other words, it is a simple mechanism for associating a service account, which ultimately is associated with a pod that runs, to the permissions API calls that are needed.
 
 ## Does Kubernetes have an equivalent for the oc policy command which it grants ?
 
-Although there has been some work around this, and some clusters may have different higher level RBAC implementations, for kubernetes: OpsSight simply creates RBAC objects directly, and do not use any higher level tooling to attach service accounts to permissioned API calls.  If you're interested in seeing how higher level security commands can be run in kubernetes, you can find that information here https://kubernetes.io/docs/concepts/policy/pod-security-policy/.
+Although there has been some work around this, and some clusters may have different higher level RBAC implementations, for Kubernetes: OpsSight simply creates RBAC objects directly, and do not use any higher level tooling to attach service accounts to permissioned API calls.  If you're interested in seeing how higher level security commands can be run in Kubernetes, you can find that information here https://kubernetes.io/docs/concepts/policy/pod-security-policy/.
 
 ## How can I fine tune, or modify the permissions and security constraints which OpsSight grants ?
 
