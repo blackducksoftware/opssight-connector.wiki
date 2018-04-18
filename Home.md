@@ -10,7 +10,7 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 **Installation**
 
-3. [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: TBD.
+3. [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
 
 4. [Installing the OpsSight Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide).  Reading time: 10 minutes.
 
