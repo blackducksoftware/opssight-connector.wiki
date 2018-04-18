@@ -60,9 +60,17 @@ The installer will proceed with the installation process without prompting the u
 
 The installer uses default settings when configuring the OpsSight Connector deployer, but those defaults may not be appropriate for all environments.  The installer provides some additional options to help in these cases.
 
-## Image Options
+## Image Registry Options
 
 By default the installer will configure the OpsSight Connector deployer pod to pull images from docker hub with a specific tag.  This means the cluster must have access to docker hub in order for the deployment to succeed.  If the cluster does not have access to docker hub but does have access to a local docker registry, then the OpsSight images would need to be downloaded from docker hub and loaded into the local docker registry.  Then the OpsSight Connector installer can be configured to point the deployer at that local docker registry using the following options:
 
-- container-registry - The name of the container registry.  Defaults to docker hub
-- 
+- container-registry - The name of the container registry.  This defaults to "docker.io"
+- image-repository - The name of the image repository in the container registry.  This defaults to "blackducksoftware"
+- default-container-version - The image tag.  Defaults to "2.0.0"
+
+## Container Resources
+
+By default the installer will configure the OpsSight Connector deployer with minimal cpu and memory requirements for the OpsSight Connector components.  If those defaults are insufficient or increased performance is desired, the installer can configure the OpsSight Connector deployer to use more resources when deploying the OpsSight Connector components by using the following options:
+
+- container-default-cpu - The amount of CPU to request for each OpsSight pod.  Defaults to 300m
+- container-default-memory - The amount of memory to request for each OpsSight pod.  Defaults to 1300Mi
