@@ -28,4 +28,4 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 9. [Contact the maintainers](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-About)
 
-10. [Request a feature](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Feature-Requests-and-Ideas)
+10. [Request a feature, Share an idea, or Report a bug!](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Feature-Requests-and-Ideas)
