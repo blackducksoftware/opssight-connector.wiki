@@ -1,7 +1,7 @@
 # How does OpsSight behave differently on Kubernetes, vs. Openshift ?
 
 OpsSight's core architecture is agnostic to Kubernetes / openshift.
-When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-perceiver' which is specific to, and only meaningful, in an Openshift environment.
+When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-processor' which is specific to, and only meaningful, in an Openshift environment.
 
 # How are security ACL's granted/utilized by OpsSight in Kubernetes/Openshift ?
 
@@ -36,7 +36,7 @@ openshift/
   image-registry.json
 ```
 
-Administrators can thus, before installation, run/modify any of the rbac or policy scripts in a staging environment as needed.  Indeed, if an administrator is customizing OpsSight in any way, for example running a custom image facade, changing or adding a new perceiver, they may want or need to change the default RBAC constructs that are automatically installed by default.
+Administrators can thus, before installation, run/modify any of the rbac or policy scripts in a staging environment as needed.  Indeed, if an administrator is customizing OpsSight in any way, for example running a custom image facade, changing or adding a new processor, they may want or need to change the default RBAC constructs that are automatically installed by default.
 
 *Note that blackduck can't guarantee that OpsSight will work as intended with any arbitrary set of RBAC changes.  If you aren't 100% sure about what you are doing, you should make any such modifications with consultation from blackduck support*.
 
@@ -46,4 +46,4 @@ OpenShift has had administrative utilities available since version 3.0, and its 
 
 ## Should I know anything about the OpsSight RBAC constructs which might effect my pods in a  "production data center".
 
-It is notable that OpsSight grants update ACLs to perceivers, either using `oc adm policy` or using kubernetes RBAC roles.  The reason this is necessary is that the perceiver pods need to annotate pods which may be running in a privileged security context, anywhere in the cluster. Rest assured OpsSight will never use these `update` ACL's to do anything other then modify the security annotations on the pods or images themselves: It will not change any functional aspects of your pod in any way, so it is completely safe to run OpsSight on any Kubernetes or Openshift environment, without concern of it changing the performance or any other characteristics of your applications.
+It is notable that OpsSight grants update ACLs to components that interact with the cluster, either using `oc adm policy` or using kubernetes RBAC roles.  The reason this is necessary is that the pods that interact with the cluster need to annotate pods or images which may be running in a privileged security context, anywhere in the cluster. Rest assured OpsSight will never use these `update` ACL's to do anything other then modify the security annotations on the pods or images themselves: It will not change any functional aspects of your pod in any way, so it is completely safe to run OpsSight on any Kubernetes or Openshift environment, without concern of it changing the performance or any other characteristics of your applications.
