@@ -1,6 +1,6 @@
 # Problem
 
-In the error logs (for the perceptor container), I'm seeing alot of timeouts, related to projects and other api-calls.
+In the error logs (for the perceptor container), I'm seeing a lot of timeouts, related to projects and other api-calls.
 
 ## Explanation:
 
