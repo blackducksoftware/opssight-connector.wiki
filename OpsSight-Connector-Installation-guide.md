@@ -27,9 +27,7 @@ Inside the opssight-connector repository is an install directory, under which th
 
 The simplest way to install the OpsSight connector is to run the install script in interactive mode:
 
-./install --prompt [--image-perceiver]
-
-Note: The image module will need to be enabled if the OpsSight Connector is being installed on an OpenShift platform.  This is accomplished by passing the --image-perceiver option to the installation script.
+./install --prompt
 
 This will start the OpsSight Connector installation process and prompt for 5 pieces of information:
 
