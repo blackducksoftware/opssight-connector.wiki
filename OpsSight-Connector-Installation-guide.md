@@ -33,7 +33,7 @@ The simplest way to install the OpsSight connector is to run the install script 
 
 This will start the OpsSight Connector installation process and prompt for 5 pieces of information:
 
-- Hub Server Host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
+- Hub Server Host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.\<namespace\>.svc
 - Hub Server Port - The port where the Black Duck Hub is listening for connections.  By default this is port 8443
 - Hub User - The name of a user with _code-scanner_ access to the Black Duck Hub
 - Hub User Password - The password for the user with _code-scanner_ access to the Black Duck Hub
@@ -45,11 +45,11 @@ Once the above information is provided the installer will begin the installation
 
 The OpsSight Connector can be installed without human interaction by passing the needed information via command line flags.  This is accomplished by running:
 
-./install --prompt --hub-host <host> --hub-user <user> --hub-password <password> --hub-port <port> --hub-max-concurrent-scans <num>
+./install --prompt --hub-host \<host\> --hub-user \<user\> --hub-password \<password\> --hub-port \<port\> --hub-max-concurrent-scans \<num\>
 
 The options correspond to the information that is asked when using the Interactive Install method:
 
-- host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
+- host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.\<namespace\>.svc
 - port - The port where the Black Duck Hub is listening for connections.  By default this is port 8443
 - user - The name of a user with _code-scanner_ access to the Black Duck Hub
 - password - The password for the user with _code-scanner_ access to the Black Duck Hub
