@@ -10,7 +10,7 @@ Since major configuration isn't expected to be needed for most OpsSight users, w
 - You are running OpsSight with an extremely fast hub instance, an on premise KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the hub webapp, and OpsSight-scanner pods to their performance limits.
 - You are running on unusually large images, or you don't want to use the stock "image getter" (Image facade) and are providing your own.
 
-**Ok... Shoe me the Knobs!!!**
+**Ok... Show me the Knobs!!!**
 
 The configuration knobs are listed below.  We expect that the defaults which are shipped will work reasonablby well in the following scenario:
 
@@ -27,34 +27,49 @@ Changing these settings is only for advanced users, consult with blackduck suppo
 
 _**CPU usage**_
 
-Each container in a pod can specify the amount of CPU it requests on a node. The scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicore. If the cluster is having 100's of nodes, then increase the number of CPU cores to make the OpsSight perform fast in identifying and processing the images/pods. While initializing the container, in case of any issue related to CPU usage, reduce the default CPU parameter of _'viper-input'_ config map in _'blackduck-opssight'_ project. In the next restart, the containers will automatically get fixed.
+Each container in a pod can specify the amount of CPU it requests on a node. The Kubernetes scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicores.
+
+CPU usage can be changed by modifying the appropriate value in the configmaps and restarting the containers.  The scanner container is the most likely to benefit from increased CPU availability; this will allow it to scan images more quickly.
 
 _**Memory usage**_
 
-By default, a container is able to consume as much memory on the node as possible. In order to improve placement of pods in the cluster, specify the amount of memory required for a container to run. The default Memory request is 1.3G. If _'opssight-scanner'_ needs to scan more than 5GB size of image, then increase the memory of the _'opssight-scanner'_ container and delete all those associated pods to rescale. While initializing the container, in case of any issue related to memory usage, modify the default memory parameter of _'viper-input'_ config map in _'blackduck-opssight'_ project. In the next restart, the containers will automatically get fixed. 
+By default, a container is able to consume as much memory on the node as possible. In order to improve placement of pods in the cluster, specify the amount of memory required for a container to run. The default memory request is 1.3 Gigabytes. 
+
+Memory usage can be changed by modifying the appropriate value in the configmaps and restarting the containers.
+The scanner container is the most likely container to require additional memory -- if it repeatedly fails to scan images due to memory limitations, it may benefit from increased memory resources.  If very large images need to be scanned (larger than 5 GBs), it may be beneficial to increase memory resources for the scanner containers.
 
 _**Log Level**_
 
-The default Log level is _'info'_. 
-In order to better understand the workflow or to debug the issue, change the Log level to _'debug'_ in all config maps and restart all pods. 
+The default Log level is _'info'_.  This controls the log messages that are produced by each individual OpsSight container.  
+
+Changing the log level to `debug` and restarting each container will cause them to produce additional logging output, which may help in debugging and understanding the OpsSight workflow.
 
 _**Hub Client Timeout of opssight-core container**_
 
-The default Hub client timeout to talk with the Hub API is _'120 seconds'_. 
-If the Black Duck Hub is in different data center, there is a scenario where each connection might take more time to retrieve the response or sometimes the client timeout issue may occur due to the starvation of Postgres database, restart the _'webapp'_ container in Black Duck Hub could fix this issue. In case of any errors related to client timeout in _'opssight-core'_ container log, then increase the Hub client timeout of _'perceptor-config'_ config map in _'blackduck-opssight'_ project and delete the _'opssight-core'_ pod.
+The default Hub client timeout to talk with the Hub API is _'5 seconds'_.
+
+This is the amount of time which HTTP requests from opssight-core to the Hub are allowed to take before they are automatically timed-out.  The purpose of this timeout is to prevent slow HTTP requests from overloading the network, opssight-core and the Hub.
+
+In some cases, such as when the Black Duck Hub is not in the same cluster as OpsSight, the network connection between opssight-core and the Hub may be slow, causing requests to take longer.  While we recommend ensuring that the connection is fast, if that is impossible, it may be necessary to increase this timeout.  However, treat this with caution -- increasing the timeout may only exacerbate the problem.
 
 _**Hub Client Timeout of opssight-scanner container**_
 
-The default Hub client timeout to download the scan client is _'120 seconds'_.  
-If the Black Duck Hub is in different data center, there is a scenario where each connection might take more time to download the scan client. In case of any errors related to client timeout in _'opssight-scanner'_ container log, then increase the Hub client timeout of _'perceptor-scanner-config'_ config map in _'blackduck-opssight'_ project and delete the _'opssight-scanner'_ pod.
+The default Hub client timeout to download the scan client is _'120 seconds'_.
+
+The opssight-scanner containers bootstrap themselves by downloading a scan client from the Hub upon startup.  If they are unable to download a scan client, or are unable to quickly download a scan client, they will crash soon after startup.
+
+This setting controls the amount of time the HTTP request is allowed to take before it is automatically canceled and treated as an error.  This option may be changed by editing the configmap and restarting the opssight-scanner pods.
 
 _**Concurrent scan limit**_
 
-The default concurrent scan limit is _'7'_. 
-* In case of any slow Hub or more scans are in error state in Black Duck Hub, reduce the number of concurrent scan in _'viper-config'_ config map to ensure the scans are completing successfully. 
-* In case of highly performing Black Duck Hub (Hub with at least 4 scanners, 4 jobrunners, 32GB of memory (4 cores) for the webapp, 10GB of memory (2 or more cores) for Postgres), increase the number of concurrent scan in _'viper-config'_ config map to see the highly performing OpsSight solution
+The default concurrent scan limit is _'7'_.  This controls the maximum number of concurrent scans that OpsSight will perform, in order to prevent the Hub from being overloaded.
+
+If the Hub which OpsSight is using is very performant, this number may be increased.  In the Hub is less performant, it may be necessary to decrease this number so that the Hub will not be overwhelmed.
+
+This option may be changed by editing the configmap and restarting the opssight-core pod.
 
 _**OpenShift Internal Docker Registry**_
 
-The _'opssight-image-getter'_ (privileged container) can pull any images that are not restricted. It can also able to pull images that are listed in this internal Docker registry parameter. 
-_Note:_ It will use Docker username as _'admin'_ and password as _'perceptor-scanner-sa'_ service account secret. 
+This option only applies to OpenShift clusters.
+
+OpsSight is able to scan images which live in an OpenShift internal docker registry.  This registry must be specified in the `opssight-image-getter` config map in order to enable it to pull images from the registry.
