@@ -45,16 +45,14 @@ Once the above information is provided the installer will begin the installation
 
 The OpsSight Connector can be installed without human interaction by passing the needed information via command line flags.  This is accomplished by running:
 
-./install --prompt --hub-host <host> --hub-user <user> --hub-password <password> --hub-port <port> --hub-max-concurrent-scans <num> [--image-perceiver]
-
-Note: The image module will need to be enabled if the OpsSight Connector is being installed on an OpenShift platform.  This is accomplished by passing the --image-perceiver option to the installation script.
+./install --prompt --hub-host <host> --hub-user <user> --hub-password <password> --hub-port <port> --hub-max-concurrent-scans <num>
 
 The options correspond to the information that is asked when using the Interactive Install method:
 
 - host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
 - port - The port where the Black Duck Hub is listening for connections.  By default this is port 8443
-- user - The name of a user with write access to the Black Duck Hub
-- password - The password for the user with write access to the Black Duck Hub
+- user - The name of a user with _code-scanner_ access to the Black Duck Hub
+- password - The password for the user with _code-scanner_ access to the Black Duck Hub
 - num - The maximum number of scans that can be active at one time
 
 The installer will proceed with the installation process without prompting the user for any information.
