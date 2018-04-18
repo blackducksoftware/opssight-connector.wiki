@@ -55,3 +55,14 @@ The options correspond to the information that is asked when using the Interacti
 - num - The maximum number of scans that can be active at one time
 
 The installer will proceed with the installation process without prompting the user for any information.
+
+# Installation Options
+
+The installer uses default settings when configuring the OpsSight Connector deployer, but those defaults may not be appropriate for all environments.  The installer provides some additional options to help in these cases.
+
+## Image Options
+
+By default the installer will configure the OpsSight Connector deployer pod to pull images from docker hub with a specific tag.  This means the cluster must have access to docker hub in order for the deployment to succeed.  If the cluster does not have access to docker hub but does have access to a local docker registry, then the OpsSight images would need to be downloaded from docker hub and loaded into the local docker registry.  Then the OpsSight Connector installer can be configured to point the deployer at that local docker registry using the following options:
+
+- container-registry - The name of the container registry.  Defaults to docker hub
+- 
