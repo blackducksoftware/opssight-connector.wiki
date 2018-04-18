@@ -1,7 +1,9 @@
-# How does OpsSight behave differently on Kubernetes, vs. Openshift ?
+# What does OpsSight ask for, in Kubernetes and Openshift, from a security perspective?
 
 OpsSight's core architecture is agnostic to Kubernetes / openshift.
 When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-processor' which is specific to, and only meaningful, in an Openshift environment).
+
+Although these developer documents do not intend to replace the documentation for your cluster manager, since OpsSight is a security product, we will give a fairly thorough treatment of at least two aspects of cloud native security authorization: service accounts and RBAC implementation.
 
 # How are security ACL's granted/utilized by OpsSight in Kubernetes/Openshift ?
 
@@ -15,9 +17,9 @@ At the root of both OpenShift, and Kubernetes, is the concept of (1) Service Acc
 
 An `oc policy` command simply adds a role, or a security context constraint to a particular user type.  In other words, it is a simple mechanism for associating a service account, which ultimately is associated with a pod that runs, to the permissions API calls that are needed.
 
-## Does OpsSight have an equivalent for the oc policy command which it grants ?
+## Does Kubernetes have an equivalent for the oc policy command which it grants ?
 
-Although there has been some work around this, and some clusters may have different higher level RBAC implementations, for kubernetes: OpsSight simply creates RBAC objects directly, and do not use any higher level tooling to attach service accounts to permissioned API calls.
+Although there has been some work around this, and some clusters may have different higher level RBAC implementations, for kubernetes: OpsSight simply creates RBAC objects directly, and do not use any higher level tooling to attach service accounts to permissioned API calls.  If you're interested in seeing how higher level security commands can be run in kubernetes, you can find that information here https://kubernetes.io/docs/concepts/policy/pod-security-policy/.
 
 ## How can I fine tune, or modify the permissions and security constraints which OpsSight grants ?
 
