@@ -48,10 +48,10 @@ Note: The image module will need to be enabled if the OpsSight Connector is bein
 
 The options correspond to the information that is asked when using the Interactive Install method:
 
-- <host> - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
-- <port> - The port where the Black Duck Hub is listening for connections.  By default this is port 8443
-- <user> - The name of a user with write access to the Black Duck Hub
-- <password> - The password for the user with write access to the Black Duck Hub
-- <num> - The maximum number of scans that can be active at one time
+- host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
+- port - The port where the Black Duck Hub is listening for connections.  By default this is port 8443
+- user - The name of a user with write access to the Black Duck Hub
+- password - The password for the user with write access to the Black Duck Hub
+- num - The maximum number of scans that can be active at one time
 
 The installer will proceed with the installation process without prompting the user for any information.
