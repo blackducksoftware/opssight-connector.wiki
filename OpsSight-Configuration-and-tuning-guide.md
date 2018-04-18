@@ -64,7 +64,7 @@ _**Concurrent scan limit**_
 
 The default concurrent scan limit is _'7'_.  This controls the maximum number of concurrent scans that OpsSight will perform, in order to prevent the Hub from being overloaded.
 
-If the Hub which OpsSight is using is very performant, this number may be increased.  In the Hub is less performant, it may be necessary to decrease this number so that the Hub will not be overwhelmed.
+If the Hub which OpsSight is using is very performant, this number may be increased.  If the Hub is less performant, it may be necessary to decrease this number so that the Hub will not be overwhelmed.
 
 This option may be changed by editing the configmap and restarting the opssight-core pod.
 
