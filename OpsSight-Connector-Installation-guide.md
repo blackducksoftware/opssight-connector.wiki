@@ -33,8 +33,8 @@ This will start the OpsSight Connector installation process and prompt for 5 pie
 
 - Hub Server Host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
 - Hub Server Port - The port where the Black Duck Hub is listening for connections.  By default this is port 8443
-- Hub User - The name of a user with write access to the Black Duck Hub
-- Hub User Password - The password for the user with write access to the Black Duck Hub
+- Hub User - The name of a user with _code-scanner_ access to the Black Duck Hub
+- Hub User Password - The password for the user with _code-scanner_ access to the Black Duck Hub
 - Maximum Number of Concurrent Scans - The maximum number of scans that can be active at one time
 
 Once the above information is provided the installer will begin the installation process.
