@@ -1,7 +1,7 @@
 # How does OpsSight behave differently on Kubernetes, vs. Openshift ?
 
 OpsSight's core architecture is agnostic to Kubernetes / openshift.
-When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-processor' which is specific to, and only meaningful, in an Openshift environment.
+When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-processor' which is specific to, and only meaningful, in an Openshift environment).
 
 # How are security ACL's granted/utilized by OpsSight in Kubernetes/Openshift ?
 
