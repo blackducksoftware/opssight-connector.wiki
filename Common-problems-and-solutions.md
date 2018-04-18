@@ -34,4 +34,4 @@ Some images (for example, mirror pods), maybe fundamentally impossible to pull, 
 
 ### Solution
 
-Restarting your opssight-core and opssight-image-processor or opssight-pod-processor components will refresh data based on running images, and scans that have occurred in the hub.  This will clear out any ghost-images which aren't running, or aren't available. 
+Restarting your opssight-core and opssight-image-processor or opssight-pod-processor components will refresh data based on running images, and scans that have occurred in the Hub.  This will clear out any ghost-images which aren't running, or aren't available. 
