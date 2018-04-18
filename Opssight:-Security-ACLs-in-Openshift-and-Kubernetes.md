@@ -38,6 +38,8 @@ openshift/
 
 Administrators can thus, before installation, run/modify any of the rbac or policy scripts in a staging environment as needed.  Indeed, if an administrator is customizing OpsSight in any way, for example running a custom image facade, changing or adding a new perceiver, they may want or need to change the default RBAC constructs that are automatically installed by default.
 
+*Note that blackduck can't guarantee that OpsSight will work as intended with any arbitrary set of RBAC changes.  If you aren't 100% sure about what you are doing, you should make any such modifications with consultation from blackduck support*.
+
 ## Why are Openshift and Kubernetes security models different if they are built on the same API ?
 
 OpenShift has had administrative utilities available since version 3.0, and its ability to manage fine grained RBAC pre-dates that of kubernetes.  The convergence of these API's is a more recent phenomenon.
