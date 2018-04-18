@@ -3,16 +3,6 @@
 OpsSight's core architecture is agnostic to Kubernetes / openshift.
 When you install it, the components which are running in your cluster will reflect the installation path you choose (for example, if you install the Openshift version of OpsSight, you will have an 'image-perceiver' which is specific to, and only meaningful, in an Openshift environment.
 
-# What do I need to know about Kubernetes, or Openshift, to use OpsSight?
-
-Throughout this guide, it is assumed that kubernetes users know the basics of how to use `kubectl` and that Openshift users know the basics of how to use `oc` to do basic cluster operations.
-
-For example, anyone running Opssight should be able to do activities such as:
-
-- Switching namespaces
-- Running, deleting pods
-- Creating, editing config maps
-
 # How are security ACL's granted/utilized by OpsSight in Kubernetes/Openshift ?
 
 In order to understand how OpsSight will be leveraging privileged security ACLs, you must first understand the basic primitives of Openshift and Kubernetes security.
@@ -21,8 +11,37 @@ At the root of both OpenShift, and Kubernetes, is the concept of (1) Service Acc
 
 ![RBAC Diagram](https://raw.githubusercontent.com/blackducksoftware/opssight-connector/master/docs/images/rbac-eg.jpg)
 
+## How do Openshift 'policies' which OpsSight grants map to the equivalent kubernetes RBAC data model ?
+
+An `oc policy` command simply adds a role, or a security context constraint to a particular user type.  In other words, it is a simple mechanism for associating a service account, which ultimately is associated with a pod that runs, to the permissions API calls that are needed.
+
+## Does OpsSight have an equivalent for the oc policy command which it grants ?
+
+Although there has been some work around this, and some clusters may have different higher level RBAC implementations, for kubernetes: OpsSight simply creates RBAC objects directly, and do not use any higher level tooling to attach service accounts to permissioned API calls.
+
+## How can I fine tune, or modify the permissions and security constraints which OpsSight grants ?
+
+When running OpsSight, we intentionally separate the creation of Pods/Replicas/internal ConfigMaps from the installation of service accounts, policies, and RBAC.  This is so that administrators can experiment with different settings, and have transparency into permissions tuning.  The installation scripts for OpsSight are structured as follows:
+
+```
+common/
+  kube-rbac-sa-init.sh
+  oadm-policy-init.sh
+  rbac.yaml.sh  
+kubernetes/
+  install.sh
+  image-registry.json
+openshift/
+  install.sh
+  image-registry.json
+```
+
+Administrators can thus, before installation, run/modify any of the rbac or policy scripts in a staging environment as needed.  Indeed, if an administrator is customizing OpsSight in any way, for example running a custom image facade, changing or adding a new perceiver, they may want or need to change the default RBAC constructs that are automatically installed by default.
+
 ## Why are Openshift and Kubernetes security models different if they are built on the same API ?
 
 OpenShift has had administrative utilities available since version 3.0, and its ability to manage fine grained RBAC pre-dates that of kubernetes.  The convergence of these API's is a more recent phenomenon.
 
- 
+## Should I know anything about the OpsSight RBAC constructs which might effect my pods in a  "production data center".
+
+It is notable that OpsSight grants update ACLs to perceivers, either using `oc adm policy` or using kubernetes RBAC roles.  The reason this is necessary is that the perceiver pods need to annotate pods which may be running in a privileged security context, anywhere in the cluster. Rest assured OpsSight will never use these `update` ACL's to do anything other then modify the security annotations on the pods or images themselves: It will not change any functional aspects of your pod in any way, so it is completely safe to run OpsSight on any Kubernetes or Openshift environment, without concern of it changing the performance or any other characteristics of your applications.
