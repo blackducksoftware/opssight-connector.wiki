@@ -19,9 +19,9 @@ This is generally okay, as long as progress is being made. But if you continue t
 
 If, for several minutes, you see no scan status completed, do the following:
 
- - Ensure your postgres server is performing well, and has at least 16GB of memory and 4 cores as well.
- - Ensure your webapp has at 32GB of memory and 4 cores.
- - Restart your hub webapp. Then restart your perceptor, perceiver containers.
+ - Ensure your postgres server is performing well, and has at least 16GB of memory and 4 cores as well
+ - Ensure your webapp has at least 32GB of memory and 4 cores
+ - Restart your Hub webapp. Then restart your perceptor, perceiver containers
 
 
 # Problem
