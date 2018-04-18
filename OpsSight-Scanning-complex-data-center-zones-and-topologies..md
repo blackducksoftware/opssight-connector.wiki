@@ -1,5 +1,7 @@
 Note that this is a very advanced scenario.  Only users very well versed in Kubernetes or Openshift should attempt to modify the scheduling of OpsSight scanners.  This doc page thus does not go into the details of all the necessary kubernetes concepts (such as affinity scheduling and node labelling), as its assumed these are well understood by advanced users.
 
+Also note that, although this document exemplifies how to use scheduling primitives to modify the acquisition of images from special registries, you could use the exact same approach to schedule privileged containers or perceiver pods in special areas, if you have other, similar data center constraints about "where" things are run.
+
 # Openshift and Kubernetes environments can be carved up into different Fiefdoms.
 
 The addition of taints and tolerations to the cloud native API landscape has allowed individual organizations to modify the locations where certain containers may or may not run.  In doing so, this also may effect what registries certain pods may or may not be able to pull images from, or where certain types of containers may run.
@@ -36,4 +38,5 @@ spec:
 
 - After this is done, you'll want to *edit* the *name* of the config map that your scanner is using, and then create this configmap, based on the default opssight scanner's configmap.  Once you change the name of the configmap being used, your pod should (eventually) be rebooted.  It should then be running (1) on a node in the my.pds.opssightnode collection, with (2) special registry credentials if they are needed.
 
-Note that the OpsSight stock installer doesn't support these custom topologies, so you'll need to maintain this custom scanner deployment on your own.  However, the good news, is that perceptor and your perceivers will readily be able to consume the scan results for these images, so there are no other changes you will need to make in order to support complex registry topologies.  
+Note that the OpsSight stock installer doesn't support these custom topologies, so you'll need to maintain this custom scanner deployment on your own.  However, the good news, is that perceptor and your perceivers will readily be able to consume the scan results for these images, so there are no other changes you will need to make in order to support complex registry topologies.
+
