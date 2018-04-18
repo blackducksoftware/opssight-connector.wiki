@@ -6,32 +6,32 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 1. [What OpsSight does, and why](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-What-is-OpsSight).  Reading time: 1 minute.
 
-2. [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-Security-ACLs-in-Openshift-and-Kubernetes)
+2. [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-Security-ACLs-in-Openshift-and-Kubernetes). Reading time: 20 minutes.
 
 **Installation**
 
-3. [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide)
+3. [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: TBD.
 
-4. [Installing the OpsSight Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide)
+4. [Installing the OpsSight Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide).  Reading time: 10 minutes.
 
-5. [Verifying your installation, and basic administration](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Post-Installation-Guide)
+5. [Verifying your installation, and basic administration](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Post-Installation-Guide).  Reading time: 3 minutes.
 
 **Basic Administration**
 
-6. [The core components of Opssight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
+6. [The core components of Opssight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions). Reading time: 10 minutes.
 
-7. [Configuration of OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
+7. [Configuration of OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide). Reading time: 5 minutes.
 
 **Building your own distributed scanning platform on top of opsight**
 
-8. [Image Sources for Opssight and how to modify them](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images)
+8. [Image Sources for Opssight and how to modify them](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images).  Reading time: 1 minute.
 
-9. [Using Metrics for alerts, troubleshooting, and throughput analysis](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide)
+9. [Using Metrics for alerts, troubleshooting, and throughput analysis](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-metrics-and-troubleshooting-guide). Reading time: 3 minutes.
 
-10. [Dealing with non-homogenous data center topologies](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Scanning-complex-data-center-zones-and-topologies.)
+10. [Dealing with non-homogenous data center topologies](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Scanning-complex-data-center-zones-and-topologies.).  Reading time: 5 minutes.
 
 **About**
 
-10. [Contact the maintainers](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-About)
+10. [Contact the maintainers](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-About). Reading time: N/A.
 
-11. [Request a feature, Share an idea, or Report a bug!](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Feature-Requests-and-Ideas)
+11. [Request a feature, Share an idea, or Report a bug!](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Feature-Requests-and-Ideas).  Reading time: N/A.
