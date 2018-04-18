@@ -4,7 +4,7 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 **Introduction to OpsSight**
 
-1. [What OpsSight does, and why]()
+1. [What OpsSight does, and why](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-What-is-OpsSight)
 
 2. [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-Security-ACLs-in-Openshift-and-Kubernetes)
 
