@@ -27,3 +27,5 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 **About**
 
 9. [Contact the maintainers](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-About)
+
+10. [Request a feature]()
