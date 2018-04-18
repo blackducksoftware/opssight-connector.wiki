@@ -8,7 +8,7 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 2. [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-Security-ACLs-in-Openshift-and-Kubernetes)
 
-3. [Installing the Opssight Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide)
+3. [Installing the OpsSight Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Installation-guide)
 
 4. [Verifying your installation, and basic administration](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Post-Installation-Guide)
 
