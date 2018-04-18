@@ -29,6 +29,8 @@ The simplest way to install the OpsSight connector is to run the install script 
 
 ./install --prompt
 
+- Note: It's strongly encouraged that users pass the `-M` flag to install the Prometheus Metrics as part of the OpsSight Connector installation.
+
 This will start the OpsSight Connector installation process and prompt for 5 pieces of information:
 
 - Hub Server Host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.<namespace>.svc
