@@ -16,7 +16,7 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 
 5. [The core components of Opssight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions)
 
-6. [Configuration of Opssight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
+6. [Configuration of OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide)
 
 **Building your own distributed scanning platform on top of opsight**
 
