@@ -68,7 +68,7 @@ By default the installer will configure the OpsSight Connector deployer pod to p
 - image-repository - The name of the image repository in the container registry.  This defaults to "blackducksoftware"
 - default-container-version - The image tag.  Defaults to "2.0.0"
 
-## Container Resources
+## Container Resource Options
 
 By default the installer will configure the OpsSight Connector deployer with minimal cpu and memory requirements for the OpsSight Connector components.  If those defaults are insufficient or increased performance is desired, the installer can configure the OpsSight Connector deployer to use more resources when deploying the OpsSight Connector components by using the following options:
 
