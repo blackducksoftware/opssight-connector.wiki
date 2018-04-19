@@ -1,6 +1,6 @@
 # Installation Process
 
-The OpsSight Connector has a simple installation process that collects information up front and then deploys a pod to the openshift or kubernetes cluster that will bootstrap the OpsSight Connector.
+The OpsSight Connector has a simple installation process that collects information up front and then deploys a pod to the OpenShift or Kubernetes cluster that will bootstrap the OpsSight Connector.
 
 # Prerequisites
 
