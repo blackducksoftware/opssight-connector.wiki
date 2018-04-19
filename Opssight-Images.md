@@ -21,7 +21,7 @@ As always, don't hesitate to contact Blackduck support for questions on best pra
 
 `/pullimage` is called to tell the image-getter to obtain a tar file of an image, and to make it accessible at the path `/var/images/<pullspec>.tar`, where `pullspec` is the Docker image's pull spec, except with `/`s replaced by `_`.
 
-The significance of `/var/images` is that it's a shared directory mount with the scanner also has access to; thus, the scanner will be able to read files created by the image-getter.
+The significance of `/var/images` is that it's a shared directory mount which the scanner also has access to; thus, the scanner will be able to read files created by the image-getter.
 
 Image-getters may be able to pull multiple images simultaneously, or may only be able to pull one image at a time.  If an image-getter is busy, it should return a 503 HTTP status code.
 
