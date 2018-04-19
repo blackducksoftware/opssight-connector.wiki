@@ -21,7 +21,7 @@ The first step to install OpsSight Connector is to clone the repository from git
 
 git clone https://github.com/blackducksoftware/opssight-connector
 
-Inside the opssight-connector repository is an install directory, under which there are subdirectories kubernetes and openshift.  Go to the directory that corresponds to the cluster where the OpsSight Connector will be installed.
+Inside the opssight-connector repository is an install directory, under which there are subdirectories for kube (Kubernetes) and openshift.  Go to the directory that corresponds to the cluster where the OpsSight Connector will be installed.
 
 ## Interactive Install
 
@@ -63,7 +63,7 @@ The installer uses default settings when configuring the OpsSight Connector depl
 
 ## Image Registry Options
 
-*Make sure you read about how to test a release candidate if you are looking to test the latest opssight builds: See [this page for details](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).*.
+*Make sure you read about how to test a release candidate if you are looking to test the latest OpsSight builds: See [this page for details](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).*.
 
 By default the installer will configure the OpsSight Connector deployer pod to pull images from docker hub with a specific tag.  This means the cluster must have access to docker hub in order for the deployment to succeed.  If the cluster does not have access to docker hub but does have access to a local docker registry, then the OpsSight images would need to be downloaded from docker hub and loaded into the local docker registry.  Then the OpsSight Connector installer can be configured to point the deployer at that local docker registry using the following options:
 
