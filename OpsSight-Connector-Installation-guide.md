@@ -6,7 +6,7 @@ The OpsSight Connector has a simple installation process that collects informati
 
  - a Kubernetes or OpenShift cluster
  - a correctly-configured `kubectl` or `oc` client (respectively) which is able to talk to the cluster with administrator credentials
- - a performant Black Duck Hub instance, which is accessible from the cluster.  Details on how to install an "Opsight compliant" hub are here: https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide
+ - a performant Black Duck Hub instance, which is accessible from the cluster.  Details on how to install an "Opsight compliant" hub are [here](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide)
  - in OpenShift a User with the '**Cluster Admin**' **Role**
  -- An example of how to add this Role to an existing user would be:
     `oc login -u system:admin oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
@@ -63,7 +63,7 @@ The installer uses default settings when configuring the OpsSight Connector depl
 
 ## Image Registry Options
 
-*Make sure you read about how to test a release candidate if you are looking to test the latest OpsSight builds: See [this page for details](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).*.
+*Make sure you read about how to test a release candidate if you are looking to test the latest OpsSight builds: See [this page for details](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).*
 
 By default the installer will configure the OpsSight Connector deployer pod to pull images from docker hub with a specific tag.  This means the cluster must have access to docker hub in order for the deployment to succeed.  If the cluster does not have access to docker hub but does have access to a local docker registry, then the OpsSight images would need to be downloaded from docker hub and loaded into the local docker registry.  Then the OpsSight Connector installer can be configured to point the deployer at that local docker registry using the following options:
 
