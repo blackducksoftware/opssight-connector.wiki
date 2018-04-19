@@ -42,4 +42,4 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Contact the maintainers](https://github.com/blackducksoftware/opssight-connector/wiki/About). Reading time: 1 minute.
 
-- [Request a feature, Share an idea, or Report a bug!](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Feature-Requests-and-Ideas).  Reading time: 1 minute.
+- [Request a feature, Share an idea, or Report a bug!](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Feature-Requests-and-Ideas)  Reading time: 1 minute.
