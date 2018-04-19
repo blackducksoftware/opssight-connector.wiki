@@ -1,19 +1,19 @@
-# OpsSight is designed to accomodate different funnels for images into its workqueue.
+# OpsSight is designed to accommodate different funnels for images into its work queue.
 
 The OpsSight image-getter container, also referred to as the image-facade, is responsible for obtaining tar files of docker images.
 
 The standard image-getter container requires access to the node's Docker daemon.  In order to provide this access, the image-getter is given elevated privileges by means of a service account.
 
 However, we recognize that in certain situations, *it is not desirable to give containers elevated privileges*. 
-And more importantly, there may be either more efficient or more flexible mechanisms for image retrieval which can be leveraged when one is aware of the inner workings of their build / image registration system.
+And more importantly, there may be either more efficient or more flexible mechanisms for image retrieval which can be leveraged when one is aware of the inner workings of their build/image registration system.
 
-Thus, the entire component which provides OpsSight's scanners with its input, the image-getter, is easily replaceable, and its behaviour can be guided by a few simple REST API calls.
+Thus, the entire component which provides OpsSight's scanners with its input, the image-getter, is easily replaceable, and its behavior can be guided by a few simple REST API calls.
 
 Thus, it is very easy to provide an alternate implementation of the image-getter API, which can be wrapped up into a new container and installed in place of the standard image-getter.
 
 Here's the contract you will need to implement to create an OpsSight compliant image-getter if you want to swap out the existing one.  
 
-As always, don't hesitate to contact blackduck support for questions on best practices for doing this, if you have any.
+As always, don't hesitate to contact Blackduck support for questions on best practices for doing this, if you have any.
 
 # REST API
 
