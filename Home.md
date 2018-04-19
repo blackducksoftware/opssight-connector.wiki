@@ -26,7 +26,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 **Basic Administration**
 
-6. [The core components of OpsSight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/Opsite-Core-Component-Descriptions). Reading time: 10 minutes.
+6. [The core components of OpsSight: Understanding the platform](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Core-Component-Descriptions). Reading time: 10 minutes.
 
 7. [Configuration of OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide). Reading time: 5 minutes.
 
