@@ -1,6 +1,12 @@
-Welcome to the opssight-connector wiki!  This is a great place to learn about and quickly get started with the Opssight product and its various configuration settings.  Contact your blackduck support team for formal documentation or specific questions.  See the About page if you want to learn more about this product, and aren't quite sure who to ask.
+Welcome to the opssight-connector developer guide (wiki)!  
 
-# Contents
+- This is a great place to learn about and quickly get started with the Opssight product and its various configuration settings.  
+- Contact your blackduck support team for formal documentation or specific questions.  
+- If you're interested in contributing to this wiki, create an issue with your suggested articles/changes, and a maintainer will vet/incorporate them (and of course credit you for your generosity).
+
+See the About page if you want to learn more about this product, and aren't quite sure who to ask.
+
+# OpsSight Developer Documentation
 
 **Introduction to OpsSight**
 
@@ -11,6 +17,8 @@ Welcome to the opssight-connector wiki!  This is a great place to learn about an
 **Installation**
 
 3. [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
+
+4. [Pre-installation note on Release Candidates](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).  Reading time: 3 minutes.
 
 4. [Installing the OpsSight Connector Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector-Installation-guide).  Reading time: 10 minutes.
 
