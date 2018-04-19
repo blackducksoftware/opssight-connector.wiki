@@ -6,9 +6,9 @@ The OpsSight connector can be customized at every level.  Logging, memory usage,
 
 Since major configuration isn't expected to be needed for most OpsSight users, we will highlight a few exceptions where "configuration hacking" might be a good idea:
 
-- You are running OpsSight in a prototypical environment (i.e. minishift or minikube), and only want to scan a small number of images.
-- You are running OpsSight with an extremely fast hub instance, an on premise KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the hub webapp, and OpsSight-scanner pods to their performance limits.
-- You are running on unusually large images, or you don't want to use the stock "image getter" (Image facade) and are providing your own.
+- You are running OpsSight in a prototypical environment (i.e. minishift or minikube), and only want to scan a small number of images
+- You are running OpsSight with an extremely fast hub instance, an on premise KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the Hub webapp, and OpsSight-scanner pods to their performance limits
+- You are running on unusually large images, or you don't want to use the stock "image getter" (Image facade) and are providing your own
 
 **Ok... Show me the Knobs!!!**
 
