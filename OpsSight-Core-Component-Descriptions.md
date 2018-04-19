@@ -28,7 +28,7 @@ The OpsSight connector containers are naive with respect to the overall system's
 
 The processor containers inform the core container of events, and poll it for completed processing.  The scan container polls the core container for work to be done, and updates the core container with the results of that work.  The image-processor and pod-processor are then able to resume their goal of annotating either images, or pods, based on the events they originally submitted to the core container.  The image-getter is a part of the scanner, and both live together in the same pod.  It can be replaced by a non-privileged implementation that is capable of getting docker image exports and saving them.
 
-For details on how to create your own image-getter, see this section: "Building a custom image-getter".
+For details on how to create your own image-getter, see this section: [Building a custom image-getter](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images).
 
 **OpsSight containers and their roles**
 
