@@ -6,7 +6,7 @@ The OpsSight Connector has a simple installation process that collects informati
 
  - a Kubernetes or OpenShift cluster
  - a correctly-configured `kubectl` or `oc` client (respectively) which is able to talk to the cluster with administrator credentials
- - a performant Black Duck Hub instance, which is accessible from the cluster.  Details on how to install an "Opsight compliant" hub are here:
+ - a performant Black Duck Hub instance, which is accessible from the cluster.  Details on how to install an "Opsight compliant" hub are here: https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide
  - in OpenShift a User with the '**Cluster Admin**' **Role**
  -- An example of how to add this Role to an existing user would be:
     `oc login -u system:admin oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
