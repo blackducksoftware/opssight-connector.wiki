@@ -14,14 +14,14 @@ Since major configuration isn't expected to be needed for most OpsSight users, w
 
 The configuration knobs are listed below.  We expect that the defaults which are shipped will work reasonablby well in the following scenario:
 
-- Your hub is performant, fast, and running in the same data center as OpsSight.
-- Your hub has at least 4 scanners, 4 jobrunners, 32GB of memory (4 cores) for the webapp, 10GB of memory (2 or more cores) for Postgres.
-- You have the correct user name, and password for your hub.
-- You are not using your hub for other use cases, you are not manually deleting scans on your hub, and you are not continuously restarting or rescheduling your hub (i.e. it is stable for several hours at a time).
+- Your hub is performant, fast, and running in the same data center as OpsSight
+- Your hub has at least 4 scanners, 4 jobrunners, 32GB of memory (4 cores) for the webapp, 10GB of memory (2 or more cores) for Postgres
+- You have the correct user name, and password for your hub
+- You are not using your hub for other use cases, you are not manually deleting scans on your hub, and you are not continuously restarting or rescheduling your hub (i.e. it is stable for several hours at a time)
 
-That said, deviating from the norm is expected, given that no two data centers are the same.  OpsSight is resilient enough to adjust and restart.  All configuration is injected via configmaps, and you can fine tune those configmaps after installation, and bounce pods as needed.  
+That said, deviating from the norm is expected, given that no two data centers are the same.  OpsSight is resilient enough to adjust and restart.  All configuration is injected via ConfigMaps, and you can fine tune those ConfigMaps after installation, and bounce pods as needed.  
 
-Changing these settings is only for advanced users, consult with blackduck support if you have any questions!
+Changing these settings is only for advanced users, consult with Blackduck support if you have any questions!
 
 **Knobs**
 
@@ -29,13 +29,13 @@ _**CPU usage**_
 
 Each container in a pod can specify the amount of CPU it requests on a node. The Kubernetes scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicores.
 
-CPU usage can be changed by modifying the appropriate value in the configmaps and restarting the containers.  The scanner container is the most likely to benefit from increased CPU availability; this will allow it to scan images more quickly.
+CPU usage can be changed by modifying the appropriate value in the ConfigMaps and restarting the containers.  The scanner container is the most likely to benefit from increased CPU availability; this will allow it to scan images more quickly.
 
 _**Memory usage**_
 
 By default, a container is able to consume as much memory on the node as possible. In order to improve placement of pods in the cluster, specify the amount of memory required for a container to run. The default memory request is 1.3 Gigabytes. 
 
-Memory usage can be changed by modifying the appropriate value in the configmaps and restarting the containers.
+Memory usage can be changed by modifying the appropriate value in the ConfigMaps and restarting the containers.
 The scanner container is the most likely container to require additional memory -- if it repeatedly fails to scan images due to memory limitations, it may benefit from increased memory resources.  If very large images need to be scanned (larger than 5 GBs), it may be beneficial to increase memory resources for the scanner containers.
 
 _**Log Level**_
@@ -58,7 +58,7 @@ The default Hub client timeout to download the scan client is _'120 seconds'_.
 
 The opssight-scanner containers bootstrap themselves by downloading a scan client from the Hub upon startup.  If they are unable to download a scan client, or are unable to quickly download a scan client, they will crash soon after startup.
 
-This setting controls the amount of time the HTTP request is allowed to take before it is automatically canceled and treated as an error.  This option may be changed by editing the configmap and restarting the opssight-scanner pods.
+This setting controls the amount of time the HTTP request is allowed to take before it is automatically canceled and treated as an error.  This option may be changed by editing the ConfigMap and restarting the opssight-scanner pods.
 
 _**Concurrent scan limit**_
 
@@ -66,10 +66,10 @@ The default concurrent scan limit is _'7'_.  This controls the maximum number of
 
 If the Hub which OpsSight is using is very performant, this number may be increased.  If the Hub is less performant, it may be necessary to decrease this number so that the Hub will not be overwhelmed.
 
-This option may be changed by editing the configmap and restarting the opssight-core pod.
+This option may be changed by editing the ConfigMap and restarting the opssight-core pod.
 
 _**OpenShift Internal Docker Registry**_
 
 This option only applies to OpenShift clusters.
 
-OpsSight is able to scan images which live in an OpenShift internal docker registry.  This registry must be specified in the `opssight-image-getter` config map in order to enable it to pull images from the registry.
+OpsSight is able to scan images which live in an OpenShift internal docker registry.  This registry must be specified in the `opssight-image-getter` ConfigMap in order to enable it to pull images from the registry.
