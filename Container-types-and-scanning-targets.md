@@ -10,9 +10,9 @@ Application images are typically lightly tested or non-verified images for sourc
 
 Examples of Application images:
 
-- A MySQL application used as the persistent store for a companies webapp.
+- A MySQL application used as the persistent store for a company's webapp.
 - A Zookeeper container which is used for consensus in a batch processing tool for processing offline transaction data.
-- A REST API server for a companies shopping cart functionality in one of its applications.
+- A REST API server for a company's shopping cart functionality in one of its applications.
 
 Examples of Infrastructure Images:
 
@@ -32,6 +32,21 @@ In other words: OpsSight focuses on scanning images which are available through 
 
 Workarounds:
 
+## Implement a custom Perceiver
+
+Perceivers are responsible for detecting and report images that need to be scanned.  A custom Perceiver would only need to report the docker image name and SHA of the images to the Perceptor.
+
+A custom perceiver is, in principle, be as simple as a `curl` command using the url of the desired Perceptor and including the Docker image information as the HTTP request body.  For more information on the Perceptor REST API, please refer to [the Perceptor API documentation](https://github.com/blackducksoftware/perceptor/blob/master/api/perceptor-swagger-spec.json).
+
+Note: assuming a standard OpsSight installation with a standard image facade, in addition to the image SHA, enough information will have to be reported to Perceptor to enable a Docker daemon to pull the image.  This includes: registry, user, and project.
+
+If the image will not be located in a registry, please refer to the next section!
+
+## Implement a custom image facade
+
+An image facade is responsible for making 
+
 ## Populate repo digest metadata on a case by case basis.
 
 ## Systematically triage your un-pullable images, by inspecting the perceptor API.
+
