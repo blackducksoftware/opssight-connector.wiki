@@ -44,9 +44,19 @@ If the image will not be located in a registry, please refer to the next section
 
 ## Implement a custom image facade
 
-An image facade is responsible for making 
+An image facade is responsible for making images available for scanning -- check [this page](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images) for more details on how exactly to build a custom image facade.
+
+When implementing a custom perceiver to report special images to Perceptor, a custom image facade can also be implemented to obtain tar files of those images without having to resort to pulling from an accessible Docker registry.  The custom image facade could:
+
+ - copy files from a location outside the cluster
+ - copy files compiled into itself
+ - be scheduled to run on specific nodes, the docker daemons of which are known to have images of interest
+ - be run as a DaemonSet to provide access to all docker daemons in the cluster
 
 ## Populate repo digest metadata on a case by case basis.
 
+Images which are not handled by a standard OpsSight installation can handled by a slightly augmented OpsSight installation.  See the "Implement a Custom Perceiver" section above.
+
 ## Systematically triage your un-pullable images, by inspecting the perceptor API.
 
+This information may be accessed from the Perceptor REST API at the `/model` path.  POSTing to this endpoint returns a JSON document which contains every image which has been reported to Perceptor, and its current status.    Using a tool such as `jq` or the JSON library of a general-purpose programming language, the desired images can be extracted.
