@@ -14,6 +14,8 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-Security-ACLs-in-Openshift-and-Kubernetes). Reading time: 20 minutes.
 
+- [OpsSight's world-view of Container types](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
+
 **Installation**
 
 - [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
