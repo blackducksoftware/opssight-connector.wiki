@@ -32,6 +32,6 @@ In other words: OpsSight focuses on scanning images which are available through 
 
 Workarounds:
 
-## ... 
+## Populate repo digest metadata on a case by case basis.
 
-## ... 
+## Systematically triage your un-pullable images, by inspecting the perceptor API.
