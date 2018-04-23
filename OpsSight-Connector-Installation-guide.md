@@ -27,9 +27,9 @@ Inside the opssight-connector repository is an install directory, under which th
 
 The simplest way to install the OpsSight connector is to run the install script in interactive mode:
 
-./install --prompt
+`./install --prompt -M`
 
-Note: It's strongly encouraged that users pass the `-M` flag to install the Prometheus Metrics as part of the OpsSight Connector installation.
+Note: It's strongly encouraged that users pass the `-M` flag to install the Prometheus Metrics as part of the OpsSight Connector installation, hence we show it as a default option above.
 
 This will start the OpsSight Connector installation process and prompt for 5 pieces of information:
 
@@ -45,7 +45,7 @@ Once the above information is provided the installer will begin the installation
 
 The OpsSight Connector can be installed without human interaction by passing the needed information via command line flags.  This is accomplished by running:
 
-./install --prompt --hub-host \<host\> --hub-user \<user\> --hub-password \<password\> --hub-port \<port\> --hub-max-concurrent-scans \<num\>
+`./install --hub-host <host> --hub-user <user> --hub-password <password> --hub-port <port> --hub-max-concurrent-scans <num> -M`
 
 The options correspond to the information that is asked when using the Interactive Install method:
 
@@ -54,6 +54,7 @@ The options correspond to the information that is asked when using the Interacti
 - user - The name of a user with _code-scanner_ access to the Black Duck Hub
 - password - The password for the user with _code-scanner_ access to the Black Duck Hub
 - num - The maximum number of scans that can be active at one time
+- M - Enable the prometheus metrics master.
 
 The installer will proceed with the installation process without prompting the user for any information.
 
@@ -77,3 +78,7 @@ By default the installer will configure the OpsSight Connector deployer with min
 
 - container-default-cpu - The amount of CPU to request for each OpsSight pod.  Defaults to 300m
 - container-default-memory - The amount of memory to request for each OpsSight pod.  Defaults to 1300Mi
+
+## Prometheus
+
+As mentioned, `-M` will enable a prometheus master to collect and visualize your metrics.  In almost all cases we recommend running this (unless you plan to collect metrics on your own or have another prometheus metrics master that you want to use).
