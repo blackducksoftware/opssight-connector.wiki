@@ -33,7 +33,7 @@ Note: It's strongly encouraged that users pass the `-M` flag to install the Prom
 
 This will start the OpsSight Connector installation process and prompt for 5 pieces of information:
 
-- Hub Server Host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.\<namespace\>.svc
+- Hub Server Host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.\<namespace\>.svc. From Black Duck Hub 4.5.0, it can be accessed from webserver.\<namespace\>.svc.
 - Hub Server Port - The port where the Black Duck Hub is listening for connections.  By default this is port 443
 - Hub User - The name of a user with _code-scanner_ access to the Black Duck Hub
 - Hub User Password - The password for the user with _code-scanner_ access to the Black Duck Hub
@@ -49,7 +49,7 @@ The OpsSight Connector can be installed without human interaction by passing the
 
 The options correspond to the information that is asked when using the Interactive Install method:
 
-- host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.\<namespace\>.svc
+- host - The host where the Black Duck Hub is running.  If the Black Duck Hub is running in the cluster but in a different namespace/project then it can be accessed by entering nginx-webapp-logstash.\<namespace\>.svc. From Black Duck Hub 4.5.0, it can be accessed from webserver.\<namespace\>.svc.
 - port - The port where the Black Duck Hub is listening for connections.  By default this is port 443
 - user - The name of a user with _code-scanner_ access to the Black Duck Hub
 - password - The password for the user with _code-scanner_ access to the Black Duck Hub
