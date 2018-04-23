@@ -27,7 +27,7 @@ Inside the opssight-connector repository is an install directory, under which th
 
 The simplest way to install the OpsSight connector is to run the install script in interactive mode:
 
-`./install --prompt -M`
+`./install.sh --prompt -M`
 
 Note: It's strongly encouraged that users pass the `-M` flag to install the Prometheus Metrics as part of the OpsSight Connector installation, hence we show it as a default option above.
 
@@ -45,7 +45,7 @@ Once the above information is provided the installer will begin the installation
 
 The OpsSight Connector can be installed without human interaction by passing the needed information via command line flags.  This is accomplished by running:
 
-`./install --hub-host <host> --hub-user <user> --hub-password <password> --hub-port <port> --hub-max-concurrent-scans <num> -M`
+`./install.sh --hub-host <host> --hub-user <user> --hub-password <password> --hub-port <port> --hub-max-concurrent-scans <num> -M`
 
 The options correspond to the information that is asked when using the Interactive Install method:
 
