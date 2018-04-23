@@ -12,7 +12,7 @@ Release candidates for the OpsSight connector are automatically deployed nightly
 
 In any case, if you follow the installation instructions, you can grab any release candidate by making sure that the image tags (json) file in your install tree ends in `-RC`.
 
-For example, to test the 1.0-RC tagged images, you would make your image-registry.json file look like so:
+For example, to test the 2.0.0-RC tagged images, you would make your image-registry.json file look like so:
 
 ```
 $ cat image-registry.json
@@ -21,30 +21,30 @@ $ cat image-registry.json
     {
       "name": "pod-perceiver",
       "image": "opssight-pod-processor",
-      "tag": "1.0.0-RC"
+      "tag": "2.0.0-RC"
     },
     {
       "name": "perceptor",
       "image": "opssight-core",
-      "tag": "1.0.0-RC"
+      "tag": "2.0.0-RC"
     },
     {
       "name": "perceptor-imagefacade",
       "image": "opssight-image-getter",
-      "tag": "1.0.0-RC"
+      "tag": "2.0.0-RC"
     },
     {
       "name": "perceptor-scanner",
       "image": "opssight-scanner",
-      "tag": "1.0.0-RC"
+      "tag": "2.0.0-RC"
     },
     {
       "name": "perceptor-protoform",
       "image": "opssight-deployer",
-      "tag": "1.0.0-RC"
+      "tag": "2.0.0-RC"
     }
   ]
 }
 ```
 
-Note that for releases, you don't want to run an RC, but rather "latest", or a frozen version (i.e. 1.0.0).   Thus, this page really targets the developer community, our engineering partners, and QA.  End users should work with blackduck support to make sure that they are always running the images which have been thoroughly tested and recommended in the current release cycle, and this generally means *not* running RC images in production.
+Note that for releases, you don't want to run an RC, but rather "latest", or a frozen version (i.e. 2.0.0).   Thus, this page really targets the developer community, our engineering partners, and QA.  End users should work with blackduck support to make sure that they are always running the images which have been thoroughly tested and recommended in the current release cycle, and this generally means *not* running RC images in production.
