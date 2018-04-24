@@ -1,13 +1,24 @@
-
 # Metrics overview
 
-Each OpsSight container publishes Prometheus metrics from an HTTP endpoint `/metrics`.  The OpsSight installer can be used to deploy an additional container, a Prometheus master which scrapes metrics from each OpsSight container.  This also provides a simplistic, default UI.  However, advanced users may desire a metrics UI with preset dashboards.  This can be easily layered on top of the prometheus master using a solution such as Grafana.
+## OpsSight provides metrics for every critical process in the scanning state-machine
+
+Each OpsSight container publishes Prometheus metrics from an HTTP endpoint `/metrics`.  
+
+To federate these metrics, a prometheus master can be used, and for convenience,  the OpsSight installer can be a Prometheus master which scrapes metrics from each OpsSight container.  
+
+This also provides a simplistic, default UI.
+
+### Roll your own UI or alerts on top of OpsSight metrics
+
+*However, advanced users may desire a metrics UI with preset dashboards.  This can be easily layered on top of the prometheus master using a solution such as Grafana.*
+
+If you want to mix and match your own prometheus master, you can easily borrow the configuration in the YAML file that ships with OpsSight for prometheus.
 
 The OpsSight metrics provide a very information-dense view of what is happening in the cluster, in the Hub, and in OpsSight.
 
-# Enabling metrics
+# Enabling metrics on OpsSight
 
-You can enable metrics when using the standard OpsSight installer.
+You can enable the prometheus metrics master aggregator, which will show you graphs and plots of any arbitrary OpsSight connector status metric, when using the standard OpsSight installer, using the `-M` option upon installation.
 
 If you have already deployed OpsSight without metrics, you can simply add a Prometheus deployment which has a target for each OpsSight container.
 
