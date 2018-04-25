@@ -50,4 +50,5 @@ $ cat image-registry.json
 Note that for releases, you don't want to run an RC, but rather "latest", or a frozen version (i.e. 2.0.0).   Thus, this page really targets the developer community, our engineering partners, and QA.  End users should work with blackduck support to make sure that they are always running the images which have been thoroughly tested and recommended in the current release cycle, and this generally means *not* running RC images in production.
 
 # Automation of release candidate
-![OpsSight Connector automation](/Users/manikan/Desktop/OpsSight-Connect-Automation.png)
+
+![OpsSight Connector automation](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/OpsSight-Connect-Automation.png)
