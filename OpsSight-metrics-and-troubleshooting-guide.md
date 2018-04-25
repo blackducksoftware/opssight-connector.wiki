@@ -1,6 +1,6 @@
 # Metrics overview
 
-## OpsSight provides metrics for every critical process in the scanning state-machine
+## OpsSight provides metrics for every critical process in its scanning 'state-machine'.
 
 Each OpsSight container publishes Prometheus metrics from an HTTP endpoint `/metrics`.  
 
