@@ -10,8 +10,9 @@ The OpsSight Connector has a simple installation process that collects informati
  - in OpenShift a User with the '**Cluster Admin**' **Role**
  -- An example of how to add this Role to an existing user would be:
     `oc login -u system:admin oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
+ - in Kubernetes, a user with the ability to create ClusteRoleBinding objects, in the namespace you are installing OpsSight in, which have `cluster-admin` rights.   
+ -- Note that this means, for kubernetes 1.9+ users, you may have to modify the `/opt/jay/opssight-connector-2.0.0/install/common/rbac.yaml.sh` files to use `apiVersion: rbac.authorization.k8s.io/v1`,  instead of `apiVersion: rbac.authorization.k8s.io/v1beta1`, since v1beta1 APIs may not work in certain newer clusters.
 
-# Install Procedure
 
 Opssight has an interactive installer which is self explanatory to run.
 
