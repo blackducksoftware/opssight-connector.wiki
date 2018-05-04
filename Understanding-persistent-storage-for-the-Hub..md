@@ -1,0 +1,120 @@
+# Blackduck's Hub product, an essential component of OpsSight, requires persistent storage.
+
+Although OpsSight's scanning and annotation capability is wholly dependent on etcd (i.e. it ultimately stores all annotation data in Kubernetes or Openshift, not in the hub), the Blackduck Hub itself is what generates and stores all your vulnerability data.
+
+The Hub needs persistent storage.
+
+## A list of storage volumes that are replaced in the Hub for production deployments.
+
+The following lists the `emptyDir` stanzas that you will replace with persistentVolumeClaim, HostPath, or other Volume types before deploying the hub to production.
+
+```
+postgres-persistent-vol 100G (or more, talk to support if you have large scan volumes)
+dir-webserver 100M
+dir-webapp 100M
+solr-dir 100M
+dir-registration 100M
+dir-zookeeper 100M
+dir-scan 100M
+dir-authentication 100M
+```
+
+If you are well versed in kubernetes storage, you can use the above as a guideline and easily setup storage for these emptyDir volumes on your own.  If not, or if you simply need a refresher on how kubernetes volumes and PVCs work, read on.
+
+# Example: Configuring persistent storage for OpsSight's CFSSL container in a production scenario
+
+In this article, we will present two examples of how to use persistent storage for cloud native environments with Opssight.  One with dynamic storage, and one with NFS based storage.
+
+### Example of attaching an NFS PVC
+
+For NFS, a common pattern is to have a large filer dedicated to individual apps, or teams.  Although dynamic storage is easier to maintain for large scale clusters, NFS is often used because it is simple, and backwards compatible with other storage idioms.
+
+To setup NFS as your base storage platform for the hub, you can do the following.
+
+1) Set up an NFS storage filer.
+2) Create a `blackduck` (or other obvious root directory) under your exported directory (you can find this in /etc/exports).
+2) Create a persistent volume, and a corresponding claim, like so:
+
+```
+apiVersion: v1
+kind: PersistentVolume
+metadata:
+  name: nfs-pv-new
+spec:
+  capacity:
+    storage: 1Gi
+  accessModes:
+    - ReadWriteMany
+  nfs:
+    server: 10.128.0.11 
+    path: "/data/blackduck/cfssl"
+```
+And now, create several persistent volume claims, one for each volume you are replacing:
+
+Note, you'll want to replace "cfssl" with a pod name that resembles the volume you are replacing.
+
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: dir-cfssl-pvc
+  annotations:
+    volume.beta.kubernetes.io/storage-class: ""
+spec:
+  accessModes:
+  - ReadWriteMany
+  resources:
+    requests:
+      storage: 500Mi
+```
+
+In the above example, the directory for CFSSL cert storage will be reachable in your NFS filer `/data/blackduck/cfssl`.
+
+### Example of attaching a Dynamic Storage PVC  
+
+For dynamic storage, you can follow the exact same instructions above, with two exceptions:
+
+- Replace `ReadWriteMany` with `ReadWriteOnce` in each claim.
+- Remove `volume.beta.kubernetes.io/storage-class: ""` entirely, its not needed for dynamic storage.
+
+The nice thing here is, you don't need to create a volume at all!
+
+Thus, for dynamic storage, you will just create PersistentVolumeClaims for each directory in the deployments.  Make sure that all of your PVCs are bound, running `kubectl get pvc` in your hub namespace.
+
+That is, you will make the following PVC, without making *any* corresponding PV, to set up storage for cfssl.
+
+```
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: dir-cfssl-pvc
+spec:
+  accessModes:
+  - ReadWriteOnce
+  resources:
+    requests:
+      storage: 100Mi
+```
+
+## Finally, set the PVC stanza in your the corresponding YAML file.
+
+Regardless of wether your PVC was created with a backing volume, or with dynamic storage, you will need to modify the PVC for your container once you set its storage up.
+
+```
+       spec:
+         volumes:
+         - persistentVolumeClaim:
+             claimName: dir-cfssl
+           name: dir-cfssl
+         containers:
+```
+
+# Before you install the hub
+
+Now, when you create your hub containers, you should see that each one of your pods schedules with attached storage.  To make sure your PVCs are correctly working, you should see something like this:
+
+```
+[19:30:49] training:hub git:(master*) $ kubectl get pvc -n myhub
+NAME            STATUS    VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   AGE
+gce-dir-cfssl   Bound     pvc-76cc17b1-4fcf-11e8-a4df-42010a80007a   1Gi        RWO            standard       15m
+```
