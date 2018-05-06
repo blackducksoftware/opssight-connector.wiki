@@ -59,3 +59,8 @@ Response body:
 }
 ```
 
+# Sounds kind of theoretical ... does this really work, and if so, is there an example I can just borrow?
+
+Yes ! A sample image facade which uses a "Container Scraping" process, which need *NO PRIVILEGED ACCESS* is demonsstrated fully here https://github.com/blackducksoftware/perceptor-oc-imagefacade, and was created recently as a "hack day" project by our engineers.
+
+It can be used to exemplify (1) How easy it is to plug in your own image facade, and (2) a mode of running OpsSight which has no dependency on privileged containers, or even on docker itself.  We encourage you to come up with your own creative ways of 'feeding' images to OpsSight.  If you want help with ideas, you can contact support or file an upstream github issue in the perceptor-scanner repository.
