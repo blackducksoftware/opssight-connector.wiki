@@ -50,6 +50,11 @@ SELECT pid, age(clock_timestamp(), query_start),query FROM pg_stat_activity WHER
 If you see that any queries are taking more then 20 minutes to run, you can send them to blackduck support.  for finer grained tuning information, you can use a tool like PGHero, as described below.
 
 ## Using PGHero
+
+PGHero is one of the easist tools to use to get a quick view of what might be slow, at a glance.
+
+![pghero](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/pghero.png)
+
 If you have external (password) database access, you can run a tool such as pghero, which is a container that directly can look at your postgres settings and help you see slow running queries and easily view your tuning parameters.
 
 ```
