@@ -41,7 +41,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Dealing with non-homogenous data center topologies](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Scanning-complex-data-center-zones-and-topologies.).  Reading time: 5 minutes.
 
-- [Reasoning about the hub at large scales](https://github.com/blackducksoftware/opssight-connector/wiki/Setting-up-an-Ingress-Controller-for-OpsSight-for-Hub-or-Prometheus-access)
+- [Reasoning about the hub at large scales](https://github.com/blackducksoftware/opssight-connector/wiki/Reasoning-about-the-Hub-at-large-scales)
 
 **About**
 
