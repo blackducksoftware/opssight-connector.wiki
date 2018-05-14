@@ -3,6 +3,7 @@ Welcome to the opssight-connector developer guide (wiki)!
 - This is a great place to learn about and quickly get started with the Opssight product and its various configuration settings.  
 - Contact your blackduck support team for formal documentation or specific questions.  
 - If you're interested in contributing to this wiki, create an issue with your suggested articles/changes, and a maintainer will vet/incorporate them (and of course credit you for your generosity).
+- Note that If you're looking for information about OpsSight 1x, you can find it here https://github.com/blackducksoftware/ose-scanner.
 
 See the About page if you want to learn more about this product, and aren't quite sure who to ask.
 
