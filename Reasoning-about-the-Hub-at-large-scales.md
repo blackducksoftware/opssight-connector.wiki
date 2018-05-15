@@ -4,7 +4,7 @@ Blackduck's hub is used by customers to scan anywhere from 1 project to 1000s of
 
 Since the hub's data is relationally managed, there are some instances where you might want to interact with postgres, to see how its doing.  
 
-This is an advanced topic, if you're not comfortable with performance tuning, you might be better off contacting blackduck support for direct assistance.
+This is an advanced topic, if you're not comfortable with interacting with or performance tuning around relational databases, you might be better off contacting blackduck support for direct assistance.
 
 # Blackduck Hub is heavily reliant on Postgres
 
