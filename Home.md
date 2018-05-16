@@ -1,7 +1,7 @@
-Welcome to the opssight-connector developer guide (wiki)!  
+Welcome to the opssight-connector Developer's Guide (wiki)!  
 
-- This is a great place to *learn about and quickly get started with the Opssight product* and its various configuration settings.  
-- Contact your blackduck support team for *formal documentation* or specific questions.  
+- This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.  
+- Contact your Black Duck support team for *formal documentation* or specific questions.  
 - If you're interested in contributing to this wiki, *create an issue* with your suggested articles/changes, and a maintainer will vet/incorporate them (and of course credit you for your generosity).
 - Note that *if you're looking for information about OpsSight 1x*, you can find it here https://github.com/blackducksoftware/ose-scanner.
 
@@ -19,7 +19,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 **Installation**
 
-- [Setting up the hub for opsight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
+- [Setting up the hub for OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
 
 - [Pre-installation note on Release Candidates](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).  Reading time: 3 minutes.
 
@@ -33,7 +33,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Configuration of OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Configuration-and-tuning-guide). Reading time: 5 minutes.
 
-**Building your own distributed scanning platform on top of opsight**
+**Building your own distributed scanning platform on top of OpsSight**
 
 - [Image Sources for OpsSight and how to modify them](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Images).  Reading time: 1 minute.
 
@@ -43,7 +43,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Setting up an Ingress Controller for the hub or OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/Setting-up-an-Ingress-Controller-for-the-Hub-or-OpsSight).  Reading time: 5 minutes.
 
-- [Reasoning about the hub at large scales](https://github.com/blackducksoftware/opssight-connector/wiki/Reasoning-about-the-Hub-at-large-scales). Reading time: 10 minutes.
+- [Reasoning about the Hub at large scales](https://github.com/blackducksoftware/opssight-connector/wiki/Reasoning-about-the-Hub-at-large-scales). Reading time: 10 minutes.
 
 - [Alternate OpsSite Deployment models](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies.). Reading time: 5 minutes.
 
