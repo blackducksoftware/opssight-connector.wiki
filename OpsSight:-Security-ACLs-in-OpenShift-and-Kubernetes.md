@@ -2,7 +2,7 @@
 
 OpsSight's core architecture is agnostic to Kubernetes/OpenShift.
 
-When you install it, the components running in your cluster will reflect the installation path you choose. (For example, if you install the OpenShift version of OpsSight, you will have an 'image-processor' which is specific to - and only meaningful in - an OpenShift environment.)
+When you install it, the components running in your cluster will reflect the installation path you choose. (For example, if you install the OpenShift version of OpsSight, you will have an 'image-processor' that is specific to - and only meaningful in - an OpenShift environment.)
 
 Although these developer documents are not intended to replace the documentation for your cluster manager, since OpsSight is a security product, we will give a fairly thorough treatment of at least two aspects of cloud native security authorization: service accounts and RBAC implementation.
 
