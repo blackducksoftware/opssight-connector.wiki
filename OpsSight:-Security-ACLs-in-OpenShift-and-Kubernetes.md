@@ -18,9 +18,9 @@ At the root of both OpenShift and Kubernetes are the concepts of (1) Service Acc
 
 An `oc policy` command simply adds a role, or a security context constraint to a particular user type.  In other words, it is a simple mechanism for associating a service account, which ultimately is associated with a pod that runs, to the permissions API calls that are needed.
 
-## Does Kubernetes have an equivalent for the oc policy command which it grants?
+## Does Kubernetes have an equivalent for the oc policy command that it grants?
 
-Although there has been some work around this, and some clusters may have different higher level RBAC implementations, for Kubernetes, OpsSight simply creates RBAC objects directly, and does not use any higher level tooling to attach service accounts to permissioned API calls.  If you're interested in seeing how higher level security commands can be run in Kubernetes, you can find that information here https://kubernetes.io/docs/concepts/policy/pod-security-policy/.
+Although there has been some work around this, and some clusters may have different higher-level RBAC implementations, for Kubernetes, OpsSight simply creates RBAC objects directly, and does not use any higher-level tooling to attach service accounts to permissioned API calls.  If you're interested in seeing how higher-level security commands can be run in Kubernetes, you can find that information here https://kubernetes.io/docs/concepts/policy/pod-security-policy/.
 
 ## How can I fine-tune or modify the permissions and security constraints which OpsSight grants?
 
