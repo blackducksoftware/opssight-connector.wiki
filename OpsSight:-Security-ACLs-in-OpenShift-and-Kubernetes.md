@@ -6,7 +6,7 @@ When you install it, the components running in your cluster will reflect the ins
 
 Although these developer documents are not intended to replace the documentation for your cluster manager, since OpsSight is a security product, we will give a fairly thorough treatment of at least two aspects of cloud native security authorization: service accounts and RBAC implementation.
 
-# How are security ACL's granted/utilized by OpsSight in Kubernetes/OpenShift?
+# How are security ACLs granted/utilized by OpsSight in Kubernetes/OpenShift?
 
 In order to understand how OpsSight will be leveraging privileged security ACLs, you must first understand the basic primitives of OpenShift and Kubernetes security.
 
