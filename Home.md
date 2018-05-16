@@ -19,7 +19,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 **Installation**
 
-- [Setting up the hub for OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
+- [Setting up the Hub for OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Blackduck-Hub-Installation-Guide). Reading time: 5 minutes.
 
 - [Pre-installation note on Release Candidates](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).  Reading time: 3 minutes.
 
