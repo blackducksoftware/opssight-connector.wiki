@@ -45,7 +45,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Reasoning about the hub at large scales](https://github.com/blackducksoftware/opssight-connector/wiki/Reasoning-about-the-Hub-at-large-scales). Reading time: 10 minutes.
 
-- [Alternate OpsSight Deployment models](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies.)
+- [Alternate OpsSite Deployment models](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies.)
 
 **About**
 
