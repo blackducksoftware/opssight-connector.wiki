@@ -39,7 +39,7 @@ openshift/
   image-registry.json
 ```
 
-Administrators can thus, before installation, run/modify any of the rbac or policy scripts in a staging environment as needed.  Indeed, if an administrator is customizing OpsSight in any way, for example running a custom image facade, changing or adding a new processor, they may want or need to change the default RBAC constructs that are automatically installed by default.
+Administrators can thus, before installation, run/modify any of the RBAC or policy scripts in a staging environment as needed.  Indeed, if an administrator is customizing OpsSight in any way, for example running a custom image facade, changing or adding a new processor, they may want or need to change the default RBAC constructs that are automatically installed by default.
 
 *Note that Black Duck can't guarantee that OpsSight will work as intended with any arbitrary set of RBAC changes.  If you aren't 100% sure about what you are doing, you should make any such modifications with consultation from Black Duck Support*.
 
