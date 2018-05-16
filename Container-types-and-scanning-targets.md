@@ -8,7 +8,7 @@ In the OpsSight 2.0+ worldview, container images in an OpenShift or Kubernetes c
 
 ## Application Images
 
-Application images are typically lightly tested or non-verified images for source code that are meant not to providing any networking, disk, orchestration, or container-runtime functionality.
+Application images are typically lightly tested or non-verified images for source code that do not provide any networking, disk, orchestration, or container-runtime functionality.
 
 Examples of Application images:
 
