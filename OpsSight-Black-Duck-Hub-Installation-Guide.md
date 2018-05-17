@@ -8,6 +8,6 @@
 
 # Installation of the Hub
 
-OpsSight comes bundled with Hub orchestration YAML files, which come from https://github.com/blackducksoftware/hub , with customizations for OpsSight's higher memory and CPU requirements.
+OpsSight comes bundled with Hub orchestration YAML files, which come from https://github.com/blackducksoftware/hub with customizations for OpsSight's higher memory and CPU requirements.
 
 The README.md file in your `install/hub/` directory, from this repository, has concise directions to quickly get up and running with the Hub.
