@@ -1,14 +1,14 @@
 # OpsSight release builds are available every night!
 
-If you want a downstream release of OpsSight, they are readily available every night.
+Downstream releases of the OpsSight Connector are produced nightly.
 
-This page will explain how to test a release candidate of OpsSight.
+This page explains how to test a release candidate of the OpsSight Connector.
 
-If you are truly adventurous, you can also test upstream releases, but that is out of the scope of this document (see the table of contents for references on how to get involved in upstream if you want to).
+If you are truly adventurous, you can also test upstream releases, but that is out of the scope of this document (see the table of contents for references on how to get involved in upstream projects if you want to).
 
-# Acquiring, and testing, a release candidate
+# Acquiring and testing a release candidate
 
-Release candidates for the OpsSight connector are automatically deployed nightly.  These may not contain all of the latest perceptor features, and are only updated in the source tree every few days (eventually, we hope to completely automate the flow of upstream->downstream bits, stay tuned).
+Release candidates for the OpsSight Connector are automatically deployed nightly.  These may not contain all of the latest [Perceptor](https://github.com/blackducksoftware/perceptor) features, and are only updated in the source tree every few days (eventually, we hope to completely automate the flow of upstream->downstream bits - stay tuned).
 
 In any case, if you follow the installation instructions, you can grab any release candidate by making sure that the image tags (json) file in your install tree ends in `-RC`.
 
@@ -47,7 +47,7 @@ $ cat image-registry.json
 }
 ```
 
-Note that for releases, you don't want to run an RC, but rather "latest", or a frozen version (i.e. 2.0.0).   Thus, this page really targets the developer community, our engineering partners, and QA.  End users should work with blackduck support to make sure that they are always running the images which have been thoroughly tested and recommended in the current release cycle, and this generally means *not* running RC images in production.
+Note that for releases, you don't want to run an RC, but rather "latest", or a frozen version (i.e. 2.0.0).   Thus, this page really targets the developer community, our engineering partners, and QA.  End users should work with Black Duck support to make sure that they are always running the images which have been thoroughly tested and recommended in the current release cycle, and this generally means *not* running RC images in production.
 
 # Automation of release candidate
 
