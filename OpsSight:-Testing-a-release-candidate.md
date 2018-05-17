@@ -51,6 +51,6 @@ Note that for releases, you don't want to run an RC, but rather "latest", or a f
 
 # Automation of release candidate
 
-The automation of the release candidate will follow the below process
+The automation of the release candidate will follow the process, below:
 
 ![OpsSight Connector automation](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/OpsSight-Connect-Automation.png)
