@@ -1,13 +1,13 @@
 **OpsSight Configuration Overview**
 
-The OpsSight Connector can be customized at every level.  Logging, memory usage, CPU, timeouts and other fields can be changed any time to tune it for your cluster.  When you first install OpsSight, reasonable defaults are picked for you, and taken in from your command-line input.  Once OpsSight is running, you can manually edit the ConfigMap entities for OpsSight.  Each pod in OpsSight has its *own* ConfigMap, and understanding the configuration parameters, or playing with them in a test cluster, can give you insight into how OpsSight works, as well as how you might best set up or evolve your production cluster's configuration over time.
+The OpsSight Connector can be customized at every level.  Logging, memory usage, CPU, timeouts and other fields can be changed any time to tune OpsSight for your cluster.  When you first install OpsSight, reasonable defaults are picked for you, and taken in from your command-line input.  Once OpsSight is running, you can manually edit the ConfigMap entities for OpsSight.  Each pod in OpsSight has its *own* ConfigMap, and understanding the configuration parameters, or playing with them in a test cluster, can give you insight into how OpsSight works, as well as how you might best set up or evolve your production cluster's configuration over time.
 
 **Use cases for custom configuration**
 
 Since major configuration isn't expected to be needed for most OpsSight users, we will highlight a few exceptions where "configuration hacking" might be a good idea:
 
 - You are running OpsSight in a prototypical environment (i.e. minishift or minikube), and only want to scan a small number of images
-- You are running OpsSight with an extremely fast Hub instance, an on premise KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the Hub webapp, and OpsSight-scanner pods to their performance limits
+- You are running OpsSight with an extremely fast Hub instance, an on-premises KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the Hub webapp, and OpsSight-scanner pods to their performance limits
 - You are running on unusually large images, or you don't want to use the stock "image getter" (Image facade) and are providing your own
 
 **Ok... Show me the Knobs!!!**
@@ -64,7 +64,7 @@ _**Concurrent scan limit**_
 
 The default concurrent scan limit is _'7'_.  This controls the maximum number of concurrent scans that OpsSight will perform, in order to prevent the Hub from being overloaded.
 
-If the Hub which OpsSight is using is very performant, this number may be increased.  If the Hub is less performant, it may be necessary to decrease this number so that the Hub will not be overwhelmed.
+If the Hub that OpsSight is using is very performant, this number may be increased.  If the Hub is less performant, it may be necessary to decrease this number so that the Hub will not be overwhelmed.
 
 This option may be changed by editing the ConfigMap and restarting the opssight-core pod.
 
@@ -72,4 +72,4 @@ _**OpenShift Internal Docker Registry**_
 
 This option only applies to OpenShift clusters.
 
-OpsSight is able to scan images which live in an OpenShift internal docker registry.  This registry must be specified in the `opssight-image-getter` ConfigMap in order to enable it to pull images from the registry.
+OpsSight is able to scan images which live in an OpenShift internal Docker registry.  This registry must be specified in the `opssight-image-getter` ConfigMap in order to enable it to pull images from the registry.
