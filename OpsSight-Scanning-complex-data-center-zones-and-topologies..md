@@ -38,5 +38,5 @@ spec:
 
 - After this is done, you'll want to *edit* the *name* of the ConfigMap that your scanner is using, and then create this ConfigMap, based on the default OpsSight scanner's ConfigMap.  Once you change the name of the ConfigMap being used, your pod should (eventually) be rebooted.  It should then be running (1) on a node in the my.pds.opssightnode collection, with (2) special registry credentials if they are needed.
 
-Note that the OpsSight stock installer doesn't support these custom topologies, so you'll need to maintain this custom scanner deployment on your own.  However, the good news, is that perceptor and your perceivers will readily be able to consume the scan results for these images, so there are no other changes you will need to make in order to support complex registry topologies.
+Note that the OpsSight stock installer doesn't support these custom topologies, so you'll need to maintain this custom scanner deployment on your own.  However, the good news is that perceptor and your perceivers will readily be able to consume the scan results for these images, so there are no other changes you will need to make in order to support complex registry topologies.
 
