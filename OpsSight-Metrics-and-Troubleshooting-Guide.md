@@ -18,7 +18,7 @@ The OpsSight metrics provide a very information-dense view of what is happening 
 
 # Enabling metrics on OpsSight
 
-You can enable the prometheus metrics master aggregator, which will show you graphs and plots of any arbitrary OpsSight connector status metric, when using the standard OpsSight installer, using the `-M` option upon installation.
+You can enable the Prometheus metrics master aggregator, which will show you graphs and plots of any arbitrary OpsSight connector status metric, when using the standard OpsSight installer, using the `-M` option upon installation.
 
 If you have already deployed OpsSight without metrics, you can simply add a Prometheus deployment which has a target for each OpsSight container.
 
@@ -40,7 +40,7 @@ Visiting this URL in your browser will load a barebones, default Prometheus UI.
 
 Metrics are a great help in finding and triaging issues.
 
-For example, let's imagine that your OpsSight is temporarily unable to talk to your hub.  How do you figure out what that problem is?
+For example, let's imagine that your OpsSight is temporarily unable to talk to your Hub.  How do you figure out what that problem is?
 
 Here's a really useful metric -- try pulling it up in the Prometheus UI using `perceptor_core_status_gauge`.  It will tell you whether anything is getting processed, and whether there are errors (and if so, where).
 
@@ -48,7 +48,7 @@ Here's a really useful metric -- try pulling it up in the Prometheus UI using `p
 
 Notice how the number of images scanned has flatlined for several hours.  This means that no images are getting scanned.  But what is causing this?  We can see that scans are being started, and the scan client is successfully finishing, so where is the error coming from?
 
-The perceptor_core_http_hub_requests metric shows whether or not the OpsSight-Core is able to talk to the hub.  
+The perceptor_core_http_hub_requests metric shows whether or not the OpsSight-Core is able to talk to the Hub.  
 
 ![hub errors](https://github.com/blackducksoftware/opssight-connector/blob/master/docs/images/hub_errors.png)
 
