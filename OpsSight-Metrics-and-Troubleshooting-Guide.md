@@ -4,15 +4,15 @@
 
 Each OpsSight container publishes Prometheus metrics from an HTTP endpoint `/metrics`.  
 
-To federate these metrics, a prometheus master can be used, and for convenience,  the OpsSight installer can be a Prometheus master which scrapes metrics from each OpsSight container.  
+To federate these metrics, a Prometheus master can be used, and for convenience, the OpsSight installer can be a Prometheus master which scrapes metrics from each OpsSight container.  
 
 This also provides a simplistic, default UI.
 
 ### Roll your own UI or alerts on top of OpsSight metrics
 
-*However, advanced users may desire a metrics UI with preset dashboards.  This can be easily layered on top of the prometheus master using a solution such as Grafana.*
+*However, advanced users may desire a metrics UI with preset dashboards.  This can be easily layered on top of the Prometheus master using a solution such as Grafana.*
 
-If you want to mix and match your own prometheus master, you can easily borrow the configuration in the YAML file that ships with OpsSight for prometheus.
+If you want to mix and match your own Prometheus master, you can easily borrow the configuration in the YAML file that ships with OpsSight for Prometheus.
 
 The OpsSight metrics provide a very information-dense view of what is happening in the cluster, in the Hub, and in OpsSight.
 
