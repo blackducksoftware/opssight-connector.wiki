@@ -1,40 +1,39 @@
-# What is "large scale"  for the hub ?
+# What is "large scale" for the Hub?
 
-Blackduck's hub is used by customers to scan anywhere from 1 project to 1000s of projects. 
+Black Duck's Hub is used by customers to scan anywhere from 1 project to 1000s of projects. 
 
-Since the hub's data is relationally managed, there are some instances where you might want to interact with postgres, to see how its doing.  
+Since the Hub's data is relationally managed, there are some instances where you might want to interact with postgres, to see how its doing.  
 
-This is an advanced topic, if you're not comfortable with interacting with or performance tuning around relational databases, you might be better off contacting blackduck support for direct assistance.
+This is an advanced topic - if you're not comfortable with performance tuning relational databases, you might be better off contacting Black Duck support for direct assistance.
 
-# Blackduck Hub is heavily reliant on Postgres
+# Black Duck Hub is heavily reliant on Postgres
 
-When running OpsSight at large scales, you'll want to tune a few things.
-
+When running OpsSight at large scales, you'll want to tune a few things:
 - scan services
 - jobrunner services
 - postgres parameters and cores
 
-In general, you'll first want to poke around in the hub, and then, if you think there's a problem in the database, you can check your postgres database.
+In general, you'll first want to poke around in the Hub, and then, if you think there's a problem in the database, you can check your postgres database.
 
-# How should I tune postgres for high performance ? 
+# How should I tune postgres for high performance? 
 
-The simplest thing to set initially is to make sure your `shared_buffers` to 25% of your total system RAM.  Its default is otherwise generally lower.  You also may want to either limit or increase the total number of connections postgres allows.  If you have lots of jobrunners, you might end up getting 100s of connections to your database, which may not scale well in terms of wether or not your postgres instance can handle it.
+The simplest thing to set initially is to make sure your `shared_buffers` to 25% of your total system RAM.  Its default is generally lower.  You also may want to either limit or increase the total number of connections postgres allows.  If you have lots of jobrunners, you might end up getting 100s of connections to your database, which may not scale well in terms of whther or not your postgres instance can handle it.
 
 In our experience, even with a postgres that has several cores, reducing the query load is a better performance optimization then increasing the hardware specification.
 
-# Where should I look to tell how my hub is doing ?
+# Where should I look to tell how my Hub is doing?
 
 - If the dashboard is routinely taking more then 45 seconds to load.
-- Several or all jobs that are running do not seem to be making progress, based on log data or based on the progress meters in the hub UI.
+- Several or all jobs that are running do not seem to be making progress, based on log data or based on the progress meters in the Hub UI.
 
-# How can I know if my database is oversubscribed ?
+# How can I know if my database is oversubscribed?
 
 ## Using just a terminal
 
-An easy place to start is by exec'ing into your postgres (if your in a container, use `kubectl exec` to create a `/bin/sh` shell).  From there, run `top` and take a look at a few parameters.
+An easy place to start is by exec'ing into your postgres (if you are in a container, use `kubectl exec` to create a `/bin/sh` shell).  From there, run `top` and take a look at a few parameters.
 
-- Is you're load average consistently above 10 ? 
-- Is you're CPU % or memory usage hovering in the high 90th percentiles ? 
+- Is your load average consistently above 10? 
+- Is your CPU % or memory usage hovering in the high 90th percentiles? 
 - Is the of disk space `df -h` running out?
 
 If any of these are true, you can assume that your database needs more resources in one way or other.  To dive deeper, read on.
@@ -47,11 +46,11 @@ You can quickly get a sense of what queries are taking a long time by running:
 SELECT pid, age(clock_timestamp(), query_start),query FROM pg_stat_activity WHERE query != '<IDLE>' AND query NOT ILIKE '%pg_stat_activity%' ORDER BY query_start desc;
 ```
 
-If you see that any queries are taking more then 20 minutes to run, you can send them to blackduck support.  for finer grained tuning information, you can use a tool like PGHero, as described below.
+If you see that any queries are taking more then 20 minutes to run, you can send them to Black Duck Support.  For finer-grained tuning information, you can use a tool like PGHero, as described below.
 
 ## Using PGHero
 
-PGHero is one of the easist tools to use to get a quick view of what might be slow, at a glance.
+PGHero is one of the easist tools to use to get a quick view of what might be slow.
 
 ![pghero](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/pghero.png)
 
@@ -104,4 +103,4 @@ items:
     loadBalancer: {}
 ```
 
-Once pghero is running, you can go to the "Overview" page, and see how many long running queries are running.  Note that you can easily just run it as a standard docker command as well if you don't want to run it in your cluster (`docker run -ti -e DATABASE_URL=postgres://myusername:mypassword@perfhub.1234.us-east-1.rds.amazonaws.com:5432/bds_hub -p 8080:8080 ankane/pghero`).
+Once pghero is running, you can go to the "Overview" page, and see how many long-running queries are running.  Note that you can easily just run it as a standard docker command as well if you don't want to run it in your cluster (`docker run -ti -e DATABASE_URL=postgres://myusername:mypassword@perfhub.1234.us-east-1.rds.amazonaws.com:5432/bds_hub -p 8080:8080 ankane/pghero`).
