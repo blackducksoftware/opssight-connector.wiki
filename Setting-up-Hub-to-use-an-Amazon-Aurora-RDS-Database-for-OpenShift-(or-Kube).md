@@ -38,8 +38,10 @@
 *  In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database, you can create a Secret using the following command.  Modify the command to meet your actual passwords and namespace your Black Duck Powered by Synopsys Hub is running in within your OpenShift cluster (the -n option below):
 *  oc create secret generic db-creds --from-literal=blackduck=blackduck123! --from-literal=blackduck_user=blackduck123! -n joel-2
 *  In the case where your Hub Containers were already running and you're switching from a local DB to a remote DB you'll need to:
-Stop all the Hub running PODs (in Deployments, Scale down each Deployment to 0)
-Delete the existing Secret like so 'oc delete secret db-creds'
-Reload the new Secret with the new/updated Secrets running the 'oc create secret' command from above ^ ^ ^
-Edit the ConfigMap named 'hub-db-config' updating the HUB_POSTGRES_HOST from 'postgres' to your Amazon Aurora RDS.  You do this by opening the ConfigMap, selecting the 'Actions' dropdown and selecting Edit YAML, and add your Aurora RDS in the place of 'postgres'
+1. Stop all the Hub running PODs (in Deployments, Scale down each Deployment to 0)
+1. Delete the existing Secret like so 'oc delete secret db-creds'
+1. Reload the new Secret with the new/updated Secrets running the 'oc create secret' command from above ^ ^ ^
+1. Edit the ConfigMap named 'hub-db-config' updating the HUB_POSTGRES_HOST from 'postgres' to your Amazon Aurora RDS.  You do this by opening the ConfigMap, selecting the 'Actions' dropdown and selecting Edit YAML, and add your Aurora RDS in the place of 'postgres'
+1. Go back to Deployments and Open the latest Deployment for each Hub POD and click/scale up 1 POD each
+
 
