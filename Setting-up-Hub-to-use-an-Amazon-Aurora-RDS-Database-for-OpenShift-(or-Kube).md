@@ -18,7 +18,7 @@
 *  Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
 *  Give the connection a name and move to the Connection Tab.  Under Hostname/address enter in the Amazon Aurora RDS 'Endpoint'.  This 'endpoint' for your RDS is found under the 'Connect' section of the Instance details (from AWS open RDS >> Click/Select the Aurora RDS name, scroll down to 'Connect').  Endpoint name Example: hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com
 *  Save the Configuration and double-click the name and connect to the DB
-*  get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub/raw/master/archives/ cd to the new hub-docker-x.x.x/openshift directory
+*  get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub/raw/master/archives/ cd to the openshift directory
 *  Execute the 'external-postgres-init.pgsql' against your Aurora RDS instance
 *  E.g. psql -U blackduck -h hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com -p 5432 -f ./external-postgres-init.pgsql blackduck_hub_470
 *  -U your username when you created the RDS Aurora instance
@@ -34,5 +34,12 @@
 *  Even though we're discussing OpenShift I am about to instruct you to edit the yaml file in the Kube directory
 *  Edit/ vi the file 1-cm-hub.yml and under HUB_POSTGRES_HOST change 'postgres' to be your Aurora RDS Endpoint (e.g. _hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com_), leave all other settings **as is** UNLESS you've specified a different PORT than '5432'
 *  Save the file and exit
-# Secrets
-* In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database
+#  Secrets
+*  In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database, you can create a Secret using the following command.  Modify the command to meet your actual passwords and namespace your Black Duck Powered by Synopsys Hub is running in within your OpenShift cluster (the -n option below):
+*  oc create secret generic db-creds --from-literal=blackduck=blackduck123! --from-literal=blackduck_user=blackduck123! -n joel-2
+*  In the case where your Hub Containers were already running and you're switching from a local DB to a remote DB you'll need to:
+Stop all the Hub running PODs (in Deployments, Scale down each Deployment to 0)
+Delete the existing Secret like so 'oc delete secret db-creds'
+Reload the new Secret with the new/updated Secrets running the 'oc create secret' command from above ^ ^ ^
+Edit the ConfigMap named 'hub-db-config' updating the HUB_POSTGRES_HOST from 'postgres' to your Amazon Aurora RDS.  You do this by opening the ConfigMap, selecting the 'Actions' dropdown and selecting Edit YAML, and add your Aurora RDS in the place of 'postgres'
+
