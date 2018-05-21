@@ -1,0 +1,31 @@
+# Setup the Amazon RDS Aurora Instance
+-- Login to AWS and under Services find and select RDS
+-- Select the '**Launch DB** Instance' button
+-- Select '**Amazon Aurora**' and near the bottom of this page select '**PostgreSQL-compatible**' radio buttton
+-- On the Specify DB details page select the Class (or Size) of the instance (db.r3.2xlarge (8vcpu | 61Gi Ram)) is  recommended as a minimum RDS Instance size
+-- Give the RDS a name (DB Instance Identifier)
+-- Under **Master Username** enter '**blackduck**' - this is IMPORTANT!
+-- Specify a password - remember this password as you'll need this later for the HUB - Click Next
+-- Configure Advanced Settings: VPC and Subnet group: Do what's appropriate for your Organization
+---- Public Accessibility = YES
+---- Availability Zone: Choose what you prefer or your Organization uses
+---- DB Cluster identifier - Let Amazon create this for you
+---- Database Name = blackduck (or whatever you'd like)
+---- Disable Encryption
+---- Everything else on this page is Optional/up to you
+# Connecting to the Aurora DB Instance
+-- We recommend connecting to your Aurora RDS Instance using [pgAdmin4](https://www.pgadmin.org/)
+---- Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
+---- Give the connection a name and move to the Connection Tab.  Under Hostname/address enter in the Amazon Aurora RDS 'Endpoint'.  This 'endpoint' for your RDS is found under the 'Connect' section of the Instance details (from AWS open RDS >> Click/Select the Aurora RDS name, scroll down to 'Connect').  Endpoint name Example: hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com
+---- Save the Configuration and double-click the name and connect to the DB
+---- get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub/raw/master/archives/ cd to the new hub-docker-x.x.x/openshift directory
+---- Execute the 'external-postgres-init.pgsql' against your Aurora RDS instance
+---- E.g. psql -U blackduck -h hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com -p 5432 -f ./external-postgres-init.pgsql blackduck_hub_470
+---- -U your username when you created the RDS Aurora instance
+---- -h the Endpoint of your Aurora RDS Instance
+---- -p is the PORT of your Aurora DB (5432 is the default)
+---- the 'blackduck_hub_470 in the above command execution string is the NAME of the Aurora DB
+---- You'll see the sql execute in the terminal so you can verify the file was executed
+---- On YUM based systems installing psql client is done like so: _yum install -y postgresql_
+-- From the pdAdmin tool open the blackduck database, expand Login/Group Roles, right click on the blackduck_user and select 'Properties' >> Select the 'Definition' tab and enter a PASSWORD for blackduck_user
+-- Do the exact same steps ^^^ for user blackduck_reporter ^^^
