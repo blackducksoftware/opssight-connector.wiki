@@ -28,4 +28,11 @@
 *  You'll see the sql execute in the terminal so you can verify the file was executed
 *  On YUM based systems installing psql client is done like so: _yum install -y postgresql_
 *  From the pdAdmin tool open the blackduck database, expand Login/Group Roles, right click on the blackduck_user and select 'Properties' >> Select the 'Definition' tab and enter a PASSWORD for blackduck_user
-*  Do the exact same steps ^^^ for user blackduck_reporter ^^^
+*  Do the exact same steps ^^^ for user blackduck_reporter ^^^\
+#  Configuring Your HUB Yamls to connect to the Aurora DB
+*  Disclaimer: For HUB 4.7 and forward (Your on your own for anything prior to 4.7.0)
+*  Even though we're discussing OpenShift I am about to instruct you to edit the yaml file in the Kube directory
+*  Edit/ vi the file 1-cm-hub.yml and under HUB_POSTGRES_HOST change 'postgres' to be your Aurora RDS Endpoint (e.g. _hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com_), leave all other settings **as is** UNLESS you've specified a different PORT than '5432'
+*  Save the file and exit
+# Secrets
+* In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database
