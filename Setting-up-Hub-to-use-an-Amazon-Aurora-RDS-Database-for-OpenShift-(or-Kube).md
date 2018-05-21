@@ -1,18 +1,18 @@
 # Setup the Amazon RDS Aurora Instance
--- Login to AWS and under Services find and select RDS
--- Select the '**Launch DB** Instance' button
--- Select '**Amazon Aurora**' and near the bottom of this page select '**PostgreSQL-compatible**' radio buttton
--- On the Specify DB details page select the Class (or Size) of the instance (db.r3.2xlarge (8vcpu | 61Gi Ram)) is  recommended as a minimum RDS Instance size
--- Give the RDS a name (DB Instance Identifier)
--- Under **Master Username** enter '**blackduck**' - this is IMPORTANT!
--- Specify a password - remember this password as you'll need this later for the HUB - Click Next
--- Configure Advanced Settings: VPC and Subnet group: Do what's appropriate for your Organization
----- Public Accessibility = YES
----- Availability Zone: Choose what you prefer or your Organization uses
----- DB Cluster identifier - Let Amazon create this for you
----- Database Name = blackduck (or whatever you'd like)
----- Disable Encryption
----- Everything else on this page is Optional/up to you
+-- * Login to AWS and under Services find and select RDS
+* -- Select the '**Launch DB** Instance' button
+* -- Select '**Amazon Aurora**' and near the bottom of this page select '**PostgreSQL-compatible**' radio buttton
+* -- On the Specify DB details page select the Class (or Size) of the instance (db.r3.2xlarge (8vcpu | 61Gi Ram)) is  recommended as a minimum RDS Instance size
+* -- Give the RDS a name (DB Instance Identifier)
+* -- Under **Master Username** enter '**blackduck**' - this is IMPORTANT!
+* -- Specify a password - remember this password as you'll need this later for the HUB - Click Next
+* -- Configure Advanced Settings: VPC and Subnet group: Do what's appropriate for your Organization
+* ---- Public Accessibility = YES
+* ---- Availability Zone: Choose what you prefer or your Organization uses
+* ---- DB Cluster identifier - Let Amazon create this for you
+* ---- Database Name = blackduck (or whatever you'd like)
+* ---- Disable Encryption
+* ---- Everything else on this page is Optional/up to you
 # Connecting to the Aurora DB Instance
 -- We recommend connecting to your Aurora RDS Instance using [pgAdmin4](https://www.pgadmin.org/)
 ---- Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
