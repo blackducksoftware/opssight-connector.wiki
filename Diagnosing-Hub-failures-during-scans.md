@@ -1,8 +1,8 @@
-# There are various reasons a scan can fail when you are running Opssite, most of which have an easy fix.
+# There are various reasons a scan can fail when you are running OpsSight, most of which have an easy fix.
 
-## 1) You're Jobrunners can't connect to the KB.
+## 1) Your Jobrunners can't connect to the KB.
 
-In this case, if you haven't set your HUB_PROXY_HOST, HUB_PROXY_PORT, and HUB_PROXY_SCHEME=https (usually) variables for the jobrunner, webapp, registration, and authentication containers, some connectivity to the blackduck knowledge base isnt working.  
+In this case, if you haven't set your `HUB_PROXY_HOST`, `HUB_PROXY_PORT`, and `HUB_PROXY_SCHEME=https` (usually) variables for the jobrunner, webapp, registration, and authentication containers, some connectivity to the blackduck knowledge base isnt working.  
 
 You'll be able to see these errors in the jobrunner logs (And you'll see error notices in the scans page as well).
 
