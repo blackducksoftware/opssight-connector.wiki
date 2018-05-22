@@ -1,4 +1,14 @@
-# Setup the Amazon RDS Aurora Instance
+# OpsSite loads can be hard to manage on a containerized database
+
+As load increases over time, there are alot of database parameters that are tricky to manage and monitor from inside a container.  Although containers themselves are easily tuned in the same way that any postgres instance is managed, many customers wanting maximum performance prefer to use RDS, Cloud SQL, or an internal VM which is administered by their IT department for blackduck's postgres database.
+
+Additionally, such a database might be easier to handle backups for, since its managed externally.
+
+# Step by step instructions on how to migrate your hub to an external database service, using Aurora as an example.
+
+
+## Create the db instance 
+
 * Login to AWS and under Services find and select RDS
 *  Select the '**Launch DB** Instance' button
 *  Select '**Amazon Aurora**' and near the bottom of this page select '**PostgreSQL-compatible**' radio buttton
@@ -13,28 +23,34 @@
 *  Database Name = blackduck (or whatever you'd like)
 *  Disable Encryption
 *  Everything else on this page is Optional/up to you
-# Connecting to the Aurora DB Instance
+
+## Connecting to the Aurora DB Instance
+
 * We recommend connecting to your Aurora RDS Instance using [pgAdmin4](https://www.pgadmin.org/)
 *  Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
 *  Give the connection a name and move to the Connection Tab.  Under Hostname/address enter in the Amazon Aurora RDS 'Endpoint'.  This 'endpoint' for your RDS is found under the 'Connect' section of the Instance details (from AWS open RDS >> Click/Select the Aurora RDS name, scroll down to 'Connect').  Endpoint name Example: hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com
 *  Save the Configuration and double-click the name and connect to the DB
 *  get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub/raw/master/archives/ cd to the openshift directory
-*  Execute the 'external-postgres-init.pgsql' against your Aurora RDS instance
-*  E.g. psql -U blackduck -h hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com -p 5432 -f ./external-postgres-init.pgsql blackduck_hub_470
-*  -U your username when you created the RDS Aurora instance
-*  -h the Endpoint of your Aurora RDS Instance
-*  -p is the PORT of your Aurora DB (5432 is the default)
-     the 'blackduck_hub_470 in the above command execution string is the NAME of the Aurora DB
-*  You'll see the sql execute in the terminal so you can verify the file was executed
+
+## Populate the instance with data
 *  On YUM based systems installing psql client is done like so: _yum install -y postgresql_
+*  Run the 'external-postgres-init.pgsql' against your Aurora RDS instance
+*  E.g. `psql -U blackduck -h hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com -p 5432 -f ./external-postgres-init.pgsql blackduck_hub_470`
+*  If you're migrating to the external DB, then use `pg_dump` to dump your bds_hub database into the external aurora instance.  This could take a while.
+*  You'll see the sql execute in the terminal so you can verify the file was executed
 *  From the pdAdmin tool open the blackduck database, expand Login/Group Roles, right click on the blackduck_user and select 'Properties' >> Select the 'Definition' tab and enter a PASSWORD for blackduck_user
 *  Do the exact same steps ^^^ for user blackduck_reporter ^^^\
-#  Configuring Your HUB Yamls to connect to the Aurora DB
+
+One nice thing about the hub's config maps is that you can use them to 'hot swap' over to a new database easily.
+
+##  Configuring Your HUB Yamls to connect to the Aurora DB
+
 *  Disclaimer: For HUB 4.7 and forward (Your on your own for anything prior to 4.7.0)
 *  Even though we're discussing OpenShift I am about to instruct you to edit the yaml file in the Kube directory - trust me.  :)
 *  Edit/ vi the file 1-cm-hub.yml and under HUB_POSTGRES_HOST change 'postgres' to be your Aurora RDS Endpoint (e.g. _hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com_), leave all other settings **as is** UNLESS you've specified a different PORT than '5432'
 *  Save the file and exit
-#  Secrets
+
+##  Inject database secrets
 *  In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database, you can create a Secret using the following command.  Modify the command to meet your actual passwords and namespace your Black Duck Powered by Synopsys Hub is running in within your OpenShift cluster (the -n option below):
 *  oc create secret generic db-creds --from-literal=blackduck=blackduck123! --from-literal=blackduck_user=blackduck123! -n joel-2
 *  In the case where your Hub Containers were already running and you're switching from a local DB to a remote DB you'll need to:
@@ -43,5 +59,3 @@
 1. Reload the new Secret with the new/updated Secrets running the 'oc create secret' command from above ^ ^ ^
 1. Edit the ConfigMap named 'hub-db-config' updating the HUB_POSTGRES_HOST from 'postgres' to your Amazon Aurora RDS.  You do this by opening the ConfigMap, selecting the 'Actions' dropdown and selecting Edit YAML, and add your Aurora RDS in the place of 'postgres'
 1. Go back to Deployments and Open the latest Deployment for each Hub POD and click/scale up 1 POD each
-
-
