@@ -4,8 +4,7 @@ As load increases over time, there are alot of database parameters that are tric
 
 Additionally, such a database might be easier to handle backups for, since its managed externally.
 
-# Step by step instructions on how to migrate your hub to an external database service, using Aurora as an example.
-
+# Step-by-step instructions on how to migrate your hub to an external database service, using Aurora as an example.  This can be used without loss of generality to migrate to any external postgres.
 
 ## Create the db instance 
 
@@ -33,6 +32,7 @@ Additionally, such a database might be easier to handle backups for, since its m
 *  get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub/raw/master/archives/ cd to the openshift directory
 
 ## Populate the instance with data
+
 *  On YUM based systems installing psql client is done like so: _yum install -y postgresql_
 *  Run the 'external-postgres-init.pgsql' against your Aurora RDS instance
 *  E.g. `psql -U blackduck -h hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com -p 5432 -f ./external-postgres-init.pgsql blackduck_hub_470`
@@ -51,6 +51,7 @@ One nice thing about the hub's config maps is that you can use them to 'hot swap
 *  Save the file and exit
 
 ##  Inject database secrets
+
 *  In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database, you can create a Secret using the following command.  Modify the command to meet your actual passwords and namespace your Black Duck Powered by Synopsys Hub is running in within your OpenShift cluster (the -n option below):
 *  oc create secret generic db-creds --from-literal=blackduck=blackduck123! --from-literal=blackduck_user=blackduck123! -n joel-2
 *  In the case where your Hub Containers were already running and you're switching from a local DB to a remote DB you'll need to:
