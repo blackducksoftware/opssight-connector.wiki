@@ -4,11 +4,11 @@ As load increases over time, there are alot of database parameters that are tric
 
 Additionally, such a database might be easier to handle backups for, since its managed externally.
 
-# Step-by-step instructions on how to migrate your hub to an external database service, using Aurora as an example.  This can be used without loss of generality to migrate to any external postgres.
+# Step-by-step instructions on how to migrate your hub to an external database service, using Amazon RDS "Aurora DB" as an example.  This can be used without loss of generality to migrate to any external postgres.
 
 ## Create the db instance 
 
-* Login to AWS and under Services find and select RDS
+*  Login to AWS and under Services find and select RDS
 *  Select the '**Launch DB** Instance' button
 *  Select '**Amazon Aurora**' and near the bottom of this page select '**PostgreSQL-compatible**' radio buttton
 *  On the Specify DB details page select the Class (or Size) of the instance (db.r3.2xlarge (8vcpu | 61Gi Ram)) is  recommended as a minimum RDS Instance size
@@ -25,7 +25,7 @@ Additionally, such a database might be easier to handle backups for, since its m
 
 ## Connecting to the Aurora DB Instance
 
-* We recommend connecting to your Aurora RDS Instance using [pgAdmin4](https://www.pgadmin.org/)
+*  We recommend connecting to your Aurora RDS Instance using [pgAdmin4](https://www.pgadmin.org/)
 *  Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
 *  Give the connection a name and move to the Connection Tab.  Under Hostname/address enter in the Amazon Aurora RDS 'Endpoint'.  This 'endpoint' for your RDS is found under the 'Connect' section of the Instance details (from AWS open RDS >> Click/Select the Aurora RDS name, scroll down to 'Connect').  Endpoint name Example: hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com
 *  Save the Configuration and double-click the name and connect to the DB
