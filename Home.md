@@ -21,6 +21,8 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Setting up the Hub for OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Black-Duck-Hub-Installation-Guide). Reading time: 5 minutes.
 
+- [Understanding Hub Persistent Storage](https://github.com/blackducksoftware/opssight-connector/wiki/Understanding-persistent-storage-for-the-Hub). Reading time: 10 minutes.
+
 - [Pre-installation note on Release Candidates](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-Testing-a-release-candidate).  Reading time: 3 minutes.
 
 - [Installing the OpsSight Connector Cloud Native components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector-Installation-guide).  Reading time: 10 minutes.
