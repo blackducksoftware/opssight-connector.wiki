@@ -1,4 +1,4 @@
-# Production deployments of Black Duck Hub require persistent storage.
+# Production deployments of Black Duck Hub require persistent storage
 
 Although OpsSight's labeling and annotation capability is wholly dependent on etcd (i.e. OpsSight ultimately stores all annotation data in Kubernetes or Openshift, not in the Hub), the Black Duck Hub itself is what generates and stores all your vulnerability data. As such, the Hub needs persistent storage.
 
