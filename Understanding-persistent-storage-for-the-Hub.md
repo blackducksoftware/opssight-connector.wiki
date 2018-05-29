@@ -1,12 +1,10 @@
-# Blackduck's Hub product, an essential component of OpsSight, requires persistent storage.
+# Production deployments of Black Duck Hub require persistent storage.
 
-Although OpsSight's scanning and annotation capability is wholly dependent on etcd (i.e. it ultimately stores all annotation data in Kubernetes or Openshift, not in the hub), the Blackduck Hub itself is what generates and stores all your vulnerability data.
+Although OpsSight's labeling and annotation capability is wholly dependent on etcd (i.e. OpsSight ultimately stores all annotation data in Kubernetes or Openshift, not in the Hub), the Black Duck Hub itself is what generates and stores all your vulnerability data. As such, the Hub needs persistent storage.
 
-The Hub needs persistent storage.
+## A list of storage volumes that must be replaced in the Hub for production deployments.
 
-## A list of storage volumes that are replaced in the Hub for production deployments.
-
-The following lists the `emptyDir` stanzas that you will replace with persistentVolumeClaim, HostPath, or other Volume types before deploying the hub to production.
+The following lists the `emptyDir` stanzas that you will replace with persistentVolumeClaim, HostPath, or other Volume types before deploying the Hub to production.
 
 ```
 postgres-persistent-vol 100G (or more, talk to support if you have large scan volumes)
@@ -19,21 +17,21 @@ dir-scan 100M
 dir-authentication 100M
 ```
 
-If you are well versed in kubernetes storage, you can use the above as a guideline and easily setup storage for these emptyDir volumes on your own.  If not, or if you simply need a refresher on how kubernetes volumes and PVCs work, read on.
+If you are well-versed in Kubernetes storage, you can use the above as a guideline and easily setup storage for these emptyDir volumes on your own.  If not, or if you simply need a refresher on how Kubernetes volumes and PVCs work, read on.
 
 # Example: Configuring persistent storage for OpsSight's CFSSL container in a production scenario
 
-In this article, we will present two examples of how to use persistent storage for cloud native environments with Opssight.  One with dynamic storage, and one with NFS based storage.
+In this article, we will present two examples of how to use persistent storage for cloud native environments with OpsSight.  One with dynamic storage, and one with NFS based storage.
 
 ### Example of attaching an NFS PVC
 
 For NFS, a common pattern is to have a large filer dedicated to individual apps, or teams.  Although dynamic storage is easier to maintain for large scale clusters, NFS is often used because it is simple, and backwards compatible with other storage idioms.
 
-To setup NFS as your base storage platform for the hub, you can do the following.
+To setup NFS as your base storage platform for the Hub, you can do the following:
 
 1) Set up an NFS storage filer.
 2) Create a `blackduck` (or other obvious root directory) under your exported directory (you can find this in /etc/exports).
-2) Create a persistent volume, and a corresponding claim, like so:
+3) Create a persistent volume, and a corresponding claim, like so:
 
 ```
 apiVersion: v1
@@ -109,9 +107,9 @@ Regardless of wether your PVC was created with a backing volume, or with dynamic
          containers:
 ```
 
-# Before you install the hub
+# Before you install the Hub
 
-Now, when you create your hub containers, you should see that each one of your pods schedules with attached storage.  To make sure your PVCs are correctly working, you should see something like this:
+Now, when you create your Hub containers, you should see that each one of your pods schedules with attached storage.  To make sure your PVCs are correctly working, you should see something like this:
 
 ```
 [19:30:49] training:hub git:(master*) $ kubectl get pvc -n myhub
