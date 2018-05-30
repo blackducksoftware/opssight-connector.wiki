@@ -37,10 +37,10 @@ To setup NFS as your base storage platform for the Hub, you can do the following
 apiVersion: v1
 kind: PersistentVolume
 metadata:
-  name: nfs-pv-new
+  name: pv-bd-hub-cfssl
 spec:
   capacity:
-    storage: 1Gi
+    storage: 1Mi
   accessModes:
     - ReadWriteMany
   nfs:
@@ -55,7 +55,7 @@ Note, you'll want to replace "cfssl" with a pod name that resembles the volume y
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: dir-cfssl-pvc
+  name: pvclaim-bd-hub-cfssl
   annotations:
     volume.beta.kubernetes.io/storage-class: ""
 spec:
@@ -63,7 +63,7 @@ spec:
   - ReadWriteMany
   resources:
     requests:
-      storage: 500Mi
+      storage: 1Mi
 ```
 
 In the above example, the directory for CFSSL cert storage will be reachable in your NFS filer `/data/blackduck/cfssl`.
@@ -85,27 +85,37 @@ That is, you will make the following PVC, without making *any* corresponding PV,
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: dir-cfssl-pvc
+  name: pvclaim-bd-hub-cfssl
 spec:
   accessModes:
   - ReadWriteOnce
   resources:
     requests:
-      storage: 100Mi
+      storage: 1Mi
 ```
 
-## Finally, set the PVC stanza in your the corresponding YAML file.
+## Finally, set the PVC stanza in the corresponding configuration YAML file.
 
-Regardless of wether your PVC was created with a backing volume, or with dynamic storage, you will need to modify the PVC for your container once you set its storage up.
+Regardless of whether your PVC was created with a backing volume, or with dynamic storage, you will need to modify the PVC for your container once you set its storage up.
 
 ```
        spec:
          volumes:
          - persistentVolumeClaim:
-             claimName: dir-cfssl
-           name: dir-cfssl
+             claimName: pvclaim-bd-hub-cfssl
+           name: pv-bd-hub-cfssl
          containers:
 ```
+
+Further down the configuration YAML file - in the same service stanza - there should be a volume mount stanza of the form:
+
+```
+         volumeMounts:
+         - mountPath: /xxxx/yyyy/zzzz
+           name: VOLUME_NAME
+```
+
+Ensure that the VOLUME_NAME here in the volume mount section matches the VOLUME_NAME in the previous step. They must match, as it is this common VOLUME_NAME that associates the claim with the mount. If they don't match, change VOLUME_NAME here to match the name you used in the previous step.
 
 # Before you install the Hub
 
