@@ -1,4 +1,4 @@
-# OpsSite loads can be hard to manage on a containerized database
+# OpsSight loads can be hard to manage on a containerized database
 
 As load increases over time, there are alot of database parameters that are tricky to manage and monitor from inside a container.  Although containers themselves are easily tuned in the same way that any postgres instance is managed, many customers wanting maximum performance prefer to use RDS, Cloud SQL, or an internal VM which is administered by their IT department for blackduck's postgres database.
 
