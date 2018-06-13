@@ -1,10 +1,8 @@
 # OpsSight loads can be hard to manage on a containerized database
 
-As load increases over time, there are alot of database parameters that are tricky to manage and monitor from inside a container.  Although containers themselves are easily tuned in the same way that any postgres instance is managed, many customers wanting maximum performance prefer to use RDS, Cloud SQL, or an internal VM which is administered by their IT department for blackduck's postgres database.
+As load increases over time, there are alot of database parameters that are tricky to manage and monitor from inside a container.  Although containers themselves are easily tuned in the same way that any postgres instance is managed, many customers wanting maximum performance prefer to use RDS, Cloud SQL, or an internal VM administered by their IT department for the Black Duck Hub's postgres database. It is also easier to manage database backups for externally managed databases.
 
-Additionally, such a database might be easier to handle backups for, since its managed externally.
-
-# Step-by-step instructions on how to migrate your hub to an external database service, using Amazon RDS "Aurora DB" as an example.  This can be used without loss of generality to migrate to any external postgres.
+# Step-by-step instructions on how to migrate your Hub to an external database service, using Amazon RDS "Aurora DB" as an example.  This can be used without loss of generality to migrate to any external postgres.
 
 ## Create the db instance 
 
