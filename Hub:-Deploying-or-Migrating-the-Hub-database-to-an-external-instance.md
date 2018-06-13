@@ -14,7 +14,7 @@ Additionally, such a database might be easier to handle backups for, since its m
 *  On the Specify DB details page select the Class (or Size) of the instance (db.r3.2xlarge (8vcpu | 61Gi Ram)) is  recommended as a minimum RDS Instance size
 *  Give the RDS a name (DB Instance Identifier)
 *  Under **Master Username** enter '**blackduck**' - this is IMPORTANT!
-*  Specify a password - remember this password as you'll need this later for the HUB - Click Next
+*  Specify a password - remember this password as you'll need this later to connect to the DB - Click Next
 *  Configure Advanced Settings: VPC and Subnet group: Do what's appropriate for your Organization
 *  Public Accessibility = YES
 *  Availability Zone: Choose what you prefer or your Organization uses
