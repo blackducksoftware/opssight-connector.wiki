@@ -39,7 +39,7 @@ Additionally, such a database might be easier to handle backups for, since its m
 *  If you're migrating to the external DB, then use `pg_dump` to dump your bds_hub database into the external aurora instance.  This could take a while.
 *  You'll see the sql execute in the terminal so you can verify the file was executed
 *  From the pdAdmin tool open the blackduck database, expand Login/Group Roles, right click on the blackduck_user and select 'Properties' >> Select the 'Definition' tab and enter a PASSWORD for blackduck_user
-*  Do the exact same steps ^^^ for user blackduck_reporter ^^^\
+*  Do the exact same steps ^^^ for user blackduck_reporter ^^^
 
 One nice thing about the hub's config maps is that you can use them to 'hot swap' over to a new database easily.
 
