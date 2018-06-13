@@ -29,7 +29,7 @@ Additionally, such a database might be easier to handle backups for, since its m
 *  Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
 *  Give the connection a name and move to the Connection Tab.  Under Hostname/address enter in the Amazon Aurora RDS 'Endpoint'.  This 'endpoint' for your RDS is found under the 'Connect' section of the Instance details (from AWS open RDS >> Click/Select the Aurora RDS name, scroll down to 'Connect').  Endpoint name Example: hub47-aurora-jfs.XXXXXXXX.us-east-2.rds.amazonaws.com
 *  Save the Configuration and double-click the name and connect to the DB
-*  get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub/raw/master/archives/ cd to the openshift directory
+*  get and extract hub version X.X.X orchestration files from https://github.com/blackducksoftware/hub cd to the openshift directory
 
 ## Populate the instance with data
 
