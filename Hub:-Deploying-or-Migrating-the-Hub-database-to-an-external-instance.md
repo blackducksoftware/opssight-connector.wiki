@@ -45,7 +45,7 @@ One nice thing about the hub's config maps is that you can use them to 'hot swap
 
 ##  Configuring Your HUB Yamls to connect to the Aurora DB
 
-*  Disclaimer: For HUB 4.7 and forward, but will work for opssight YAMLs for 4.6.2.
+*  Disclaimer: These are mostly going to be used for hub 4.7 and forward, but will work for opssight YAMLs for 4.6.2.
 *  Even though we're discussing OpenShift I am about to instruct you to edit the yaml file in the Kube directory - trust me.  :)
 *  Edit/ vi the file 1-cm-hub.yml and under HUB_POSTGRES_HOST change 'postgres' to be your Aurora RDS Endpoint (e.g. _hub47-aurora-jfs.cxvpftv79yk3.us-east-2.rds.amazonaws.com_), leave all other settings **as is** UNLESS you've specified a different PORT than '5432'
 *  Save the file and exit
