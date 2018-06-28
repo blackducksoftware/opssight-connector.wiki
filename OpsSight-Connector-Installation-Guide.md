@@ -72,7 +72,8 @@ By default the installer will configure the OpsSight Connector deployer pod to p
 - **image-repository** - The name of the image repository in the container registry.  This defaults to "blackducksoftware"
 - **default-container-version** - The image tag.  Defaults to "2.0.0"
 
-As an example of how red hat container catalogue or other secure / air-gapped registries would custom configure these, check [the installation artifacts page](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Connector:-Running-connector-installation-artifacts-in-your-cluster.)
+
+As an example of how red hat container catalogue or other secure / air-gapped registries would custom configure these, check [the installation artifacts page](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Connector:-Running-connector-installation-artifacts-in-your-cluster).
 
 ## Container Resource Options
 
