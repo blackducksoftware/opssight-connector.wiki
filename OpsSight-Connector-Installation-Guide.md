@@ -21,11 +21,11 @@ The first step to install OpsSight Connector is to clone the repository from Git
 
 git clone https://github.com/blackducksoftware/opssight-connector
 
-Inside the opssight-connector repository is an install directory, under which there are subdirectories for kube (Kubernetes) and openshift.  Go to the directory that corresponds to the cluster where the OpsSight Connector will be installed.
+Inside the opssight-connector repository is an install directory, under which there are subdirectories for kube (Kubernetes) and OpenShift.  Go to the directory that corresponds to the cluster where the OpsSight Connector will be installed.
 
 ## Interactive Install
 
-The simplest way to install the OpsSight connector is to run the install script in interactive mode:
+The simplest way to install the OpsSight Connector is to run the install script in interactive mode:
 
 `./install.sh --prompt -M`
 
@@ -72,8 +72,7 @@ By default the installer will configure the OpsSight Connector deployer pod to p
 - **image-repository** - The name of the image repository in the container registry.  This defaults to "blackducksoftware"
 - **default-container-version** - The image tag.  Defaults to "2.0.0"
 
-
-As an example of how red hat container catalogue or other secure / air-gapped registries would custom configure these, check [the installation artifacts page](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight-Connector:-Running-connector-installation-artifacts-in-your-cluster).
+If you plan to use the [Red Hat Container Catalog](https://access.redhat.com/containers/) or other secure/air-gapped registry, see the [installation artifacts page](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Running-Connector-installation-artifacts-in-your-cluster).
 
 ## Container Resource Options
 
