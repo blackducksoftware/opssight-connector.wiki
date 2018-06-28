@@ -1,20 +1,22 @@
-## Opssight 2x Images are published and availablbe inside dockerhub
+## Docker Hub
 
-These images are *centos* based, and pullable from dockerhub.
+OpsSight 2.x images are published and available inside Docker Hub.  These images are based on *centos* and scratch.
 
-## Opssight 2x Images are published and available inside the red hat container catalogue, and also, can be republished to your internal registries.
+## Red Hat Container Catalog
 
-Since every cluster has differing policies on how images are pulled, and utilized, we do not provide specific instructions on how to manage your opssight images.  If you need help, consult with blackduck support.
+OpsSight 2.x images are published and available inside the Red Hat Container Catalog. These images are based on *RHEL* and scratch.
+
+We will soon be providing documentation on how to install the OpsSight Connector from the Red Hat Container Catalog into an OpenShift cluster that uses Docker (as opposed to CRI-O).  Please check back for updates.
 
 ### Below are instructions on how to customize *any* pullable registry.
 
-In a case where you choose to use registries not in dockerhub, you will have to do the following.
+In a case where you choose to use registries not in Docker Hub, you will have to do the following.
 
 - Modify the "image" field in the image-regsitry.json file to match your image name.
 - Modify the "tag" field to match your tag name.
 - Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry.  
 
-As an example, if running from Red Hat's container Catalogue, you would use the `-c registry.connect.redhat.com` as a command line option, with image names set like so in your image-registry.json file:
+As an example, if running from Red Hat's Container Catalog, you would use the `-c registry.connect.redhat.com` as a command line option, with image names set as follows in your image-registry.json file:
 
 ```
 {
