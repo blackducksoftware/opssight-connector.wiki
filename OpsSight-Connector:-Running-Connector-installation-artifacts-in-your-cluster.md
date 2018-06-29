@@ -24,7 +24,9 @@ OpsSight 2.x images are published and available inside the Red Hat Container Cat
   docker pull registry.connect.redhat.com/blackducksoftware/opssight-deployer-v2:2.0.1-1 
   ```
 - Create the namespace blackducksoftware to push the images
+  ```
   oc create ns blackducksoftware
+  ```
 - Docker tag to OpenShift internal registry
   ```
   docker tag registry.connect.redhat.com/blackducksoftware/opssight-core-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-core-v2:2.0.1-1
