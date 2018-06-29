@@ -6,7 +6,17 @@ OpsSight 2.x images are published and available inside Docker Hub.  These images
 
 OpsSight 2.x images are published and available inside the Red Hat Container Catalog. These images are based on *RHEL* and scratch.
 
-We will soon be providing documentation on how to install the OpsSight Connector from the Red Hat Container Catalog into an OpenShift cluster that uses Docker (as opposed to CRI-O).  Please check back for updates.
+### Below are the instructions on how to install the OpsSight connector using Red Hat container catalog images
+
+- Docker login to Red Hat container registry
+  docker login
+- Docker pull OpsSight connector images
+- Create the namespace blackducksoftware
+- Docker tag to OpenShift internal registry
+- Docker push to OpenShift internal registry
+- Modify the "image" field in the image-regsitry.json file to add "-v2" on every images
+- Modify the "tag" field to match your tag name
+- Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry
 
 ### Below are instructions on how to customize *any* pullable registry.
 
