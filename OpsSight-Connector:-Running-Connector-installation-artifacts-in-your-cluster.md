@@ -56,15 +56,13 @@ Note: In the commands below, you may need to replace the tag "2.0.1-1" with what
   docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-scanner-v2:2.0.1-1
   docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-deployer-v2:2.0.1-1
   ```
-- Modify the "image" field in the image-regsitry.json file to add "-v2" on every images
+- In the image-registry.json file:
+  - add "-v2" for each image, e.g. change "opssight-core" to "opssight-core-v2"
+  - Modify the "tag" field to match your tag name, e.g. change "2.0.0" to "2.0.1-1"
+- Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry, as shown below:
   ```
-  For example, change "opssight-core" to "opssight-core-v2"
+  ./install.sh --prompt -c <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>
   ```
-- Modify the "tag" field to match your tag name
-  ```
-  For example, change "2.0.0" to "2.0.1-1"
-  ```
-- Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry i.e. -c <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>
 
 ### Below are instructions on how to customize *any* pullable registry.
 
