@@ -12,6 +12,8 @@ OpsSight 2.x images are published and available inside the Red Hat Container Cat
   ```
   docker login -u <<RED_HAT_CUSTOMER_PORTAL_USER_ID>> registry.connect.redhat.com
   ```
+  The above command will prompt for the password. Provide the password and hit enter and make sure that Login Succeeded message prints in the console
+
 - Docker pull OpsSight connector images
 - Create the namespace blackducksoftware
 - Docker tag to OpenShift internal registry
