@@ -59,31 +59,20 @@ Note: In the commands below, you may need to replace the tag "2.0.1-1" with what
 - In the image-registry.json file:
   - add "-v2" for each image, e.g. change "opssight-core" to "opssight-core-v2"
   - Modify the "tag" field to match your tag name, e.g. change "2.0.0" to "2.0.1-1"
+  For example:
+  ```
+  {
+    "pod": [
+      {
+        "name": "pod-perceiver",
+        "image": "opssight-pod-processor-v2",
+        "tag": "2.0.1-1"
+      },
+      ...
+    ]
+  }
+  ```
 - Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry, as shown below:
   ```
   ./install.sh --prompt -c <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>
   ```
-
-### Below are instructions on how to customize *any* pullable registry.
-
-In a case where you choose to use registries not in Docker Hub, you will have to do the following.
-
-- Modify the "image" field in the image-regsitry.json file to match your image name.
-- Modify the "tag" field to match your tag name.
-- Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry.  
-
-As an example, if running from Red Hat's Container Catalog, you would use the `-c registry.connect.redhat.com` as a command line option, with image names set as follows in your image-registry.json file:
-
-```
-{
-  "pod": [
-    {
-      "name": "pod-perceiver",
-      "image": "opssight-pod-processor-v2",
-      "tag": "2.0.1-1"
-    },
-    ...
-  ]
-
-}
-```
