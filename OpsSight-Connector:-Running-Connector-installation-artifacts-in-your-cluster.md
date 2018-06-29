@@ -59,7 +59,8 @@ Note: In the commands below, you may need to replace the tag "2.0.1-1" with what
 - In the image-registry.json file:
   - add "-v2" for each image, e.g. change "opssight-core" to "opssight-core-v2"
   - Modify the "tag" field to match your tag name, e.g. change "2.0.0" to "2.0.1-1"
-  For example:
+  
+For example:
   ```
   {
     "pod": [
