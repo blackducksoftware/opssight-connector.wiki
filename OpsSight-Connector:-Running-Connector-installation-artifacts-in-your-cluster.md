@@ -15,12 +15,43 @@ OpsSight 2.x images are published and available inside the Red Hat Container Cat
   The above command will prompt for the password. Provide the password and hit enter and make sure that Login Succeeded message prints in the console
 
 - Docker pull OpsSight connector images
-- Create the namespace blackducksoftware
+  ```
+  docker pull registry.connect.redhat.com/blackducksoftware/opssight-core-v2:2.0.1-1
+  docker pull registry.connect.redhat.com/blackducksoftware/opssight-image-processor-v2:2.0.1-1
+  docker pull registry.connect.redhat.com/blackducksoftware/opssight-pod-processor-v2:2.0.1-1
+  docker pull registry.connect.redhat.com/blackducksoftware/opssight-image-getter-v2:2.0.1-1
+  docker pull registry.connect.redhat.com/blackducksoftware/opssight-scanner-v2:2.0.1-1
+  docker pull registry.connect.redhat.com/blackducksoftware/opssight-deployer-v2:2.0.1-1 
+  ```
+- Create the namespace blackducksoftware to push the images
+  oc create ns blackducksoftware
 - Docker tag to OpenShift internal registry
+  ```
+  docker tag registry.connect.redhat.com/blackducksoftware/opssight-core-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-core-v2:2.0.1-1
+  docker tag registry.connect.redhat.com/blackducksoftware/opssight-image-processor-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-image-processor-v2:2.0.1-1
+  docker tag registry.connect.redhat.com/blackducksoftware/opssight-pod-processor-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-pod-processor-v2:2.0.1-1
+  docker tag registry.connect.redhat.com/blackducksoftware/opssight-image-getter-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-image-getter-v2:2.0.1-1
+  docker tag registry.connect.redhat.com/blackducksoftware/opssight-scanner-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-scanner-v2:2.0.1-1
+  docker tag registry.connect.redhat.com/blackducksoftware/opssight-deployer-v2:2.0.1-1 <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-deployer-v2:2.0.1-1
+  ```
 - Docker push to OpenShift internal registry
+  ```
+  docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-core-v2:2.0.1-1
+  docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-image-processor-v2:2.0.1-1
+  docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-pod-processor-v2:2.0.1-1
+  docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-image-getter-v2:2.0.1-1
+  docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-scanner-v2:2.0.1-1
+  docker push <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>/blackducksoftware/opssight-deployer-v2:2.0.1-1
+  ```
 - Modify the "image" field in the image-regsitry.json file to add "-v2" on every images
+  ```
+  For example, change "opssight-core" to "opssight-core-v2"
+  ```
 - Modify the "tag" field to match your tag name
-- Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry
+  ```
+  For example, change "2.0.0" to "2.0.1-1"
+  ```
+- Run OpsSight Connector's installer with the `-c` option, which sets the container's parent registry i.e. -c <<OPENSHIFT_DOCKER_REGISTRY_IP>>:<<OPENSHIFT_DOCKER_REGISTRY_PORT>>
 
 ### Below are instructions on how to customize *any* pullable registry.
 
