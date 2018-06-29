@@ -9,7 +9,9 @@ OpsSight 2.x images are published and available inside the Red Hat Container Cat
 ### Below are the instructions on how to install the OpsSight connector using Red Hat container catalog images
 
 - Docker login to Red Hat container registry
-  docker login
+  ```
+  docker login -u <<RED_HAT_CUSTOMER_PORTAL_USER_ID>> registry.connect.redhat.com
+  ```
 - Docker pull OpsSight connector images
 - Create the namespace blackducksoftware
 - Docker tag to OpenShift internal registry
