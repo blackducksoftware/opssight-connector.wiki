@@ -6,7 +6,7 @@ OpsSight 2.x images are published and available inside Docker Hub.  These images
 
 OpsSight 2.x images are published and available inside the Red Hat Container Catalog. These images are based on *RHEL* and scratch. 
 
-Note: The Red Hat Connect Partner Registry (registry.connect.redhat.com) does not accept the auto-generated dockercfg secret type. A generic file-based secret must be created using the generated file from a docker login command.
+**Note:** The Red Hat Connect Partner Registry (registry.connect.redhat.com) does not accept the auto-generated dockercfg secret type. A generic file-based secret must be created using the generated file from a docker login command.
 
 ### Below are the instructions on how to install the OpsSight Connector using Red Hat container catalog images
 
@@ -25,3 +25,9 @@ Note: The Red Hat Connect Partner Registry (registry.connect.redhat.com) does no
   ```
   ./install.sh --prompt -c "registry.connect.redhat.com" --rhcc -D "~/.docker/config.json" -v "2.0.1-4"
   ```
+  **Note:** 
+  During the installation, 
+  - Generic file-based secret will be created using the Docker configuration file (which contains the Red Hat Container registry credentials). 
+  - The above secret will be linked to Protoform and Scanner service account. 
+  - The linking of secret to Protoform service account provides the ability to the pod to download the RHCC images
+  - The linking of secret to Perceptor Scanner service account provides the ability to scan the RHCC images
