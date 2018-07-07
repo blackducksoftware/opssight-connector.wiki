@@ -14,14 +14,14 @@ Note: The Red Hat Connect Partner Registry (registry.connect.redhat.com) does no
   ```
   docker login -u <<RED_HAT_CUSTOMER_PORTAL_USER_ID>> registry.connect.redhat.com
   ```
-  # The above command will prompt for the password. Provide the password and hit enter and make sure that a "Login Succeeded" message displays in the console.
-  # Once the Docker login is successful, make sure that "registry.connect.redhat.com" Docker registry is added to the Docker configuration.
+  - The above command will prompt for the password. Provide the password and hit enter and make sure that a "Login Succeeded" message displays in the console.
+  - Once the Docker login is successful, make sure that "registry.connect.redhat.com" Docker registry is added to the Docker configuration.
 
 - Run OpsSight Connector's installer with 
-  # `-c` option, which sets the container's parent registry
-  # `--rhcc` option, which enables the Red Hat Container Catalog (RHCC)
-  # `-D` option, which sets the Docker configuration path (default: ~/.docker/config.json)
-  # `-v` option, which sets the version of the OpsSight Connector you wish to install from RHCC
+  - `-c` option, which sets the container's parent registry
+  - `--rhcc` option, which enables the Red Hat Container Catalog (RHCC)
+  - `-D` option, which sets the Docker configuration path (default: ~/.docker/config.json)
+  - `-v` option, which sets the version of the OpsSight Connector you wish to install from RHCC
   ```
   ./install.sh --prompt -c "registry.connect.redhat.com" --rhcc -D "~/.docker/config.json" -v "2.0.1-4"
   ```
