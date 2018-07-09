@@ -6,14 +6,14 @@ The OpsSight Connector has a simple installation process that collects informati
 
  - a Kubernetes or OpenShift cluster
  - a correctly-configured `kubectl` or `oc` client (respectively) which is able to talk to the cluster with administrator credentials
- - a performant Black Duck Hub instance, which is accessible from the cluster.  Details on how to install an "Opsight compliant" hub are [here](https://github.com/blackducksoftware/opssight-connector/tree/master/install/hub)
+ - a performant Black Duck Hub instance that is accessible from the cluster.  Details on how to install an "OpsSight compliant" Hub are [here](https://github.com/blackducksoftware/opssight-connector/tree/master/install/hub)
  - a User with the '**Cluster Admin**' **Role** (OpenShift only)
  -- An example of how to add this Role to an existing user would be:
     `oc login -u system:admin oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
  - a user with the ability to create ClusteRoleBinding objects, in the namespace you are installing OpsSight in, which have `cluster-admin` rights (Kubernetes only)  
  -- Note that this means, for Kubernetes 1.9+ users, you may have to modify the `install/common/rbac.yaml.sh` files to use `apiVersion: rbac.authorization.k8s.io/v1`,  instead of `apiVersion: rbac.authorization.k8s.io/v1beta1`, since v1beta1 APIs may not work in certain newer clusters.
 
-Opssight has an interactive installer which is self explanatory to run.
+OpsSight has an interactive installer that is self explanatory to run.
 
 Note: Deploying a Prometheus metrics master is highly recommended, but totally optional.  It's a great way to learn about OpsSight as well as to learn about your Black Duck Hub's performance.
 
