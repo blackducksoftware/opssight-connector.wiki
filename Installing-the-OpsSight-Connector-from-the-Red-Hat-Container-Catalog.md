@@ -1,4 +1,4 @@
-## Introduction
+## Location of OpsSight Connector images
 
 OpsSight Connector images are published in two cloud-based container registries:
 * [Docker Hub](https://hub.docker.com/)
