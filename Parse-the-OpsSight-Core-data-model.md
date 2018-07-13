@@ -4,7 +4,7 @@ In order to view the scan status and the information about each pod in the clust
 
 ## Pre-requisite
 
-jq to be installed
+`jq` to be installed. It can be installed using the instructions over [here](https://github.com/stedolan/jq/wiki/Installation)
 
 ## Usage of the file
 
