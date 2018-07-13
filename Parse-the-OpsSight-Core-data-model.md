@@ -1,35 +1,20 @@
 # How to parse the OpsSight Core data model
 
-In order to view the scan status and the information about each pod in the cluster, run the below script and redirect to a file.
+Opssight can be used to rapidly obtain a large segment of your vulnerability data, across your entire data center, by parsing the perceptor data model, which is served as an API resource.  
 
-## Pre-requisite
-
-`jq` to be installed. It can be installed using the instructions over [here](https://github.com/stedolan/jq/wiki/Installation)
-
-## Usage of the file
-
-Copy the below script and save it in .sh file format. Make sure to provide the execute access to the .sh saved file. 
-
-The inputs to the file are
-  * Command to read the OpsSight core model 
-    * Provide either
-      * Curl command to opssight-core model e.g. "curl https://opssight-core:3001/model"
-      * File name of the saved OpsSight core model e.g. "cat OPSSIGHT_CORE_MODEL"
-  * Hub external host 
-    * During installation, if the hub host is given as "webserver", then make sure that pass the external hub host to the script, so that the script can automatically convert and provide the external project versions component url)
-
-In anyone of the following ways, you can execute the file
-- ./parse-opssight-model.sh "curl https://opssight-core:3001/model" "EXTERNAL_HUB_HOST"
-- ./parse-opssight-model.sh "cat OPSSIGHT_CORE_MODEL" "EXTERNAL_HUB_HOST"
-- ./parse-opssight-model.sh "curl https://opssight-core:3001/model" 
-- ./parse-opssight-model.sh "cat OPSSIGHT_CORE_MODEL"
+In this page, we'll walk through a simple 'cut and paste' example script which can rapidly aggregate all your vulnerability data, without needing to log into the hub.  Make sure you install [jq] first if you haven't already (https://github.com/stedolan/jq/wiki/Installation) if you need help (on OS X, you can easily just use `brew install jq`).
 
 ```
 #!/bin/bash
 
+# This script takes a 'lambda' as an argument.
+# Send a bash snippet that provides the data model, i.e. 
+# example: opssight-parse.sh "curl http://opsight-core:80"
+# example: curl http://opsight-core:80 > /tmp/vulns ; opssight-parse.sh "cat vulns"
+
 CMD=$1
 if [[ "$CMD" == "" ]]; then
-	echo "Please provide the opssight-core data model curl command or the file name to parse"
+	echo "Please provide the opssight-core URL."
 	exit 1
 fi
 
@@ -69,3 +54,20 @@ done
 
 exit 0
 ```
+
+
+## Details
+
+The inputs to the file are
+  * Command to read the OpsSight core model 
+    * Provide either
+      * Curl command to opssight-core model e.g. "curl https://opssight-core:3001/model"
+      * File name of the saved OpsSight core model e.g. "cat OPSSIGHT_CORE_MODEL"
+  * Hub external host 
+    * During installation, if the hub host is given as "webserver", then make sure that pass the external hub host to the script, so that the script can automatically convert and provide the external project versions component url)
+
+In anyone of the following ways, you can execute the file
+- ./parse-opssight-model.sh "curl https://opssight-core:3001/model" "EXTERNAL_HUB_HOST"
+- ./parse-opssight-model.sh "cat OPSSIGHT_CORE_MODEL" "EXTERNAL_HUB_HOST"
+- ./parse-opssight-model.sh "curl https://opssight-core:3001/model" 
+- ./parse-opssight-model.sh "cat OPSSIGHT_CORE_MODEL"
