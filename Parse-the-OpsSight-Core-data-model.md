@@ -10,7 +10,7 @@ In this page, we'll walk through a simple 'cut and paste' example script which c
 # This script takes a 'lambda' as an argument.
 # Send a bash snippet that provides the data model, i.e. 
 # example: opssight-parse.sh "curl http://opsight-core:80"
-# example: curl http://opsight-core:80 > /tmp/vulns ; opssight-parse.sh "cat vulns"
+# example: curl http://opsight-core:80 > /tmp/vulns ; opssight-parse.sh "cat /tmp/vulns"
 
 CMD=$1
 if [[ "$CMD" == "" ]]; then
