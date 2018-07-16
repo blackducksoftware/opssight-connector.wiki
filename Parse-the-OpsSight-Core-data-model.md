@@ -58,7 +58,7 @@ exit 0
 
 ## Details
 
-The inputs to the file are
+The inputs to the file are:
   * Command to read the OpsSight core model 
     * Provide either
       * Curl command to opssight-core model e.g. "curl https://opssight-core:3001/model"
@@ -66,7 +66,7 @@ The inputs to the file are
   * Hub external host 
     * During installation, if the hub host is given as "webserver", then make sure that pass the external hub host to the script, so that the script can automatically convert and provide the external project versions component url)
 
-In anyone of the following ways, you can execute the file
+In anyone of the following ways, you can execute the file:
 - ./parse-opssight-model.sh "curl https://opssight-core:3001/model" "EXTERNAL_HUB_HOST"
 - ./parse-opssight-model.sh "cat OPSSIGHT_CORE_MODEL" "EXTERNAL_HUB_HOST"
 - ./parse-opssight-model.sh "curl https://opssight-core:3001/model" 
