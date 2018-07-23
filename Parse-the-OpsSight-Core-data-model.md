@@ -34,7 +34,7 @@ for pod in $($CMD | jq -r '.Pods' | jq -c '.[]'); do
 			echo ${container} | jq -r ${1}
 		}
 
-		image=$(cat opsight-out | jq '.Images' | jq -c --arg SHA "$(_container '.Image.Sha')" '.[$SHA]')
+		image=$($CMD | jq '.Images' | jq -c --arg SHA "$(_container '.Image.Sha')" '.[$SHA]')
 
 		_image() {
 			echo ${image} | jq -c ${1}
