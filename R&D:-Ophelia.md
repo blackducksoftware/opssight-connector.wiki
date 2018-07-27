@@ -2,7 +2,7 @@
 
 Ophelia is a code name for OpsSight's R&D project around layer-based scanning.
 
-*Why scan layers rather then images?*
+*Why scan layers rather than images?*
 
 Layers give you an immediate way to 'triage' vulnerabilities, while also giving you a way to *reuse* scan data. For example, a typical docker image might have 3 layers.
 
