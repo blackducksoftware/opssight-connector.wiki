@@ -1,4 +1,4 @@
-# *Perceptor Ophelia*
+# Perceptor: The Ophelia project.
 
 Ophelia is a code name for OpsSight's R&D project around layer-based scanning.
 
