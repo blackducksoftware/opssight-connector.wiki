@@ -1,4 +1,4 @@
-*Perceptor Ophelia*
+# *Perceptor Ophelia*
 
 Ophelia is a code name for OpsSight's R&D project around layer-based scanning.
 
@@ -11,7 +11,7 @@ As an example of what a powerful, and efficient approach to scanning this can be
 i.e. 
 ![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/ophellia.png)
 
-*How do you get individual layers from an image?*
+## *How do you get individual layers from an image?*
 
 Running `docker save` on the whole image for that container, would thus give you something like this:
 
@@ -37,12 +37,17 @@ Diving into one of these layers, for example `f0084b36db470ab604f95043309f9793b2
 
 Thus, we can build a provenance of all vulnerabilities, which tells us (1) which vulnerabilities are in which layer and (2) which vulnerabilities are at the 'lowest' layers of the image.
 
-*Status*
+## *Status*
 
 The Ophelia branch in the upstream perceptor project was successfully tested on a cluster of 65 nodes, and demonstrated a 50% performance improvement in terms of data reduction, while also demonstrating layers across different containers were easily browsable in Blackduck's OpsSight product.  Interestingly, many scans took a matter of seconds, because many layers are less then 4KB in size in a production data center.
 
-*Future*
+## Dragons !
+
+Watch out.  Scanning layer by layer might give false positives, unfortunately.  This is a current area of research for us - is there a way to 'negate' a vulnerability, which is *constant time* ?  If so , ophellia would be a productionable solution for instant consumption in OpsSight.
+
+## *Future*
 
 In the future, OpsSight may offer a 'light' version, which provides custom perceptor / perceiver mashups based on Ophelia, or other unique approaches to scanning vulnerability data.  
 
 Contact us if you're interested in prototyping or using a layer-based scan queue in your Blackduck related workflows !
+
