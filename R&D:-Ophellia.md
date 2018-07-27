@@ -1,0 +1,41 @@
+*Perceptor Ophellia*
+
+Ophellia is a code name for OpsSight's R&D project around layer based scanning.
+
+*Why scan layers rather then containers?*
+
+Layers give you an immediate way to 'triage' vulnerabilities, while also giving you a way to *reuse* scan data. For example, a typical docker container might have 3 layers.
+
+Running `docker save` on the whole container, would thus give you something like this:
+
+```
+x 728e6d0afe9ecd70f9ec676aa37f9d2d4c896a4a7614ccc6197d21e8181065d5/
+x 728e6d0afe9ecd70f9ec676aa37f9d2d4c896a4a7614ccc6197d21e8181065d5/VERSION
+x 728e6d0afe9ecd70f9ec676aa37f9d2d4c896a4a7614ccc6197d21e8181065d5/json
+x 728e6d0afe9ecd70f9ec676aa37f9d2d4c896a4a7614ccc6197d21e8181065d5/layer.tar
+x c1c8c3564d89f1d4a9efdb86d321300169b01b83e4e312cb74c323e053155caf.json
+x edacecb44f7100d76d78050a1d3810ed4ea0c743ecfe9d1882b22711195a98d8/
+x edacecb44f7100d76d78050a1d3810ed4ea0c743ecfe9d1882b22711195a98d8/VERSION
+x edacecb44f7100d76d78050a1d3810ed4ea0c743ecfe9d1882b22711195a98d8/json
+x edacecb44f7100d76d78050a1d3810ed4ea0c743ecfe9d1882b22711195a98d8/layer.tar
+x f0084b36db470ab604f95043309f9793b24d3fb6a5ddbebd0fbbf057699952e4/
+x f0084b36db470ab604f95043309f9793b24d3fb6a5ddbebd0fbbf057699952e4/VERSION
+x f0084b36db470ab604f95043309f9793b24d3fb6a5ddbebd0fbbf057699952e4/json
+x f0084b36db470ab604f95043309f9793b24d3fb6a5ddbebd0fbbf057699952e4/layer.tar
+x manifest.json
+x repositories
+```
+
+Diving into one of these layers, for example `f0084b36db470ab604f95043309f9793b24d3fb6a5ddbebd0fbbf057699952e4`, we can see that it shows that its *parent* is `edacecb44f7100d76d78050a1d3810ed4ea0c743ecfe9d1882b22711195a98d8`. 
+
+Thus, we can build a provenance of all vulnerabilities, which tells us (1) which vulnerabilities are in which layer and (2) which vulnerabilities are at the 'lowest' layers of the container.
+
+*Status*
+
+The Ophellia branch in the upstream perceptor project was successfully tested on a cluster of 65 nodes, and demonstrated a 50% performance improvement in terms of data reduction, while also demonstrating layers across different containers were easily browsable in Blackduck's OpsSight product.  Interestingly, many scans took a matter of seconds, because many layers are less then 4KB in size in a production data center.
+
+*Future*
+
+In the future, OpsSight may offer a 'light' version, which provides custom perceptor / perceiver mashups based on Ophellia, or other unique approaches to scanning vulnerability data.  
+
+Contact us if youre interested in prototyping or using a layer based scan queue in your Blackduck related workflows !
