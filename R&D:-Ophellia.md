@@ -6,6 +6,8 @@ Ophellia is a code name for OpsSight's R&D project around layer based scanning.
 
 Layers give you an immediate way to 'triage' vulnerabilities, while also giving you a way to *reuse* scan data. For example, a typical docker container might have 3 layers.
 
+As an example of what a powerful, and efficient approach to scanning this can be, observe the *scan sizes* for containers in the below screenshot.  The base layers can be *reused* easily, and are the largest scans of all.
+
 i.e. 
 ![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/ophellia.png)
 
