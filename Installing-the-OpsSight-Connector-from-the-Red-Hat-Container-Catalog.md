@@ -27,7 +27,7 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
   - `-D` option, which sets the Docker configuration path (default: ~/.docker/config.json)
   - `-v` option, which sets the version of the OpsSight Connector you wish to install from RHCC
   ```
-  ./install.sh --prompt -c "registry.connect.redhat.com" --rhcc -D "~/.docker/config.json" -v "2.0.1-4"
+  ./install.sh --prompt -c "registry.connect.redhat.com" --rhcc -D "~/.docker/config.json" -v "2.0.1-5"
   ```
   **Note:** 
   During the installation, 
