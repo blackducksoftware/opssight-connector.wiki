@@ -27,7 +27,7 @@ deployment.extensions/prometheus created
 service/prometheus-metrics exposed
 ```
 
-## For the rest of you who are not in a Hurry, who want to read about OpsSight, including how to installing it methodically, read on.
+## For the rest of you who are not in a hurry, who want to read about OpsSight, including how to installing it methodically, read on.
 
 - This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.   It also has a several *deep* articles about the theoretical and technological underpinnings of the OpsSight product and Kubernetes/Openshift ecosystems.
 - Contact your Black Duck support team for *formal documentation* or specific questions.  
