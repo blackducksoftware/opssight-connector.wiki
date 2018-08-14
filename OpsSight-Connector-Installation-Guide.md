@@ -1,3 +1,7 @@
+# In a hurry ?
+
+Clone this repo and skip to the unattended install section... Otherwise, be patient and read on :).
+
 # Installation Process
 
 The OpsSight Connector has a simple installation process that collects information up front and then deploys a pod to the OpenShift or Kubernetes cluster that will bootstrap the OpsSight Connector.
