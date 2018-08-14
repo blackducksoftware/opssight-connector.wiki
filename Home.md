@@ -1,4 +1,6 @@
-# In a hurry to try OpsSight ? 
+# Welcome to the opssight-connector Developer's Guide (wiki)!
+
+## In a hurry to try OpsSight ? 
 
 - Clone this repo.
 - cd to the install/ directory. 
@@ -23,18 +25,16 @@ deployment.extensions/prometheus created
 service/prometheus-metrics exposed
 ```
 
+## Purpose of this Wiki
 
-
-# Welcome to the opssight-connector Developer's Guide (wiki)!
-
-- This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.  
+- This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.   It also has a several *deep* articles about the theoretical and technological underpinnings of the OpsSight product and Kubernetes/Openshift ecosystems.
 - Contact your Black Duck support team for *formal documentation* or specific questions.  
 - If you're interested in contributing to this wiki, *create an issue* with your suggested articles/changes, and a maintainer will vet/incorporate them (and of course credit you for your generosity).
 - Note that *if you're looking for information about OpsSight 1x*, you can find it here https://github.com/blackducksoftware/ose-scanner.
 
 See the About page if you want to learn more about this product, and aren't quite sure who to ask.
 
-# OpsSight Developer Documentation
+## OpsSight Developer Documentation
 
 **Introduction to OpsSight**
 
