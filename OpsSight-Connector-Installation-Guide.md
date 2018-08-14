@@ -1,6 +1,12 @@
 # In a hurry ?
 
-Clone this repo, cd to the install/ directory, and run this command (change the passwords and IP address as needed).
+- Clone this repo.
+- cd to the install/ directory. 
+- And run this command `./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M`
+
+... (change the passwords and IP address as needed)...
+
+And you'll see something like this:
 
 ```
 ➜  kube git:(release-2.0.x) ✗ ./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M
