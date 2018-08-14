@@ -1,12 +1,12 @@
 # In a hurry ?
 
-1. Clone this repo.
-2. cd to the install/ directory. 
-3. And run this command `./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M`
+- Clone this repo.
+- cd to the install/ directory. 
+- And run this command `./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M`
 
 ... (change the passwords and IP address as needed)...
 
-4. And you'll see something like this:
+- And you'll see something like this:
 
 ```
 ➜  kube git:(release-2.0.x) ✗ ./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M
@@ -15,15 +15,14 @@ namespace/blackduck-opssight created
 serviceaccount/perceiver created
 serviceaccount/perceptor-scanner created
 serviceaccount/protoform created
-...
 pod/protoform created
 secret/viper-secret created
 configmap/protoform created
 service/prometheus created
 deployment.extensions/prometheus created
 service/prometheus-metrics exposed
-
 ```
+
 # Installation Process
 
 The OpsSight Connector has a simple installation process that collects information up front and then deploys a pod to the OpenShift or Kubernetes cluster that will bootstrap the OpsSight Connector.
