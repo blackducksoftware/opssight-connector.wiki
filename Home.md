@@ -2,6 +2,8 @@
 
 ## In a hurry to try OpsSight ? 
 
+If not, skip this section.  However, for those hungry to "just get started", here you go: 
+
 - Clone this repo.
 - cd to the install/ directory. 
 - And run this command `./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M`
