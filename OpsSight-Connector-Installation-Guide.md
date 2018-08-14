@@ -1,6 +1,6 @@
 # In a hurry ?
 
-Clone this repo and skip to the unattended install section... Otherwise, be patient and read on :).
+Clone this repo and skip to the unattended install section on *this page*... Otherwise, be patient and read on :).
 
 # Installation Process
 
