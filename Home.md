@@ -4,30 +4,11 @@
 
 If not, skip this section.  However, for those hungry to "just get started", here you go: 
 
-- Clone this repo.
-- cd to the install/ directory. 
+- Clone this repo.  Log into `kubectl` (or `oc`).
+- cd to the `install/` directory. 
 - And run this command `./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M`
 
-... (change the passwords and IP address as needed)...
-
-- And you'll see something like this:
-
-```
-➜  kube git:(release-2.0.x) ✗ ./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M
-Skipping prompts, --prompt was turned off.
-namespace/blackduck-opssight created
-serviceaccount/perceiver created
-serviceaccount/perceptor-scanner created
-serviceaccount/protoform created
-pod/protoform created
-secret/viper-secret created
-configmap/protoform created
-service/prometheus created
-deployment.extensions/prometheus created
-service/prometheus-metrics exposed
-```
-
-## For the rest of you who are not in a hurry, who want to read about OpsSight, including how to installing it methodically, read on.
+# Welcome to the OpsSight Wiki !!!
 
 - This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.   It also has a several *deep* articles about the theoretical and technological underpinnings of the OpsSight product and Kubernetes/Openshift ecosystems.
 - Contact your Black Duck support team for *formal documentation* or specific questions.  
