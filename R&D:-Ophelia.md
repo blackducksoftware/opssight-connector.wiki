@@ -45,6 +45,10 @@ The Ophelia branch in the upstream perceptor project was successfully tested on 
 
 Watch out.  Scanning layer by layer might give false positives, unfortunately.  This is a current area of research for us - is there a way to 'negate' a vulnerability, which is *constant time* ?  If so , ophellia would be a productionable solution for instant consumption in OpsSight.
 
+## Results
+
+See [here](https://github.com/blackducksoftware/opssight-connector/tree/da2808ac85c6fbf69e384362a80f4f36b100377f/docs/ophelia)!
+
 ## *Future*
 
 In the future, OpsSight may offer a 'light' version, which provides custom perceptor / perceiver mashups based on Ophelia, or other unique approaches to scanning vulnerability data.  
