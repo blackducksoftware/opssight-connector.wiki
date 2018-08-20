@@ -26,5 +26,8 @@ This will result in (1) alot of different pods, running in different places and 
 
 # In OpsSight 3.0, we will introduce 'Aging' to the priority queue.
 
-Aging is traditional Scheduling Algorithmic technique which prevents the long term starvation of work, which is undoable.
+The ability to queue pods over images is important, but introducing a non-random scan queue can lead to starvation if certain work items keep getting retried.
 
+By de-prioritizing an image over time, we prevent permanant starvation in situations where images are unpullable, or unscannable.
+
+Aging is traditional Scheduling Algorithmic technique which prevents the long term starvation of work, which is undoable.  Ageing involves removing scheduled work units which are undoable, or at least de-prioritizing them over time, so that starvation is a temporary, rather then long term aspect of a system. 
