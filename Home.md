@@ -59,6 +59,8 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [Alternate OpsSite Deployment models](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies.). Reading time: 5 minutes.
 
+- [The OpsSight scanning Priority Queue, and how it effects results] (https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Tuning-the-Priority-Queue)
+
 **About**
 
 - [Contact the maintainers](https://github.com/blackducksoftware/opssight-connector/wiki/About). Reading time: 1 minute.
