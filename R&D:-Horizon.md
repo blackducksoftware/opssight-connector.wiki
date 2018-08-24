@@ -14,9 +14,18 @@ Scanning 1000s of containers is disk I/O intensive.  It also is very demanding o
 
 In order to accomodate this, OpsSight 3.0 will horizontally scale hub instances, and manage its scanning SLA by renewing storage and performance expectations continually, rather then vertically scaling the Hub's resource requirements. 
 
+## How much load do we have ? 
 
-![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/hub-infracost.png)
+This can be visualized with our vulnerability simulator.  The bottom vulnerability chart represents performance when you have multiple hubs in place.
+
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/simulation-of-load.png)
+
+
+## Whats the cost of multiple hubs?
+
+Roughly the same, normalized to performance:
 
 ![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/horizontal-scale.png)
 
-![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/simulation-of-load.png)
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/hub-infracost.png)
+
