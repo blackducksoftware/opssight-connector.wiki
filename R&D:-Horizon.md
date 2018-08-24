@@ -6,10 +6,17 @@ A typical openshift cluster may have 50,000 or more images, if we estimate that 
 
 I/O levels for an OpsSight loaded database may look like this when running in production:
 
-
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/hub-io-load.png)
 
 ## OpsSight 3.x will use an ephemeral but resilient storage model.
 
 Scanning 1000s of containers is disk I/O intensive.  It also is very demanding on the postgres database that OpsSight's hub relies on.
 
- 
+In order to accomodate this, OpsSight 3.0 will horizontally scale hub instances, and manage its scanning SLA by renewing storage and performance expectations continually, rather then vertically scaling the Hub's resource requirements. 
+
+
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/hub-infracost.png)
+
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/horizontal-scale.png)
+
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/simulation-of-load.png)
