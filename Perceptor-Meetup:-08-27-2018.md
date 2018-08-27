@@ -18,8 +18,28 @@ P.S. WE'RE HIRING.
 
 - jvyas@synopsys.com, mfenwick@synopsys.com
 
-# Kubernetes introduction
+# Kubernetes security introduction
+
+FIRST ESTABLISH A BASELINE.  The biggest barrier to entry for security is that it slows down development work.  Establishing a conformance test baseline will ensure that your cluster actually works, run it continuosly (using sonubuoy).  If you're interested in learning more about the kubernetes e2e tests, reach out to the community directly @ https://github.com/cncf/k8s-conformance.
+
+
 ## Cluster Heath
+
+Heptio's Sonubouy (E2E controller)
+- [sig-storage] EmptyDir volumes should support (non-root,0666,default) [NodeConformance] [Conformance]
+- [sig-apps] ReplicationController should serve a basic image on each replica with a public image [Conformance]
+- [sig-storage] Projected should be consumable from pods in volume with defaultMode set [NodeConformance] [Conformance]
+- [sig-storage] EmptyDir volumes should support (root,0666,default) [NodeConformance] [Conformance]
+- [k8s.io] Variable Expansion should allow composing env vars into new env vars [NodeConformance] [Conformance]
+- [sig-network] Proxy version v1 should proxy through a service and a pod [Conformance]
+- [sig-storage] ConfigMap should be consumable in multiple volumes in the same pod [NodeConformance] [Conformance]
+- [sig-network] Networking Granular Checks: Pods should function for intra-pod communication: udp [NodeConformance] [Conformance]
+- [sig-storage] Secrets should be consumable from pods in volume as non-root with defaultMode and fsGroup set [NodeConformance] [Conformance]
+
+
+
+
+
 ## Kubernetes E2E tests
 ## Threat Models
 
@@ -70,3 +90,6 @@ Both exposed to the world, but their loadbalancer is protected.
 
 Shipping secure containers ~ OpsSight example ~ Upstream Centos+/bin/sh vs. Downstream, no shells.
 
+## Check on ClusterRoles : Are they necessary?
+
+ClusterRoles often, by definition are giving pods (dangerous) adminsitrative capabilities.
