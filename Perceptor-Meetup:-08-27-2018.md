@@ -7,6 +7,16 @@ Ex Red Hat : Core kubernetes and openshift contributors.
 Responsible for the cloud native deployment models for blackduck’s SAAS, operator frameworks, cloud native installation models, and cloud native alliances.
 What we’re doing here today
 
+## Re: Open source, kubernetes stuff
+
+@jayunit100 (jay@apache.org)
+@mfennwick100 (mfennwick100@gmail.com)
+
+## Interested in opssight, perceptor, blackduck's cloud native offerings ?
+
+jvyas@synopsys.com
+mfennwick@syonpsys.com
+
 # Kubernetes introduction
 ## Cluster Heath
 ## Kubernetes E2E tests
