@@ -1,14 +1,13 @@
-# Who we are
+# Who are you and why should we care ?
 
-The Cloud Native team @ Blackduck
-Creators of https://github.com/blackducksoftware/perceptor (the upstream of 
+- We are the Cloud Native team @ Blackduck
+- Creators of https://github.com/blackducksoftware/perceptor (the upstream of 
 https://github.com/blackducksoftware/opssight-connector/ ).
-Ex Red Hat : Core kubernetes and openshift contributors.
-Responsible for the cloud native deployment models for blackduck’s SAAS, operator frameworks, cloud native installation models, and cloud native alliances.
+- Our team includes core kubernetes and openshift contributors, we have alot of experience crafting not only kubernetes itself, but also building out applications that scale on kubernetes.
+- Day job: Responsible for the cloud native deployment models for blackduck’s SAAS, operator frameworks, cloud native installation models, and cloud native alliances.
+- P.S. WE'RE HIRING.
 
-P.S. WE'RE HIRING.
-
-## What we’re doing here today
+## What we’re doing here today..
 
 ### Re: Open source, kubernetes stuff
 
