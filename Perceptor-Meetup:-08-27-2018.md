@@ -93,6 +93,6 @@ ClusterRoles often, by definition are giving pods (dangerous) administrative cap
 
 https://github.com/blackducksoftware/cloudnative-wopr
 
-# Matt's talk: Perceptor + OpsSight Connector: Solution to the malicious/insecure container problem.
+# Matt's talk: Perceptor + OpsSight Connector: Solution to the malicious/insecure image problem.
 
 [Here are the slides](https://github.com/blackducksoftware/opssight-connector/blob/8ced6f559c8378bcb932d67ba5222f11a3aaa94b/docs/presentations/Perceptor.pdf).
