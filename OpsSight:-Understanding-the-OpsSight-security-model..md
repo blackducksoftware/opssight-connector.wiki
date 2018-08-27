@@ -26,6 +26,22 @@ In other words, it is a simple mechanism for associating a service account, whic
 
 Although there has been some work around this, and some clusters may have different higher-level RBAC implementations, for Kubernetes, OpsSight simply creates RBAC objects directly, and does not use any higher-level tooling to attach service accounts to permissioned API calls.  If you're interested in seeing how higher-level security commands can be run in Kubernetes, you can find that information here https://kubernetes.io/docs/concepts/policy/pod-security-policy/.
 
+## What does OpsSight actually need in order to run on my cluster, from a security perspective, and why? 
+
+- a svc account for a *role* which can run privileged containers.  This is to bound to the docker socket to pull images.
+- a svc account for a *role* which can create kubernetes resources (deployments, services, configmaps, secrets) in *at least* one given namespace.
+- a svc account for a *cluster role* which can see new pods being created.
+
+### What about ClusterRoles ? 
+
+ClusterRoles are different then Roles.  Roles allow you to do things in a namespace, like create pods, update them, and so on.  *ROLES*, in contrast, are cluster level.  OpsSight's fundamental job is to monitor all containers on your cluster, hence, it needs to be able to see what containers are being created, destroyed, and so on, and also it needs to be able to annotate those containers.  Thankfully, the entire nature of this role is isolated to the *perceiver* pod which only runs in a SINGLE container.
+
+### How can I make my cluster safer when running OpsSight ?
+
+- Run less scanners.
+- Taint your opssight nodes.
+- Don't expose things: use `kubectl port-forward` instead.
+
 ## How can I fine-tune or modify the permissions and security constraints which OpsSight grants?
 
 When running OpsSight, we intentionally separate the creation of Pods/Replicas/internal ConfigMaps from the installation of service accounts, policies, and RBAC.  This is so that administrators can experiment with different settings, and have transparency into permissions tuning.  The installation scripts for OpsSight are structured as follows:
