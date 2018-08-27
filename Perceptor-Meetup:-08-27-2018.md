@@ -19,7 +19,7 @@ https://github.com/blackducksoftware/opssight-connector/ ).
 
 ## Jay's talk: Threat modelling in Kubernetes.
 
-FIRST ESTABLISH A BASELINE.  The biggest barrier to entry for security is that it slows down development work.  Establishing a conformance test baseline will ensure that your cluster actually works, run it continuosly (using sonubuoy).  If you're interested in learning more about the kubernetes e2e tests, reach out to the community directly @ https://github.com/cncf/k8s-conformance.
+FIRST ESTABLISH A BASELINE.  The biggest barrier to entry for security is that it slows down development work.  Establishing a conformance test baseline will ensure that your cluster actually works, run it continuously (using sonubuoy).  If you're interested in learning more about the kubernetes e2e tests, reach out to the community directly @ https://github.com/cncf/k8s-conformance.
 
 
 ### Cluster Heath
@@ -43,13 +43,13 @@ Heptio's Sonubouy (E2E controller)
 - *Comprimised Container*
 
 Example of how a threat model (like struts) manifests in a kube cluster: Malform a header sending a request to struts. Open a shell up.
-### Okay, so what, I’m in a container, I cant see the host though - can I ? And even if so, I can’t get out of the container and see the host or other containers, can I?
+### Okay, so what, I’m in a container, I can't see the host though - can I ? And even if so, I can’t get out of the container and see the host or other containers, can I?
 
-#### Comprimise secrets….
+#### Compromise secrets….
 `find / | grep -v secret` -> gives a hint of where secrets are. You’ve not got password or other secrets necessary to access internal resources.
-#### Use those comprimised secrets...
+#### Use those compromised secrets...
 `env`
-There’s now have a likliehood you may have gotten the IP addresses, users, database names that correspond to that secret.
+There’s now have a likelihood you may have gotten the IP addresses, users, database names that correspond to that secret.
 
 #### Use the Downward API to cat cluster metadata out of the container.
 Once you’re inside a container, you have access to the mounted kubernetes API.
@@ -68,7 +68,7 @@ DOS other pods in the cluster
 
 #### What other weird things can you do? 
 
-If you can comprimise the HOST IP address, you might be able to probe other ports, other hosts, and find open node ports.  These may not be protected as closely as your External IP addresses which go through your cloud gateway.  Once you have your IP, you can easily poke around at other IPs in the same subnet.
+If you can compromise the HOST IP address, you might be able to probe other ports, other hosts, and find open node ports.  These may not be protected as closely as your External IP addresses which go through your cloud gateway.  Once you have your IP, you can easily poke around at other IPs in the same subnet.
 Hosts are typically on the same subnet:
 
 #### "Example's" from a real cluster:
@@ -86,7 +86,7 @@ Shipping secure containers ~ OpsSight example ~ Upstream Centos+/bin/sh vs. Down
 
 ### Check on ClusterRoles : Are they necessary?
 
-ClusterRoles often, by definition are giving pods (dangerous) adminsitrative capabilities.
+ClusterRoles often, by definition are giving pods (dangerous) administrative capabilities.
 
 
 ## Demo (jay) of vulnerability simulation.
