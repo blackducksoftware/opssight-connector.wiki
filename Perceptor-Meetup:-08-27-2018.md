@@ -91,7 +91,7 @@ ClusterRoles often, by definition are giving pods (dangerous) administrative cap
 
 ## Demo (jay) of vulnerability simulation.
 
-https://github.com/blackducksoftware/cloudnative-wopr
+https://github.com/blackducksoftware/vuln-nim
 
 # Matt's talk: Perceptor + OpsSight Connector: Solution to the malicious/insecure image problem.
 
