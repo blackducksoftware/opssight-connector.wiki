@@ -8,22 +8,22 @@ Responsible for the cloud native deployment models for blackduck’s SAAS, opera
 
 P.S. WE'RE HIRING.
 
-# What we’re doing here today
+## What we’re doing here today
 
-## Re: Open source, kubernetes stuff
+### Re: Open source, kubernetes stuff
 
 - @jayunit100 (jay@apache.org) , @mfenwick100 (mfenwick100@gmail.com)
 
-## Interested in opssight, perceptor, blackduck's cloud native offerings ?
+### Interested in opssight, perceptor, blackduck's cloud native offerings ?
 
 - jvyas@synopsys.com, mfenwick@synopsys.com
 
-# Kubernetes security introduction
+## Jay's talk: Threat modelling in Kubernetes.
 
 FIRST ESTABLISH A BASELINE.  The biggest barrier to entry for security is that it slows down development work.  Establishing a conformance test baseline will ensure that your cluster actually works, run it continuosly (using sonubuoy).  If you're interested in learning more about the kubernetes e2e tests, reach out to the community directly @ https://github.com/cncf/k8s-conformance.
 
 
-## Cluster Heath
+### Cluster Heath
 
 Heptio's Sonubouy (E2E controller)
 - [sig-storage] EmptyDir volumes should support (non-root,0666,default) [NodeConformance] [Conformance]
@@ -36,12 +36,7 @@ Heptio's Sonubouy (E2E controller)
 - [sig-network] Networking Granular Checks: Pods should function for intra-pod communication: udp [NodeConformance] [Conformance]
 - [sig-storage] Secrets should be consumable from pods in volume as non-root with defaultMode and fsGroup set [NodeConformance] [Conformance]
 
-
-
-
-
-## Kubernetes E2E tests
-## Threat Models
+### Threat Models
 
 - Malicious external hacker : kube api, kubelet api, etcd api, api server impersonation.
 - Malicious Container: exec, sql injection, struts, 
@@ -86,10 +81,19 @@ Both exposed to the world, but their loadbalancer is protected.
 
 ##### Moral of the story : Don't rely on your LB for protection.
 
-## Remove shells from your containers !!!
+### Remove shells from your containers !!!
 
 Shipping secure containers ~ OpsSight example ~ Upstream Centos+/bin/sh vs. Downstream, no shells.
 
-## Check on ClusterRoles : Are they necessary?
+### Check on ClusterRoles : Are they necessary?
 
 ClusterRoles often, by definition are giving pods (dangerous) adminsitrative capabilities.
+
+
+## Demo (jay) of vulnerability simulation.
+
+https://github.com/blackducksoftware/cloudnative-wopr
+
+# Matt's talk: Perceptor + OpsSight Connector: Solution to the malicious/insecure container problem.
+
+... 
