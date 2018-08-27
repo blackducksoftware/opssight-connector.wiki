@@ -12,6 +12,10 @@ In order to understand how OpsSight will be leveraging privileged security ACLs,
 
 At the root of both OpenShift and Kubernetes are the concepts of (1) Service Accounts and (2) RBAC: Role Based Access Control.  
 
+## NOTE THAT "ClusterRoleBinding" and "RoleBinding" are interchangeable in this diagram ~ they both give *a role* access to certain groups/users/service accounts.  
+
+A role binding is just a less scoped version of such a binding, i.e. one which references a specific namespace.
+
 ![RBAC Diagram](https://raw.githubusercontent.com/blackducksoftware/opssight-connector/master/docs/images/rbac-eg.jpg)
 
 ## How do OpenShift 'policies', which OpsSight grants, map to the equivalent Kubernetes RBAC data model?
