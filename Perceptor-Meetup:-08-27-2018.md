@@ -5,7 +5,10 @@ Creators of https://github.com/blackducksoftware/perceptor (the upstream of
 https://github.com/blackducksoftware/opssight-connector/ ).
 Ex Red Hat : Core kubernetes and openshift contributors.
 Responsible for the cloud native deployment models for blackduck’s SAAS, operator frameworks, cloud native installation models, and cloud native alliances.
-What we’re doing here today
+
+P.S. WE'RE HIRING.
+
+# What we’re doing here today
 
 ## Re: Open source, kubernetes stuff
 
