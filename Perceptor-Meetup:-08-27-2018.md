@@ -12,11 +12,11 @@ P.S. WE'RE HIRING.
 
 ## Re: Open source, kubernetes stuff
 
-- @jayunit100 (jay@apache.org) , @mfennwick100 (mfennwick100@gmail.com)
+- @jayunit100 (jay@apache.org) , @mfenwick100 (mfenwick100@gmail.com)
 
 ## Interested in opssight, perceptor, blackduck's cloud native offerings ?
 
-- jvyas@synopsys.com, mfennwick@syonpsys.com
+- jvyas@synopsys.com, mfenwick@synopsys.com
 
 # Kubernetes introduction
 ## Cluster Heath
