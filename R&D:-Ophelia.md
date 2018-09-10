@@ -59,7 +59,7 @@ Contact us if you're interested in prototyping or using a layer-based scan queue
 
 A proposal for an infinite scan queue which supports layer based triaging of vulnerabilities in parallel with traditional hub vulnerabilities is proposed below, as a "first pass" at layer integration for cloud native OpsSight users.
 
-![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/ophellia.png)
+![](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/ophellia4x.png)
 
 In particular, the use of a s3 compatible object store combined with perceptors ability to load balance and queue 10000's of images, allows for an asynchronous, easily recoverable 'layer view' of vulnerability information.  Since layers are inherently immutable, a rollup can be placed (i.e. inside the object store itself), of vulnerabilities by SHA, making the "ophellia hub" an ephemeral artifact used only for triage. 
 
