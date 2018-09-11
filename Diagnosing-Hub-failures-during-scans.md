@@ -6,7 +6,7 @@ In this case, if you haven't set your `HUB_PROXY_HOST`, `HUB_PROXY_PORT`, and `H
 
 You'll be able to see these errors in the jobrunner logs (And you'll see error notices in the scans page as well).
 
-## 2) You see 500 errors when you run hub-detect, iscan, or inside of you're opssite scan clients.
+## 2) You see errors with status code 500 when you run hub-detect, iscan, or inside of your OpsSight scan clients.
 
 500 errors mean, typically, that the scan was able to hit our `hub-nginx` service, but that the scan wasn't able to be picked up by the `hub-scan` services.  If your hub is healthy, and you get a 500 scan error, make sure that your hub-scan pods are healthy.  Sometimes, this can be caused by an overaggressive liveness check, which isn't properly tuned for your cluster.
 
