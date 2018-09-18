@@ -16,6 +16,10 @@ Once your opssight installation is running, you'll need to start giving it a few
 
 You can follow the directions [to create a CRD for an ephemeral hub](https://github.com/blackducksoftware/opssight-connector/wiki/2-1-0-CRDs-for-Blackduck-operator#example-1-create-an-ephemeral-hub-for-prototyping).  Make sure to set `hubType: worker`, so that OpsSight is made aware of this hub as a scanning target.
 
+## Expose services as needed.
+
+Prometheus, Perceptor, and the web ui (in alpha testing now) can all be exposed for local access using `kubectl port-forward`.  Expose them as needed to access your hub, your opssight metrics, or the web ui for spinning up new hubs.
+
 ## Maintainance mode: Installing more hubs over time.
 
 Your hub will run out of capacity (soon if you have a large cluster)!  You'll want to continue monitoring your hubs, and spinning new ones up over time.  You can work with blackduck support to come up with an automation solution or do planning around how often you should create new hubs / delete old hubs to save cluster resources.
