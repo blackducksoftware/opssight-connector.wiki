@@ -131,8 +131,8 @@ spec:
 
   # CONTAINER PULL CONFIG
   # These are for defining docker registry and image location and versions
-  registry: gcr.io
-  imagePath: gke-verification/blackducksoftware
+  registry: docker.io
+  imagePath: blackducksoftware
   # Default version will override the corresponding image version
   defaultVersion: ""
 
