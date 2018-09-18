@@ -1,6 +1,6 @@
 
 
-# OpsSight 2.0.1 Features the Blackduck Operator, and is completely CRD driven
+# OpsSight 2.1.0 Features the Blackduck Operator, and is completely CRD driven
 
 The *blackduck operator*, uses Custom Resource Defintions (CRDs) to define hub, opssight, alert, and any other applications that you want to run in your cloud native environment.
 
