@@ -5,14 +5,14 @@ That said, this is a sneak preview of what opssight 2.1+ which is completely ope
 
 # Welcome to the opssight-connector Developer's Guide (wiki)!
 
-## In a hurry to try OpsSight ?
+## In a hurry to try OpsSight?
 
 If not, skip this section.  However, for those hungry to "just get started", here you go:
 
 - Clone this repo.  Log into `kubectl` (or `oc`).
 - cd to the `install/` directory.
 
-# Welcome to the OpsSight Wiki !!!
+# Welcome to the OpsSight Wiki!!!
 
 - This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.   It also has a several *deep* articles about the theoretical and technological underpinnings of the OpsSight product and Kubernetes/Openshift ecosystems.
 - Contact your Black Duck support team for *formal documentation* or specific questions.  
