@@ -6,7 +6,9 @@ This page assumes you've successfully deployed the *blackduck operator* on your 
 
 Once you have the operator, its very easy to install opssight, you simply deploy the connector, and then start to deploy hubs (as many as you want, over time).
 
-## Install the OpSSight connector.
+## Run OpsSight from scratch !
+
+### Install the OpSSight connector.
 
 Follow the directions to create a [CRD for an ephemeral hub](https://github.com/blackducksoftware/opssight-connector/wiki/2-1-0-CRDs-for-Blackduck-operator#example-4-create-an-opssight-installation)
 
@@ -16,7 +18,7 @@ Once your opssight installation is running, you'll need to start giving it a few
 
 You can follow the directions [to create a CRD for an ephemeral hub](https://github.com/blackducksoftware/opssight-connector/wiki/2-1-0-CRDs-for-Blackduck-operator#example-1-create-an-ephemeral-hub-for-prototyping).  Make sure to set `hubType: worker`, so that OpsSight is made aware of this hub as a scanning target.
 
-## Expose services as needed.
+### Expose services as needed.
 
 Prometheus, Perceptor, and the web ui (in alpha testing now) can all be exposed for local access using `kubectl port-forward`.  Expose them as needed to access your hub, your opssight metrics, or the web ui for spinning up new hubs.
 
