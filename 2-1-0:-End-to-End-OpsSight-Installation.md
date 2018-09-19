@@ -10,7 +10,7 @@ Once you have the operator, its very easy to install opssight, you simply deploy
 
 ### Install the OpSSight connector.
 
-Follow the directions to create a [CRD for an ephemeral hub](https://github.com/blackducksoftware/opssight-connector/wiki/2-1-0-CRDs-for-Blackduck-operator#example-4-create-an-opssight-installation)
+Follow the directions to create a [CRD for OpsSight Connector](https://github.com/blackducksoftware/opssight-connector/wiki/2-1-0-CRDs-for-Blackduck-operator#example-4-create-an-opssight-installation)
 
 Once your opssight installation is running, you'll need to start giving it a few hubs to scan against.
 
