@@ -8,4 +8,4 @@ If doing the latter, You usually will want to do the former for security purpose
 
 # Update the default password secrets
 
-After installing protoform, you can modify the default `blackduck-secret` and `blackduck-certificate` values which are used to generate new blackduck instances.  
+After installing protoform, you can modify the default `blackduck-secret` and `blackduck-certificate` in the namespaces where the `blackduck-operator` is running, these  values which are used to generate new blackduck instances.  
