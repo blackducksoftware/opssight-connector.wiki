@@ -43,7 +43,7 @@ wget https://blackducksoftware/opssight-connector-2.1.0-tar.gz
 cd install/
 export REGISTRATION_KEY=(paste your registration key here)
 export NAMESPACE=blackduck-operator
-./install.sh
+./install.sh namespace-for-operator my-blackduck-reg-key 2.1.0
 ```
 
 After you've installed the operator, you can create a new opssight connector, by using `oc` or `kubectl` to create
