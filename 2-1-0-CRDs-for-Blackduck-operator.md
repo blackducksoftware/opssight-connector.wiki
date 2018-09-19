@@ -169,4 +169,5 @@ spec:
   # Configuration secret
   secretName: blackduck-secret
   useMockMode: false
+EOF
 ```
