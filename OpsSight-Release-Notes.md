@@ -17,7 +17,7 @@
 $ kubectl create ns my-test-ns
 # creates a pod from an image that doesn't exist
 $ kubectl run test-pod --image=gcr.io/gke-verification/blackducksoftware/this-image-doesnt-exist:latest
--n mf-test-ns
+-n my-test-ns
 # wait a while
 # watch the priority in the model
 ```
