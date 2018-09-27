@@ -35,5 +35,10 @@ $ kubectl run test-pod --image=gcr.io/gke-verification/blackducksoftware/percept
  - Namespace scanning filter
    - to test:
 
+1. when installing OpsSight, set the `NamespaceFilter` key in the protoform config map to `scanme=true`
+2. add `scanme=true` to the desired namespace objects
+
+```
+$ kubectl label 
 
 
