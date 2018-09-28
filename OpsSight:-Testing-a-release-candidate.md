@@ -1,6 +1,4 @@
-# First: Setup your infrastructure.
-
-## OpsSight release candidates are tested in two ways:
+# Test plan for OpsSight
 
 ### Minishift OCP compatibility test:
 ```
@@ -19,17 +17,18 @@ minishift ssh, then sudo su... At which point you can 'oc login', into localhost
 /var/lib/minishift/bin/oc adm policy add-cluster-role-to-user cluster-admin developer
 
 Which effectively makes your developer account an administrative one.
-
-Run the installer: ./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --hub-password blackduck --hub-port 443 --hub-max-concurrent-scans 2 -M -v 2.0.2-RC --pcp-namespace jasonia
 ```
+### KubeADM Compatibility test:
 
-- Kubeadm based 'real' clusters: These are 'real world' minimal featured scale clusters.
+Kubeadm based 'real' clusters: These are 'real world' minimal featured scale clusters.
 
 ```
 Blackduck has an internal vmware terraform recipe, in our kippernetes project.  Contact rrati@synopsys.com, our infrastructure lead, for details on how to use it to spin dynamic kubernetes clusters.
 ```
 
-### Testing on other systems ?
+## Once your cluster is up: Run the installer: `./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --hub-password blackduck --hub-port 443 --hub-max-concurrent-scans 2 -M -v 2.0.2-RC --pcp-namespace jasonia`
+
+# Testing on other systems ?
 - Openshift Origin: Up until opssight 2.0.3, origin was a test target.  However, given the increasingly complex nature of openshift installation in 3.10+ openshift-ansible doesn't lend itself to reproducible, automated installation in cloud environments:
  - Node labelling modifications which require re-defining entire node-group topologies for infra. 
  - Dependency on hostname <-> dns equivalence.
