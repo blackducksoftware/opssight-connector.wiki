@@ -28,6 +28,21 @@ Blackduck has an internal vmware terraform recipe, in our kippernetes project.  
 
 Skip to the Install section below !  Or read the following bikesheddery on why we dont spin up ephemeral openshift clusters anymore :).
 
+## Single node openshift ansible cluster
+
+This is rarely done, but something like this should work on a Centos or RHEL VM to make a single node openshift cluster. 
+```
+sudo yum update -y
+sudo yum install -y centos-release-openshift-origin
+sudo yum install -y wget git net-tools bind-utils iptables-services bridge-utils ntp docker
+sudo yum install -y ansible
+sudo systemctl start docker
+git clone https://github.com/openshift/openshift-ansible
+cd openshift-ansible
+sudo ansible-playbook -i inventory/hosts.localhost playbooks/prerequisites.yml
+sudo ansible-playbook -i inventory/hosts.localhost playbooks/deploy_cluster.yml
+```
+
 # Testing on other systems ?
 - Openshift Origin: Up until opssight 2.0.3, origin was a test target.  However, given the increasingly complex nature of openshift installation in 3.10+ openshift-ansible doesn't lend itself to reproducible, automated installation in cloud environments:
  - Node labelling modifications which require re-defining entire node-group topologies for infra. 
