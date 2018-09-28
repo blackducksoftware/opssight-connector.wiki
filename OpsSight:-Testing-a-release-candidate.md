@@ -26,9 +26,7 @@ Kubeadm based 'real' clusters: These are 'real world' minimal featured scale clu
 Blackduck has an internal vmware terraform recipe, in our kippernetes project.  Contact rrati@synopsys.com, our infrastructure lead, for details on how to use it to spin dynamic kubernetes clusters.
 ```
 
-## Once your cluster is up: 
-
-Run the installer: `./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --hub-password blackduck --hub-port 443 --hub-max-concurrent-scans 2 -M -v 2.0.2-RC --pcp-namespace jasonia`
+Skip to the Install section below !  Or read the following bikesheddery on why we dont spin up ephemeral openshift clusters anymore :).
 
 # Testing on other systems ?
 - Openshift Origin: Up until opssight 2.0.3, origin was a test target.  However, given the increasingly complex nature of openshift installation in 3.10+ openshift-ansible doesn't lend itself to reproducible, automated installation in cloud environments:
@@ -37,15 +35,9 @@ Run the installer: `./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --h
  - Moving targets with storage dependencies for ETCD. 
 - GKE: Google's canonical kubernetes is a great target, but we dont require certification on it explicitly for QA, simply because we *constantly* developer test against it, so its always very well tested.
 
-# Now, test opssight  and the blackduck operator.
+........... 
 
-## OpsSight release builds are available every night!
-
-Downstream releases of the OpsSight Connector are produced nightly.
-
-This page explains how to test a release candidate of the OpsSight Connector.
-
-If you are truly adventurous, you can also test upstream releases, but that is out of the scope of this document (see the table of contents for references on how to get involved in upstream projects if you want to).
+# Install
 
 ## Acquiring and testing a release candidate
 
