@@ -1,8 +1,33 @@
 # First: Setup your infrastructure.
 
 ## OpsSight release candidates are tested in two ways:
-- Openshift CDK: This simulates a 'real' openshift OCP cluster on a small computer.
+
+### Minishift OCP compatibility test:
+```
+Download the latest openshift-cdk https://developers.redhat.com/products/cdk/hello-world/
+
+Then enable OCP on it: minishift config set vm-driver virtualbox ; minishift setup-cdk
+
+export MINISHIFT_USERNAME='<RED_HAT_USERNAME>'
+export MINISHIFT_PASSWORD='<RED_HAT_PASSWORD>'
+Now, you can start minishift start --ocp-tag=3.10.14
+
+Clone the connector, and run git checkout release-2.0.x.
+
+minishift ssh, then sudo su... At which point you can 'oc login', into localhost. Use credentials 'admin'/'admin'. Then it should allow you (since your root) to do:
+
+/var/lib/minishift/bin/oc adm policy add-cluster-role-to-user cluster-admin developer
+
+Which effectively makes your developer account an administrative one.
+
+Run the installer: ./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --hub-password blackduck --hub-port 443 --hub-max-concurrent-scans 2 -M -v 2.0.2-RC --pcp-namespace jasonia
+```
+
 - Kubeadm based 'real' clusters: These are 'real world' minimal featured scale clusters.
+
+```
+Blackduck has an internal vmware terraform recipe, in our kippernetes project.  Contact rrati@synopsys.com, our infrastructure lead, for details on how to use it to spin dynamic kubernetes clusters.
+```
 
 ### Testing on other systems ?
 - Openshift Origin: Up until opssight 2.0.3, origin was a test target.  However, given the increasingly complex nature of openshift installation in 3.10+ openshift-ansible doesn't lend itself to reproducible, automated installation in cloud environments:
