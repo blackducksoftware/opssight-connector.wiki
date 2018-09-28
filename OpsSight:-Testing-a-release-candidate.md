@@ -26,7 +26,9 @@ Kubeadm based 'real' clusters: These are 'real world' minimal featured scale clu
 Blackduck has an internal vmware terraform recipe, in our kippernetes project.  Contact rrati@synopsys.com, our infrastructure lead, for details on how to use it to spin dynamic kubernetes clusters.
 ```
 
-## Once your cluster is up: Run the installer: `./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --hub-password blackduck --hub-port 443 --hub-max-concurrent-scans 2 -M -v 2.0.2-RC --pcp-namespace jasonia`
+## Once your cluster is up: 
+
+Run the installer: `./install.sh --hub-host 35.202.36.25 --hub-user sysadmin --hub-password blackduck --hub-port 443 --hub-max-concurrent-scans 2 -M -v 2.0.2-RC --pcp-namespace jasonia`
 
 # Testing on other systems ?
 - Openshift Origin: Up until opssight 2.0.3, origin was a test target.  However, given the increasingly complex nature of openshift installation in 3.10+ openshift-ansible doesn't lend itself to reproducible, automated installation in cloud environments:
