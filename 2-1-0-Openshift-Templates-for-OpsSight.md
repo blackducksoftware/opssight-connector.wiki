@@ -8,7 +8,7 @@ Example:
 oc process -f /tmp/template.yml -l HUB_TYPE=medium | oc create -f -
 ```
 
-Will result in the creation of a 'medium' size hub (capable of handling 3 concurrent scans or so over time).
+Will result in the creation of a 'medium' size hub (capable of handling 3 concurrent scans or so over time). The template.yml file looks like this:
 
 ```
 apiVersion: v1
