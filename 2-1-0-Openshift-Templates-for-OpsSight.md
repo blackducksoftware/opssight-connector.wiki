@@ -19,7 +19,7 @@ objects:
 - apiVersion: synopsys.com/v1
   kind: Hub
   metadata:
-    name: changeme
+    name: ${HUB_NAME}
   spec:
     backupInterval: ""
     backupSupport: "No"
@@ -34,12 +34,14 @@ objects:
     flavor: ${HUBTYPE}
     hubType: worker
     hubVersion: 5.0.0
-    namespace: changeme
+    namespace: ${HUB_NAME}
     nfsServer: ""
     pvcClaimSize: ""
     pvcStorageClass: ""
     scanType: ""
 parameters:
-- description: hubSize
+- description: hubSize, small, medium, large
   name: HUBTYPE
+- description: hub name, make sure it results in a unique namespace
+  name: HUB_NAME
 ```
