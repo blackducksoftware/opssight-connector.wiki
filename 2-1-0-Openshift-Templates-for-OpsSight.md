@@ -5,10 +5,12 @@ You can apply the "HUB_TYPE" as "small", "medium", "large" easily from the termi
 Example:
 
 ```
-oc process -f /tmp/template.yml -l HUB_TYPE=medium | oc create -f -
+oc process -f /tmp/template.yml -l HUB_TYPE=medium -l HUB_NAME=jayunit100 | oc create -f -
 ```
 
-Will result in the creation of a 'medium' size hub (capable of handling 3 concurrent scans or so over time). The template.yml file looks like this:
+Will result in the creation of a 'medium' size hub (capable of handling 3 concurrent scans or so over time), in the namespace *jayunit100*, without requiring you to edit any YAML.  
+
+The template.yml file looks like this:
 
 ```
 apiVersion: v1
