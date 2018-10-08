@@ -1,19 +1,19 @@
-# Welcome to the opssight-connector Developer's Guide (wiki)!
+# OpsSight Connector Developers' Guide
 
-## In a hurry to try OpsSight ? 
+## In a hurry to try OpsSight? 
 
-If not, skip this section.  However, for those hungry to "just get started", here you go: 
+If not, skip this section.  However, for those hungry to just get started, follow these steps: 
 
 - Clone this repo.  Log into `kubectl` (or `oc`).
 - cd to the `install/` directory. 
 - And run this command `./install.sh --hub-host 35.1.2.3 --hub-user sysadmin --hub-password bd1234 --hub-port 443 --hub-max-concurrent-scans 2 -M`
 
-# Welcome to the OpsSight Wiki !!!
+# Welcome to the OpsSight Wiki
 
 - This is a great place to *learn about and quickly get started with the OpsSight product* and its various configuration settings.   It also has a several *deep* articles about the theoretical and technological underpinnings of the OpsSight product and Kubernetes/Openshift ecosystems.
 - Contact your Black Duck support team for *formal documentation* or specific questions.  
 - If you're interested in contributing to this wiki, *create an issue* with your suggested articles/changes, and a maintainer will vet/incorporate them (and of course credit you for your generosity).
-- Note that *if you're looking for information about OpsSight 1x*, you can find it here https://github.com/blackducksoftware/ose-scanner.
+- Note that *if you're looking for information about OpsSight v1.x*, you can find it here https://github.com/blackducksoftware/ose-scanner.
 
 See the About page if you want to learn more about this product, and aren't quite sure who to ask.
 
