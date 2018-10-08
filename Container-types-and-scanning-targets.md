@@ -1,6 +1,6 @@
-# OpsSight focuses on scanning vulnerabilities for your applications
+# OpsSight focuses on scanning vulnerabilities in your applications
 
-In the OpsSight 2.0+ worldview, container images in an OpenShift or Kubernetes cluster come in one of 3 types:
+In the OpsSight 2.0+ worldview, container images in an OpenShift or Kubernetes cluster come in three types:
 
 - Application
 - Infrastructure
@@ -13,15 +13,15 @@ Application images are typically lightly tested or non-verified images for sourc
 Examples of Application images:
 
 - A MySQL application used as the persistent store for a company's webapp.
-- A Zookeeper container which is used for consensus in a batch processing tool for processing offline transaction data.
-- A REST API server for a company's shopping cart functionality in one of its applications.
+- A Zookeeper container used for consensus in a batch processing tool for processing offline transaction data.
+- A REST API server for a company's shopping-cart functionality in one of its applications.
 
 ## Infrastructure Images
 
 Examples of Infrastructure Images:
 
-- A kube-proxy container which is used to make sure networking on the SDN works for your containers.
-- A containerized security tool which runs on every node of your infrastructure, and is baked into the VMs, which checks to see what ports are open.
+- A kube-proxy container used to make sure networking on the SDN works for your containers.
+- A containerized security tool that runs on every node of your infrastructure, and is baked into the VMs, which sees what ports are open.
 
 ## Rogue Images
 
