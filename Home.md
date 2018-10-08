@@ -23,7 +23,7 @@ See the About page if you want to learn more about this product, and aren't quit
 
 - [What OpsSight does, and why](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-What-is-OpsSight).  Reading time: 1 minute.
 
-- [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/Opssight:-Security-ACLs-in-Openshift-and-Kubernetes). Reading time: 20 minutes.
+- [Understanding the OpsSight security model](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Security-Model). Reading time: 20 minutes.
 
 - [Scanning targets and the understanding the Image Facade](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 
