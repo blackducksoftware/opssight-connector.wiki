@@ -26,5 +26,6 @@ This wiki contains extensive information on the architecture and capabilities of
 * [[Overview]]
 * [[Component Architecture]]
 * [[Release Notes]]
+* [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 * [[Contact Us]]
 
