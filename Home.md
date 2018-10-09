@@ -1,4 +1,4 @@
-Welcome to the OpsSight Wiki !
+Welcome to the OpsSight Wiki.
 
 ## Get up and Running with OpsSight 2.1.0 in 10 minutes !
 
