@@ -5,3 +5,6 @@
 ## OpsSight 2.1.0
 
 - [Home](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Home)
+- [Deploy The Blackduck Operator to Generate YAML](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Using-the-blackduck-operator-as-a-YAML-generator)
+- [Alternate Deployments] (https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Alternate-OpsSight-deployment-strategies)
+
