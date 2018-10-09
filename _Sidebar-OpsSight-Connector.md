@@ -1,8 +1,6 @@
 # OpsSight 2.0.3
 
-OpsSight 2.0.3 and below are documented here: https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide.  
-
-This wiki has the documentation corresponding to the latest release (or pre-release) verions of opssight.
+-See [The official docs] https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide.  
 
 # OpsSight 2.1.0
 
