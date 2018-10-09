@@ -1,4 +1,4 @@
-# Current Release (2.1.0)
+# Pending Release (2.1.0)
 
 Currently only available as a pre-release, to be GA'd VERY soon (days).
 
