@@ -20,3 +20,5 @@ The following diagram shows how the OpsSight offering incorporates "upstream" co
 (OpsSight "downstream" components are shown in purple.) 
 
 ![OpsSight architecture diagram](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/perceptor-opssight.png)
+
+For more information on OpsSight Architecture, see the [[Component Architecture]] page.
