@@ -17,13 +17,13 @@ cd opssight-connector-2.1.0/kube/
 ./install.sh $OPERATOR_NAMESPACE $REG_KEY 2.1.0
 ```
 
-### Post install: create the opssight connector to scan everything in your cluster:
+### 2) Post install: create the opssight connector to scan everything in your cluster:
 
 ```
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/opssight_with_min_parameter.yaml
 ```
 
-### After installing the connector, make sure you have a hub available:
+### 3) After installing the connector, make sure you have a hub available:
 
 ```
 # Run this as many times as you want: each instance will create a Black Duck instance that OpsSight can leverage.
