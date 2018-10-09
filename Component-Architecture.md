@@ -1,8 +1,13 @@
-OpsSight's "Bill of Materials" can be found at https://github.com/blackducksoftware/opssight-connector for any given release.
+The OpsSight Connector is considered a “downstream” project, and consumes several “upstream” projects as components of the Connector.
 
-**Container Dependencies**
+The OpsSight Connector consists of four components on Kubernetes, and five on OpenShift. In its downstream instantiation, the OpsSight Connector comprises the following components:
+* Core
+* Image Getter
+* Image Scanner
+* Pod Processor
+* Image Processor (OpenShift Only) 
 
-The OpsSight Connector containers are naive with respect to the overall system's functionality, which allows them to easily be replaced with different implementations that might fit a certain use case.
+
 
 
 ```
