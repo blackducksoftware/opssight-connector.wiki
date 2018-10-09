@@ -1,4 +1,17 @@
-Welcome to the OpsSight Connector wiki.  OpsSight scans all the applications in your cloud native environment for open source vulnerabilities in real-time, read our [about page](https://github.com/blackducksoftware/opssight-connector/wiki/About) for more information.  *OpsSight 2.1.0 is pending release very soon, we are just finishing up documentation and testing*.  These are the developer docs for the pending release.
+# OpsSight Connector Developers' Guide
+
+Welcome to the OpsSight Connector Developers' Guide!
+
+The OpsSight Connector works with Black Duck to scan applications in your cloud-native environment (Kubernetes and OpenShift) for open-source security vulnerabilities. The OpsSight Connector:
+* discovers new objects in your cluster
+* determines their content and sends signature information to one or more Black Duck instances
+* receives security-scan information back from the Hub
+* annotates and labels cluster objects with security status
+* provides metrics about security scanning rates
+
+(See the [About page](https://github.com/blackducksoftware/opssight-connector/wiki/About) for more information about the capabilities of OpsSight.)
+
+This wiki provides information for *developers* who wish to contribute to the OpsSight Connector, which is 100% open source. This wiki contains the latest technical information on the OpsSight Connector, and may describe versions that are not yet released. If you simply wish to *use* the latest released and supported version of OpsSight, please reference the [official OpsSight documentation](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight). 
 
 ## Get up and Running with OpsSight 2.1.0 in 10 minutes !
 
