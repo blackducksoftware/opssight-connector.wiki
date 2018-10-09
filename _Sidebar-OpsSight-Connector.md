@@ -11,7 +11,7 @@ Currently only available as a pre-release, to be GA'd VERY soon (days).
 
 ## OpsSight <= 2.0.3 
 
-- See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide)
+Not recommended ~ OpsSight 2.1.0 supports multiple hubs and is just around the corner.  But see [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide), if you still need them.
 
 ## Release Notes
 
