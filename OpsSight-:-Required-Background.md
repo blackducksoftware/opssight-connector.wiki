@@ -16,3 +16,7 @@ For Kubernetes internals, we suggest the following resources:
 
 - https://kubernetes.io/docs/getting-started-guides/minikube/
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
+
+# What do I need to know about blackduck?
+
+You need to be aware of the basics of blackduck's flagship product for scanning software for open source vulnerabilities.
