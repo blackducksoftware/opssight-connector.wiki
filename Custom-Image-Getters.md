@@ -1,21 +1,18 @@
 ## Introduction
 
-This page describes how to replace the standard image getter container (the part of the Perceptor Scanner that extracts tar files from a Docker containers) with custom code. It essentially allows you to create a custom "funnel" of images into OpsSight's scanning queue.
+This page describes how to replace the standard image getter container (the part of the [Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner) that extracts tar files from a Docker containers) with custom code. It essentially allows you to create a custom "funnel" of images into OpsSight's scanning queue.
 
-## Background
+## Motivation for Customization: Eliminating Elevated Privileges
 
-The standard image-getter container requires access to the node's Docker daemon.  In order to provide this access, the image-getter is given elevated privileges by means of a service account.
+The standard image-getter container requires access to the node's Docker daemon.  In order to provide this access, the image-getter is given elevated privileges by means of a service account. In certain situations, it is not desirable to give containers elevated privileges. And more importantly, there may be either more efficient or more flexible mechanisms for image retrieval that can be leveraged when one is aware of the inner workings of your build/image registration system.
 
-However, we recognize that in certain situations, *it is not desirable to give containers elevated privileges*. 
-And more importantly, there may be either more efficient or more flexible mechanisms for image retrieval that can be leveraged when one is aware of the inner workings of their build/image registration system.
+To address this, the component that provides OpsSight's scanners with its input (the image-getter) is easily replaceable, and its behavior can be guided by a few simple REST API calls.
 
-Thus, the entire component that provides OpsSight's scanners with its input, the image-getter, is easily replaceable, and its behavior can be guided by a few simple REST API calls.
+## Replacing the Image Getter
 
-Thus, it is very easy to provide an alternate implementation of the image-getter API, which can be wrapped up into a new container and installed in place of the standard image-getter.
+Creating an alternate implementation of the image-getter is simply a matter of implementing the image-getter's "contract" (i.e., API), wrapping that into a new container, and installing it in place of the standard image-getter.
 
-Here's the contract you will need to implement to create an OpsSight compliant image-getter if you want to swap out the existing one.  
-
-As always, don't hesitate to contact Black Duck support for questions on best practices for doing this, if you have any.
+The API spec below shows what must be implemented.  If you have questions, contact your Black Duck authorized support representative, or, email opssight-info@synopsys.com.
 
 ## REST API
 
@@ -63,10 +60,10 @@ Response body:
 
 ## Example
 
-A sample image facade (image getter) that uses a "Container Scraping" process, which needs *NO PRIVILEGED ACCESS*, is demonstrated [here](https://github.com/blackducksoftware/perceptor-oc-imagefacade).  It was created as a "hack day" project.
+A sample image facade (image getter) that uses a "Container Scraping" process that needs *NO PRIVILEGED ACCESS* is demonstrated [here](https://github.com/blackducksoftware/perceptor-oc-imagefacade).  It was created as a "hack day" project.
 
 It can be used to exemplify:
-1. How easy it is to plug in your own image facade, and
-2. a mode of running OpsSight which has no dependency on privileged containers, or even on docker itself.
+1. how easy it is to plug in your own image facade, and
+2. a mode of running OpsSight that has no dependency on privileged containers, or even on Docker itself.
 
-We encourage you to come up with your own creative ways of 'feeding' images to OpsSight.  If you want help with ideas, you can contact support or file an upstream github issue in the perceptor-scanner repository.
+If you want help with ideas, you can contact support or file an upstream GitHub issue in the [perceptor-scanner](https://github.com/blackducksoftware/perceptor-scanner) repository.
