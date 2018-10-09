@@ -1,5 +1,3 @@
-[Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
-
 ## OpsSight 2.1.0
 
 In beta status, pending release after documentation is complete! 
@@ -30,3 +28,7 @@ See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM
 - [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
 - [Tuning the Priority Queue](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Tuning-the-Priority-Queue)
 - [Problems and solutions](https://github.com/blackducksoftware/opssight-connector/wiki/Common-problems-and-solutions)
+
+## Misc
+
+[Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
