@@ -1,4 +1,4 @@
-# Releases
+[Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
 
 ## OpsSight 2.1.0
 
@@ -14,10 +14,6 @@ In beta status, pending release after documentation is complete!
 ## OpsSight 2.0.3 (and earlier)
 
 See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide).
-
-## Release Notes
-
-Are [here](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
 
 # General Docs
 
