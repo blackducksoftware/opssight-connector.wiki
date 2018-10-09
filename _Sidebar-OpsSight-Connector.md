@@ -1,16 +1,15 @@
-## OpsSight 2.1.0
+## Getting Started
 
-- [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
 - [Home](https://github.com/blackducksoftware/opssight-connector/wiki/Home)
+- [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
 - [Deploying OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/Deploying-OpsSight)
 - [Deploy the Blackduck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Configuration)
+- [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 
-Even though we want you to adopt 2.1.0, you can always [see the official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide) for earlier releases. 
-
-# General Information
+## Architecture and Advanced Topics
 
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 - [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
