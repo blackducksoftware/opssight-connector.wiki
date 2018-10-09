@@ -14,6 +14,7 @@
 ## Advanced Topics
 
 - [[Collaboration]]
+- [[Custom Image Getters]]
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 - [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
 - [Metrics and troubleshooting](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Metrics-and-Troubleshooting-Guide)
