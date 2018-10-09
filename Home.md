@@ -1,6 +1,6 @@
-# Quick Installation
+# Installation
 
-To install Black Duck OpsSight, you need to install both the OpsSight Connector, as well as one or more Black Duck instances to which the Connector can send scan data to.  
+The best way to install OpsSight is to quickly get a simple installation running, and evolve it over time to meet your needs.
 
 ## 1) Install the "Blackduck Operator":
 
@@ -30,8 +30,8 @@ Now create a hub (or a few hubs) each instance will create a Black Duck instance
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.x/examples/hub_no_backup.yaml
 ```
 
-*Optional*
-
 ## 4) Setup a permanant blackduck instances, if needed.
 
 Now that OpsSight is up and running, if you prefer to use persistent hubs for your data, follow the directions on the [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent) page to create new hubs.  When your done setting up blackduck storage support, you can delete your existing ephemeral hubs, and all your data will be rescanned and backed up in a durable fashion.
+
+As your hubs fill up with data over time, you can continue creating new ones, or delete old ones and recreate them.  OpsSight will do the "right thing" and figure out what needs to be rescanned if you lose data.
