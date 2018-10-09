@@ -1,6 +1,6 @@
 ## Introduction
 
-As described in detail in the [[Component Architecture]] page, the OpsSight Connector inherits from a number of upstream open-source projects. These OpsSight Connector components are modular and loosely coupled, which allows them to be replaced easily with different implementations that might fit a certain use case. Feel free to raise an issue in the upstream components to begin a dialog about possibly contributing to these projects.
+As described in detail in the [[Component Architecture]] page, the OpsSight Connector inherits from a number of upstream open-source projects. These OpsSight Connector components are modular and loosely coupled, which allows them to be replaced easily with different implementations that might fit a certain use case. Feel free to raise an issue in the upstream components to begin a dialog about modifying these projects.
 
 ## Upstream Components
 
