@@ -1,4 +1,4 @@
-Welcome to the OpsSight Wiki ! These are developer documents, they represent the latest (possibly pre-QA) OpsSight Connector release artifacts.  Browse the sidebar (or page listings) if you are looking for older information or R&D notes.
+Welcome to the OpsSight Wiki !
 
 # Installation of OpsSight 2.1.0
 
