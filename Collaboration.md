@@ -13,4 +13,4 @@ Note: There is also an upstream project called [Perceptor Protoform](https://git
 
 ## Previous versions
 
-The first version of the OpsSight Connector was developed in a separate project called the [oses-scanner](https://github.com/blackducksoftware/ose-scanner). It has been deprecated and replaced with the opssight-connector project, but is retained for historical purposes.
+The first version of the OpsSight Connector was developed in a separate project called the [ose-scanner](https://github.com/blackducksoftware/ose-scanner). It has been deprecated and replaced with the opssight-connector project, but is retained for historical purposes.
