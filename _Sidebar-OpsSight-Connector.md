@@ -1,6 +1,6 @@
 # Releases
 
-## OpsSight 2.1.0:
+## OpsSight 2.1.0
 
 In beta status, pending release after documentation is complete! 
 
