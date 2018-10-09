@@ -7,7 +7,7 @@ In beta status, pending release after documentation is complete!
 - [Deploy The Blackduck Operator to Generate YAML](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Alternate-OpsSight-deployment-strategies)
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
-- [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-Post-installation-Instructions)
+- [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Configuration)
 
 Even though we want you to adopt 2.1.0, you can always [see the official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide) for earlier releases. 
 
