@@ -1,11 +1,11 @@
 The OpsSight Connector is considered a “downstream” project, which means that the bulk of its content is implemented in several “upstream” open-source projects. Each upstream project is inherited to create one or more components (containers) in an OpsSight Connector Deployment.
 
 The OpsSight Connector consists of four containers on Kubernetes, and five on OpenShift. The OpsSight Connector comprises the following components:
-* Core (from the "[Perceptor](https://github.com/blackducksoftware/perceptor)" upstream project)
-* Image Getter
-* Image Scanner
-* Pod Processor
-* Image Processor (OpenShift Only) 
+* Core: from the "[Perceptor](https://github.com/blackducksoftware/perceptor)" upstream project
+* Image Getter: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
+* Image Scanner: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
+* Pod Processor: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project
+* Image Processor: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project - OpenShift Only)
 
 
 ```
