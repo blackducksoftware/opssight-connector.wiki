@@ -4,7 +4,9 @@
 
 The OpsSight connector is installed with the *blackduck operator*, and runs natively on any kubernetes cluster which supports Kubernete's [Custom Resource Defintions](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/), so you can install it very easily: 
 
-Replace the REG_KEY and OPERATOR_NAMESPACE values as needed before running...
+### 1) Run this
+
+Replace the REG_KEY with your valid blackduck registration key first.
 
 ```
 OPERATOR_NAMESPACE=blackduck
