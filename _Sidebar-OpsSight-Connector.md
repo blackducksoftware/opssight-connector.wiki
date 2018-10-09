@@ -15,14 +15,14 @@
 
 [See the Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes)
 
-## OpsSight: In general
+### OpsSight: Basics
 
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 - [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
 - [OpsSight Components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Core-Component-Descriptions)
 - [Customizing Image Facades](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-Image-source)
 
-## Advanced Topics.
+### Advanced Topics.
 
 - [Tainting nodes](https://github.com/blackducksoftware/opssight-connector/wiki/Creating-a-custom-blackduck-node-for-dealing-with-infrastructure-gotchas)
 - [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
