@@ -1,4 +1,4 @@
-Welcome to the OpsSight Wiki.
+Welcome to the OpsSight Connector wiki.  OpsSight scans all the applications in your cloud native environment for open source vulnerabilities in real-time.
 
 ## Get up and Running with OpsSight 2.1.0 in 10 minutes !
 
