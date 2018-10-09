@@ -11,6 +11,10 @@
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-Post-installation-Instructions)
 
+# All Releases 
+
+[See the Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes)
+
 ## OpsSight 2.1.0: In general
 
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
