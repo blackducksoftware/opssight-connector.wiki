@@ -22,6 +22,7 @@ Unless otherwise specified, this Developers' Guide describes version **2.1.0** o
 
 ## Getting Started
 This wiki contains extensive information on the architecture and capabilities of OpsSight. To get started, it is best to start with the links, below. The sidebar on the right of each page also contains links to the most important pages.
+* [[Before You Begin]]
 * [[Overview]]
 * [[Component Architecture]]
 * [[Release Notes]]
