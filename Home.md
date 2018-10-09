@@ -17,4 +17,4 @@ This wiki provides information for *developers* who wish to contribute to the Op
 Unless otherwise specified, this Developers' Guide describes version 2.1.0 of the OpsSight Connector, which is still under development.  The latest stable and released version of OpsSight is 2.0.3.
 
 ## Where to go next
-(See the [About page](https://github.com/blackducksoftware/opssight-connector/wiki/About) for more information about the capabilities of OpsSight.)
+(See the [[About]] page for more information about the capabilities of OpsSight.)
