@@ -15,6 +15,7 @@ Even though we want you to adopt 2.1.0, you can always [see the official docs](h
 
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 - [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
+- [Metrics and troubleshooting](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Metrics-and-Troubleshooting-Guide)
 - [OpsSight Components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Core-Component-Descriptions)
 - [Customizing Image Facades](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-Image-source)
 - [Tainting nodes](https://github.com/blackducksoftware/opssight-connector/wiki/Creating-a-custom-blackduck-node-for-dealing-with-infrastructure-gotchas)
