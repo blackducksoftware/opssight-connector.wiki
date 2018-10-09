@@ -13,22 +13,14 @@ In beta status, pending release after documentation is complete!
 
 See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide).
 
-# General Docs
-
-## Introduction to OpsSight
+# General Information
 
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 - [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
 - [OpsSight Components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Core-Component-Descriptions)
 - [Customizing Image Facades](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-Image-source)
-
-## Advanced OpsSight Articles
-
 - [Tainting nodes](https://github.com/blackducksoftware/opssight-connector/wiki/Creating-a-custom-blackduck-node-for-dealing-with-infrastructure-gotchas)
 - [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
 - [Tuning the Priority Queue](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Tuning-the-Priority-Queue)
 - [Problems and solutions](https://github.com/blackducksoftware/opssight-connector/wiki/Common-problems-and-solutions)
-
-## Misc
-
-[Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
+- [Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
