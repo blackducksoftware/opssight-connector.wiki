@@ -10,10 +10,7 @@ The OpsSight Connector consists of four containers on Kubernetes, and five on Op
 * **Image Scanner**: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
 * **Pod Processor**: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project
 * **Image Processor**: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project - OpenShift only
-
-## Component Summary
-
-The Pod and Image Processor containers inform the Core container of events, and poll it for completed processing.  The Image Scanner container polls the Core container for work to be done, and updates the Core container with the results of that work.  The Pod and Image Processors are then able to resume their goal of annotating pods and images based on the events they originally submitted to the Core container.  The Image Getter container and the Image Scanner container live together in the same Scanner pod.  The Image Getter container can be replaced by a non-privileged implementation that is capable of getting docker image exports and saving them (see [[Custom Image Getters]]).
+* **Black Duck Operator**: from the "[Perceptor Protform](https://github.com/blackducksoftware/perceptor-protoform)" upstream project
 
 ## Component Diagram
 ```
@@ -37,11 +34,26 @@ The Pod and Image Processor containers inform the Core container of events, and 
                      +-------------------+             +---------------------+
 ```
 
+## Component Summary
+
+The Pod and Image Processor containers inform the Core container of events, and poll it for completed processing.  The Image Scanner container polls the Core container for work to be done, and updates the Core container with the results of that work.  The Pod and Image Processors are then able to resume their goal of annotating pods and images based on the events they originally submitted to the Core container.  The Image Getter container and the Image Scanner container live together in the same Scanner pod.  The Image Getter container can be replaced by a non-privileged implementation that is capable of getting docker image exports and saving them (see [[Custom Image Getters]]).
+
 ## Component Details
 
-- **opssight-image-processor**: Sends cloud image events that occur on your cluster to opssight-core, and process security scan results for those pods once they are completed.
-- **opssight-pod-processor**: Sends pod events to opssight-core, and process security scan results for those pods once they are completed.
-- **opssight-core**: Provides the core API definition and coordination source for receiving events and posting overall system status and progress.  This container manages the OpsSight data model: what has been detected, what has been scanned, what still needs to be scanned, what vulnerabilities were detected.  It is the integration point between the Processors (called "Perceivers" upstream), Scanners, and the Hub.  It also handles the core logic and features such as Hub throttling and error recovery.  The core thinks in terms of docker images, which are uniquely identified by SHAs.  The atomic unit of work in OpsSight is a Docker image: it is what's scanned by the scanners and recorded in the Hub.  Since Kubernetes pods consist of one or more containers, each of which refer to a Docker image, each image can be scanned and combined annotations produced for the pod.  However, the fundamental unit of scanning -- an image -- is unchanged.
-- **opssight-image-getter**: Retreives images using the Docker daemon on your host. It is, at its core, responsible for getting access to images as .tar files.
-- **opssight-scanner**: Scans images on your cluster using the Black Duck Hub scan client that your Hub provides.  The current OpsSight implementation bootstraps the scanner using the Black Duck Hub's scan client.  This scan client is then used over and over to scan new images.  This means that the scanner is always up to date with the Black Duck Hub's current version.
-- **opssight-deployer**: Installs OpsSight on your cluster using internal Kubernetes APIs, with wrapper scripts to accommodate OpenShift- and Kubernetes-specific commands that are typically done (or modified) by administrators.  The OpsSight-deployer uses Kubernetes API calls to schedule the above components, their volume mounts, and their security context constraints.
+### Core
+Provides the core API definition and coordination source for receiving events and posting overall system status and progress.  This container manages the OpsSight data model: what has been detected, what has been scanned, what still needs to be scanned, what vulnerabilities were detected.  It is the integration point between the Processors (called "Perceivers" upstream), Scanners, and the Hub.  It also handles the core logic and features such as Hub throttling and error recovery.  The core thinks in terms of docker images, which are uniquely identified by SHAs.  The atomic unit of work in OpsSight is a Docker image: it is what's scanned by the scanners and recorded in the Hub.  Since Kubernetes pods consist of one or more containers, each of which refer to a Docker image, each image can be scanned and combined annotations produced for the pod.  However, the fundamental unit of scanning -- an image -- is unchanged.
+
+### Image Getter
+Retrieves images using the Docker daemon on your host. It is, at its core, responsible for getting access to images as .tar files.
+
+### Scanner
+Scans images on your cluster using the Black Duck Hub scan client that your Hub provides.  The current OpsSight implementation bootstraps the scanner using the Black Duck Hub's scan client.  This scan client is then used over and over to scan new images.  This means that the scanner is always up to date with the Black Duck Hub's current version.
+
+### Pod Processor
+Sends pod events to opssight-core, and process security scan results for those pods once they are completed.
+
+### Image Processor
+Sends cloud image events that occur on your cluster to opssight-core, and process security scan results for those pods once they are completed.
+
+### Black Duck Operator
+Installs OpsSight on your cluster using internal Kubernetes APIs, with wrapper scripts to accommodate OpenShift- and Kubernetes-specific commands that are typically done (or modified) by administrators.  The OpsSight-deployer uses Kubernetes API calls to schedule the above components, their volume mounts, and their security context constraints.
