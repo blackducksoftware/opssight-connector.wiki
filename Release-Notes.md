@@ -11,6 +11,7 @@
 * Added support for Red Hat OpenShift version 3.10.
 * Introduced the following installation command line parameter:
 > -a,--annotation-interval-seconds <value in seconds>
+>
 > This parameter determines how often the OpsSight Connector polls for new annotation data. The default value is 30 seconds. If you would like less latency in the emergence of updated annotations and labels, you can reduce this value at the expense of slightly greater resource usage.
 * Built with latest container updates for improved security rating in Red Hat Container Catalog.
 * Resolved an issue that caused the OpsSight Connector to be unable to pull images from a registry which caused the OpsSight Connector to stop scanning new images.
