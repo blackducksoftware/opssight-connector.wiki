@@ -11,8 +11,9 @@
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Configuration)
 - [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 
-## Architecture and Advanced Topics
+## Advanced Topics
 
+- [[Collaboration]]
 - [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
 - [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
 - [Metrics and troubleshooting](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Metrics-and-Troubleshooting-Guide)
