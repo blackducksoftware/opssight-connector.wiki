@@ -1,8 +1,8 @@
 # Releases
 
-## OpsSight 2.1.0 (beta): The Blackduck Operator
+## OpsSight 2.1.0:
 
-Currently only available as a pre-release, to be GA'd VERY soon (days).
+In beta status, pending release after documentation is complete! 
 
 - [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
 - [Home](https://github.com/blackducksoftware/opssight-connector/wiki/Home)
