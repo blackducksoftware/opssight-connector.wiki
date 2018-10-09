@@ -1,6 +1,10 @@
-# What do I need to know about Kubernetes, or Openshift, to use OpsSight?
+## Introduction
 
-Throughout this guide, it is assumed that kubernetes users know the basics of how to use `kubectl` and that Openshift users know the basics of how to use `oc` to do basic cluster operations.
+Before you get started with OpsSight, familiarizing yourself with the basics of Kubernetes/OpenShift and Black Duck is recommended. The following provides a few good links for basic information.
+
+## Kubernetes and OpenShift
+
+Throughout this guide, it is assumed that Kubernetes users know the basics of how to use `[kubectl](https://kubernetes.io/docs/reference/kubectl/overview/)` and that Openshift users know the basics of how to use `[oc](https://docs.openshift.com/enterprise/3.0/cli_reference/get_started_cli.html)` to do basic cluster operations.
 
 For example, anyone running Opssight should be able to do activities such as:
 
@@ -17,6 +21,6 @@ For Kubernetes internals, we suggest the following resources:
 - https://kubernetes.io/docs/getting-started-guides/minikube/
 - https://github.com/kelseyhightower/kubernetes-the-hard-way
 
-# What do I need to know about blackduck?
+## Black Duck
 
 You need to be aware of the basics of blackduck's flagship product for scanning software for open source vulnerabilities.
