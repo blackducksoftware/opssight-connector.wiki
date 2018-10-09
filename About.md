@@ -1,6 +1,6 @@
 # What is OpsSight?
 
-If you're new to OpsSight, you can read about it (Here)[https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-What-is-OpsSight] 
+If you're new to OpsSight, you can read about it [Here](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-What-is-OpsSight).
 
 # Who should use this doc?
 
