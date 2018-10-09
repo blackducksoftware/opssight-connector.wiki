@@ -1,33 +1,33 @@
-# Welcome to the OpsSight Wiki for the 2.1.0 pre-release!
+# Quick (Ephemeral) Installation
 
-## Getting started quickly
+To install Black Duck OpsSight, you need to install both the OpsSight Connector, as well as one or more Black Duck instances to which the Connector can send scan data to.  
 
-The OpsSight connector is installed with the *blackduck operator*, and runs natively on any kubernetes cluster which supports Kubernete's [Custom Resource Defintions](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/), so you can install it very easily: 
-
-### 1) Register the operator.
-
-Replace the REG_KEY with your valid blackduck registration key first.
+## 1) Install the "Blackduck Operator":
 
 ```
-OPERATOR_NAMESPACE=blackduck
-REG_KEY=123456789
 wget https://github.com/blackducksoftware/opssight-connector/archive/2.1.0.zip
 unzip 2.1.0.zip
 cd opssight-connector-2.1.0/kube/
-./install.sh $OPERATOR_NAMESPACE $REG_KEY 2.1.0
+./install.sh <namespace-for-operator> <my-blackduck-reg-key> 2.1.0
 ```
 
-### 2) Install the OpsSight Connector.
+## 2) Create an OpsSight Installation
+
+After you've installed the operator, you can create a new OpsSight Connector, by using `oc` or `kubectl` to create the following (openshift users, replace `kubectl` with `oc`).
 
 ```
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/opssight_with_min_parameter.yaml
 ```
 
-### 3) Create Blackduck instances to scan against.
+Note that step 3 can be done with Ephemeral, or durable hubs.  For a very quick start, just use ephemeral hubs.  Otherwise, skip to the *Durable Hubs* section.
 
+## 3) Setup a Blackduck Instance (or several)
+
+### Use Ephemeral Hubs
+
+Now create a hub (or a few hubs) each instance will create a Black Duck instance that OpsSight can leverage to scan.  The more instances, the faster you'll scan everything in your cluster!
 ```
-# Run this as many times as you want: each instance will create a Black Duck instance that OpsSight can leverage.
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.x/examples/hub_no_backup.yaml
-``` 
+```
 
-# Thats it !
+If you prefer to use persistent hubs for your data, follow the directions on the [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent) page.
