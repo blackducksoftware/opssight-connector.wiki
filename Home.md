@@ -20,4 +20,5 @@ Unless otherwise specified, this Developers' Guide describes version 2.1.0 of th
 This wiki contains extensive information on the architecture and capabilities of OpsSight. To get started, it is best to start with the links, below. The sidebar on the right of each page also contains links to the most important pages.
 * [[Collaboration]]
 * [[Contact Us]]
+* [[Release Notes]]
 
