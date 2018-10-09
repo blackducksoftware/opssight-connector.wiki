@@ -1,4 +1,4 @@
-Welcome to the OpsSight Connector wiki.  OpsSight scans all the applications in your cloud native environment for open source vulnerabilities in real-time, read our [about page](https://github.com/blackducksoftware/opssight-connector/wiki/About) for more information.  *OpsSight 2.1.0 is pending release very soon, we are just finishing up documentation and testing!*
+Welcome to the OpsSight Connector wiki.  OpsSight scans all the applications in your cloud native environment for open source vulnerabilities in real-time, read our [about page](https://github.com/blackducksoftware/opssight-connector/wiki/About) for more information.  *OpsSight 2.1.0 is pending release very soon, we are just finishing up documentation and testing*.  These are the developer docs for the pending release.
 
 ## Get up and Running with OpsSight 2.1.0 in 10 minutes !
 
