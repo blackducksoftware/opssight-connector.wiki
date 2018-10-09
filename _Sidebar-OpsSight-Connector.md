@@ -1,7 +1,7 @@
 ## Getting Started
 
-- [Home](https://github.com/blackducksoftware/opssight-connector/wiki/Home)
-- [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
+- [[Home]]
+- [[Contact Us]]
 - [Deploying OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/Deploying-OpsSight)
 - [Deploy the Blackduck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
