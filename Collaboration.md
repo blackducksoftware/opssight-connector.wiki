@@ -9,6 +9,8 @@ To determine which component to modify to achieve a particular objective, first 
 * [Perceivers](https://github.com/blackducksoftware/perceivers) - Detects new pods and images
 * [Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner) - Grabs images and launches scans
 
+As an example of a useful customization, see the [[Custom Image Getters]] page.  This shows how to replace the standard image getter container (part of the Perceptor Scanner) with custom code.
+
 Note: There is also an upstream project called [Perceptor Protoform](https://github.com/blackducksoftware/perceptor-protoform) that is responsible for the implementation of the Black Duck Operator, which assists in the deployment of Black Duck components. It is not part of the OpsSight Connector *per se*, but would be worth a look if you're interesting in changing how OpsSight is deployed.
 
 ## Previous versions
