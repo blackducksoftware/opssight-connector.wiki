@@ -1,5 +1,7 @@
 # What is OpsSight?
 
+Make sure you understand [the of cloud native technology and blackduck](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background) before diving into OpsSight.
+
 If you're new to OpsSight, you can read about it [Here](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight:-What-is-OpsSight).  In short: It scans *every* application that is running as a container in your cloud native environment, automatically, using Blackduck's Hub.
 
 # Who should use this doc?
