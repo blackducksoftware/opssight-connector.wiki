@@ -1,9 +1,8 @@
 ## OpsSight 2.1.0
 
-In beta status, pending release after documentation is complete! 
-
 - [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
 - [Home](https://github.com/blackducksoftware/opssight-connector/wiki/Home)
+- [Deploying OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/Deploying-OpsSight)
 - [Deploy the Blackduck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
