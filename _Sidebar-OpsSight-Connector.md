@@ -1,3 +1,5 @@
+# Releases
+
 ## OpsSight 2.1.0 (beta): The Blackduck Operator
 
 Currently only available as a pre-release, to be GA'd VERY soon (days).
@@ -16,6 +18,8 @@ See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM
 ## Release Notes
 
 Are [here](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
+
+# General Docs
 
 ## Introduction to OpsSight
 
