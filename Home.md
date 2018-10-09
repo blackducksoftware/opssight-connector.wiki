@@ -1,6 +1,6 @@
 Welcome to the OpsSight Wiki !
 
-# Installation of OpsSight 2.1.0
+## Get up and Running with OpsSight 2.1.0 in 10 minutes !
 
 The best way to install OpsSight is to quickly get a simple installation running, and evolve it over time to meet your needs.
 
