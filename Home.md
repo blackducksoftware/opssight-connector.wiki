@@ -11,14 +11,19 @@ The OpsSight Connector works with Black Duck to scan applications in your cloud-
 * provides metrics about security scanning rates
 
 ## Audience
-This wiki provides information for **developers** who wish to contribute to the OpsSight Connector, which is 100% open source. This wiki contains the latest technical information on the OpsSight Connector, and may describe versions that are not yet released. If you simply wish to **use** the latest released and supported version of OpsSight, please reference the [official OpsSight documentation](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight). 
+The OpsSight Developers' Guide provides information for **developers** who wish to contribute to the OpsSight Connector, which is 100% open source. This guide gives developers a comprehensive view of not only how to install OpsSight, but how to tune it, curate its results, and extend it to implement custom functionality or use logic custom to your data center.
 
-## Content
-Unless otherwise specified, this Developers' Guide describes version 2.1.0 of the OpsSight Connector, which is still under development.  The latest stable and released version of OpsSight is 2.0.3.
+Note: If you simply wish to **use** the latest released and supported version of OpsSight, please reference the [official OpsSight documentation](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight). 
+
+## Versions
+This wiki contains the latest technical information on the OpsSight Connector, and may describe versions that are not yet released. 
+
+Unless otherwise specified, this Developers' Guide describes version **2.1.0** of the OpsSight Connector, which is still under development.  The latest stable and released version of OpsSight is **2.0.3**. See the [[Release Notes]] page for the latest information on OpsSight Connector releases.
 
 ## Getting Started
 This wiki contains extensive information on the architecture and capabilities of OpsSight. To get started, it is best to start with the links, below. The sidebar on the right of each page also contains links to the most important pages.
+* [[Overview]]
 * [[Collaboration]]
-* [[Contact Us]]
 * [[Release Notes]]
+* [[Contact Us]]
 
