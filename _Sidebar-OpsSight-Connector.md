@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Contact Us]]
+- [[Release Notes]]
 - [Deploying OpsSight](https://github.com/blackducksoftware/opssight-connector/wiki/Deploying-OpsSight)
 - [Deploy the Blackduck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
@@ -20,4 +21,3 @@
 - [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
 - [Tuning the Priority Queue](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Tuning-the-Priority-Queue)
 - [Problems and solutions](https://github.com/blackducksoftware/opssight-connector/wiki/Common-problems-and-solutions)
-- [Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes).
