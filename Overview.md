@@ -15,6 +15,8 @@ OpsSight supports Kubernetes and Red Hat OpenShift.  OpsSight publishes real-tim
 
 ## OpsSight Architecture
 
-The following diagram shows how the OpsSight offering incorporates "upstream" components ("Perceptor", "Perceiver, etc.) to provide a total discovery/scanning/reporting solution. (OpsSight components shown in purple.) 
+The following diagram shows how the OpsSight offering incorporates "upstream" components ("Perceptor", "Perceiver", etc.) to provide a total discovery/scanning/reporting solution.
 
-![Opssight architecture (based on the Perceptor distributed platform for Kubernetes event monitoring and remediation)](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/perceptor-opssight.png)
+(OpsSight "downstream" components are shown in purple.) 
+
+![OpsSight architecture diagram](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/perceptor-opssight.png)
