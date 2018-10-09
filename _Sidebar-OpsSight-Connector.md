@@ -1,4 +1,4 @@
-## Current Release (2.1.0 - in beta status)
+## 2.1.0 in beta status.
 
 Currently only available as a pre-release, to be GA'd VERY soon (days).
 
@@ -9,9 +9,9 @@ Currently only available as a pre-release, to be GA'd VERY soon (days).
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-Post-installation-Instructions)
 
-## OpsSight <= 2.0.3 
+## OpsSight 2.0.3 and earlier
 
-Not recommended ~ OpsSight 2.1.0 supports multiple hubs and is just around the corner.  But see [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide), if you still need them.
+See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide).
 
 ## Release Notes
 
