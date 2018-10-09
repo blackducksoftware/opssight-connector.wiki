@@ -4,7 +4,22 @@
 
 ## OpsSight 2.1.0
 
+- [About] (https://github.com/blackducksoftware/opssight-connector/wiki/About)
 - [Home](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Home)
 - [Deploy The Blackduck Operator to Generate YAML](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Alternate-OpsSight-deployment-strategies)
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
+- [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-Post-installation-Instructions)
+
+## OpsSight In general
+
+- [What we scan](https://github.com/blackducksoftware/opssight-connector/wiki/Container-types-and-scanning-targets)
+- [Background](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-:-Required-Background)
+- [OpsSight Components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Core-Component-Descriptions)
+- [Customizing Image Facades](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-Image-source)
+
+## Advanced Topics
+
+- [Tainting nodes](https://github.com/blackducksoftware/opssight-connector/wiki/Creating-a-custom-blackduck-node-for-dealing-with-infrastructure-gotchas)
+- [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
+- [Tuning the Priority Queue](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Tuning-the-Priority-Queue)
