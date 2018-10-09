@@ -1,13 +1,21 @@
+## Introduction
+
 The OpsSight Connector is considered a “downstream” project, which means that the bulk of its content is implemented in several “upstream” open-source projects. Each upstream project is inherited to create one or more components (containers) in an OpsSight Connector Deployment.
 
+## Component List
+
 The OpsSight Connector consists of four containers on Kubernetes, and five on OpenShift. The OpsSight Connector comprises the following components:
-* Core: from the "[Perceptor](https://github.com/blackducksoftware/perceptor)" upstream project
-* Image Getter: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
-* Image Scanner: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
-* Pod Processor: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project
-* Image Processor: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project - OpenShift Only)
+* **Core**: from the "[Perceptor](https://github.com/blackducksoftware/perceptor)" upstream project
+* **Image Getter**: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
+* **Image Scanner**: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
+* **Pod Processor**: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project
+* **Image Processor**: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project - OpenShift only
 
+## Component Summary
 
+The Pod and Image Processor containers inform the Core container of events, and poll it for completed processing.  The Image Scanner container polls the Core container for work to be done, and updates the Core container with the results of that work.  The Pod and Image Processors are then able to resume their goal of annotating pods and images based on the events they originally submitted to the Core container.  The Image Getter container and the Image Scanner container live together in the same Scanner pod.  The Image Getter container can be replaced by a non-privileged implementation that is capable of getting docker image exports and saving them (see [[Custom Image Getters]]).
+
+## Component Diagram
 ```
                                          +---------------+
                                          |               |
@@ -29,9 +37,7 @@ The OpsSight Connector consists of four containers on Kubernetes, and five on Op
                      +-------------------+             +---------------------+
 ```
 
-The processor containers inform the core container of events, and poll it for completed processing.  The scan container polls the core container for work to be done, and updates the core container with the results of that work.  The image-processor and pod-processor are then able to resume their goal of annotating either images, or pods, based on the events they originally submitted to the core container.  The image-getter is a part of the scanner, and both live together in the same pod.  It can be replaced by a non-privileged implementation that is capable of getting docker image exports and saving them.
-
-**OpsSight containers and their roles**
+## Component Details
 
 - **opssight-image-processor**: Sends cloud image events that occur on your cluster to opssight-core, and process security scan results for those pods once they are completed.
 - **opssight-pod-processor**: Sends pod events to opssight-core, and process security scan results for those pods once they are completed.
