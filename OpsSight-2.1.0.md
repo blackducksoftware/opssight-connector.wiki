@@ -1,0 +1,1 @@
+# OpsSight 2.1.0 Introduces the blackduck operator !
