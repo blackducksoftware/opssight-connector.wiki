@@ -13,7 +13,7 @@ Currently only available as a pre-release, to be GA'd VERY soon (days).
 
 - See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide)
 
-# All Releases 
+# OpsSight Connector
 
 [See the Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes)
 
