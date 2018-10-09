@@ -1,4 +1,6 @@
-## OpsSight 2.1.0
+## OpsSight >= 2.1.0
+
+Currently only available as a pre-release, to be GA'd VERY soon (days).
 
 - [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
 - [Home](https://github.com/blackducksoftware/opssight-connector/wiki/Home)
