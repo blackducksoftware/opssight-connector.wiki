@@ -1,4 +1,4 @@
-## 2.1.0 in beta status.
+## OpsSight 2.1.0 (beta)
 
 Currently only available as a pre-release, to be GA'd VERY soon (days).
 
