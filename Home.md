@@ -29,3 +29,5 @@ kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/r
 # Run this as many times as you want: each instance will create a Black Duck instance that OpsSight can leverage.
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.x/examples/hub_no_backup.yaml
 ``` 
+
+# Thats it !
