@@ -1,6 +1,4 @@
-# Current Release
-
-OpsSight >= 2.1.0
+# Current Release (2.1.0)
 
 Currently only available as a pre-release, to be GA'd VERY soon (days).
 
