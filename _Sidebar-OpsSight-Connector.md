@@ -1,6 +1,6 @@
 ## Getting Started
 
-- [[Home]]
+- **[[Home]]**
 - [[Overview]]
 - [[Release Notes]]
 - [[Contact Us]]
