@@ -2,6 +2,7 @@
 
 - **[[Home]]**
 - [[Overview]]
+- [[Component Architecture]]
 - [[Release Notes]]
 - [[Contact Us]]
 - [Deploying the Blackduck Operator (and OpsSight)](https://github.com/blackducksoftware/opssight-connector/wiki/Deploying-the-Blackduck-Operator-and-OpsSight)
