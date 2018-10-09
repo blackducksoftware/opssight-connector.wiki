@@ -1,6 +1,6 @@
 ## Introduction
 
-The OpsSight Connector works in conjunction with Synopsys' Black Duck offering to provide software-composition analysis for cloud-native environments.
+The OpsSight Connector works with Synopsys' Black Duck offering to provide software-composition analysis for cloud-native environments.
 
 ## Details
 
