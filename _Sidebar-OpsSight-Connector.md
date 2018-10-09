@@ -1,7 +1,3 @@
-## OpsSight 2.0.3 and below
-
-- See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide)
-
 ## OpsSight 2.1.0
 
 - [About](https://github.com/blackducksoftware/opssight-connector/wiki/About)
@@ -10,6 +6,10 @@
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Alternate-OpsSight-deployment-strategies)
 - [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent)
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-Post-installation-Instructions)
+
+## OpsSight < 2.0.3 
+
+- See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide)
 
 ## All Releases 
 
