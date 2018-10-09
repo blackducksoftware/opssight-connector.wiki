@@ -1,4 +1,4 @@
-# Welcome to the OpsSight Wiki !
+# Welcome to the OpsSight Wiki for the 2.1.0 pre-release!
 
 ## Getting started quickly
 
