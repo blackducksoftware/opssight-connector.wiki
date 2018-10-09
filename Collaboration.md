@@ -6,7 +6,7 @@ As described in detail in the [[Component Architecture]] page, the OpsSight Conn
 
 To determine which component to modify to achieve a particular objective, first familiarize yourself with the OpsSight [[Component Architecture]]. Then, consider investigating changes to the following components:
 * [Perceptor](https://github.com/blackducksoftware/perceptor) - Communicates with Black Duck, schedules scans
-* [Perceivers](https://github.com/blackducksoftware/perceivers) - Detects new pods and images
+* [Perceivers](https://github.com/blackducksoftware/perceivers) - Detects new pods and images, adds labels and annotations
 * [Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner) - Grabs images and launches scans
 
 As an example of a useful customization, see the [[Custom Image Getters]] page.  This shows how to replace the standard image getter container (part of the Perceptor Scanner) with custom code.
