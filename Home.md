@@ -1,4 +1,6 @@
-# Installation
+Note: These are developer documents, they represent the latest (possibly pre-QA) OpsSight Connector release artifacts.
+
+# Installation of OpsSight 2.1.0
 
 The best way to install OpsSight is to quickly get a simple installation running, and evolve it over time to meet your needs.
 
