@@ -1,4 +1,3 @@
 # OpsSight 2.1.0
 
-- link 1
-- link 2
+- [Home](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Home)
