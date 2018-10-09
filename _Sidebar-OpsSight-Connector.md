@@ -1,6 +1,7 @@
 ## Getting Started
 
 - **[[Home]]**
+- [[Before You Begin]]
 - [[Overview]]
 - [[Component Architecture]]
 - [[Release Notes]]
