@@ -1,4 +1,4 @@
-Welcome to the OpsSight Connector wiki.  OpsSight scans all the applications in your cloud native environment for open source vulnerabilities in real-time, reach out to blackduck support [for more information](https://github.com/blackducksoftware/opssight-connector/wiki/About).
+Welcome to the OpsSight Connector wiki.  OpsSight scans all the applications in your cloud native environment for open source vulnerabilities in real-time, read our [about page](https://github.com/blackducksoftware/opssight-connector/wiki/About).
 
 ## Get up and Running with OpsSight 2.1.0 in 10 minutes !
 
