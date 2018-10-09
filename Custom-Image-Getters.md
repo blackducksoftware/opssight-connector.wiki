@@ -1,6 +1,8 @@
-# OpsSight is designed to accommodate different funnels for images into its work queue.
+## Introduction
 
-The OpsSight image-getter container, also referred to as the image-facade, is responsible for obtaining tar files of Docker images.
+This page describes how to replace the standard image getter container (the part of the Perceptor Scanner that extracts tar files from a Docker containers) with custom code. It essentially allows you to create a custom "funnel" of images into OpsSight's scanning queue.
+
+## Background
 
 The standard image-getter container requires access to the node's Docker daemon.  In order to provide this access, the image-getter is given elevated privileges by means of a service account.
 
@@ -15,9 +17,9 @@ Here's the contract you will need to implement to create an OpsSight compliant i
 
 As always, don't hesitate to contact Black Duck support for questions on best practices for doing this, if you have any.
 
-# REST API
+## REST API
 
-## /pullimage
+### /pullimage
 
 `/pullimage` is called to tell the image-getter to obtain a tar file of an image, and to make it accessible at the path `/var/images/<pullspec>.tar`, where `pullspec` is the Docker image's pull spec, except with `/`s replaced by `_`.
 
@@ -33,7 +35,7 @@ Request body:
 }
 ```
 
-## /checkimage
+### /checkimage
 
 `/checkimage` is called to check whether the image-getter has finished pulling an image, and if so, whether the pull was successful.  Allowed values for `ImageStatus` are:
 
@@ -59,8 +61,12 @@ Response body:
 }
 ```
 
-# Sounds kind of theoretical ... does this really work, and if so, is there an example I can just borrow?
+## Example
 
-Yes! A sample image facade which uses a "Container Scraping" process, which needs *NO PRIVILEGED ACCESS* is demonstrated fully here https://github.com/blackducksoftware/perceptor-oc-imagefacade, and was created recently as a "hack day" project by our engineers.
+A sample image facade (image getter) that uses a "Container Scraping" process, which needs *NO PRIVILEGED ACCESS*, is demonstrated [here](https://github.com/blackducksoftware/perceptor-oc-imagefacade).  It was created as a "hack day" project.
 
-It can be used to exemplify (1) How easy it is to plug in your own image facade, and (2) a mode of running OpsSight which has no dependency on privileged containers, or even on docker itself.  We encourage you to come up with your own creative ways of 'feeding' images to OpsSight.  If you want help with ideas, you can contact support or file an upstream github issue in the perceptor-scanner repository.
+It can be used to exemplify:
+1. How easy it is to plug in your own image facade, and
+2. a mode of running OpsSight which has no dependency on privileged containers, or even on docker itself.
+
+We encourage you to come up with your own creative ways of 'feeding' images to OpsSight.  If you want help with ideas, you can contact support or file an upstream github issue in the perceptor-scanner repository.
