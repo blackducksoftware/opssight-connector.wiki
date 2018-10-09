@@ -1,4 +1,6 @@
-## OpsSight >= 2.1.0
+# Current Release
+
+OpsSight >= 2.1.0
 
 Currently only available as a pre-release, to be GA'd VERY soon (days).
 
@@ -13,7 +15,7 @@ Currently only available as a pre-release, to be GA'd VERY soon (days).
 
 - See [The official docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/214761473/OpsSight+2.0+Installation+and+Configuration+Guide)
 
-## All Releases 
+# All Releases 
 
 [See the Release Notes](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Release-Notes)
 
