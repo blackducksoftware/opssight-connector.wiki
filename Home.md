@@ -1,4 +1,4 @@
-# Quick (Ephemeral) Installation
+# Quick Installation
 
 To install Black Duck OpsSight, you need to install both the OpsSight Connector, as well as one or more Black Duck instances to which the Connector can send scan data to.  
 
@@ -21,7 +21,7 @@ kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/r
 
 Note that step 3 can be done with Ephemeral, or durable hubs.  For a very quick start, just use ephemeral hubs.  Otherwise, skip to the *Durable Hubs* section.
 
-## 3) Setup a Blackduck Instance (or several)
+## 3) Setup an ephemeral Blackduck Instance (or several)
 
 ### Use Ephemeral Hubs
 
@@ -30,4 +30,8 @@ Now create a hub (or a few hubs) each instance will create a Black Duck instance
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.x/examples/hub_no_backup.yaml
 ```
 
-If you prefer to use persistent hubs for your data, follow the directions on the [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent) page.
+*Optional*
+
+## 4) Setup a permanant blackduck instances, if needed.
+
+Now that OpsSight is up and running, if you prefer to use persistent hubs for your data, follow the directions on the [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent) page to create new hubs.  When your done setting up blackduck storage support, you can delete your existing ephemeral hubs, and all your data will be rescanned and backed up in a durable fashion.
