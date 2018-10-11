@@ -1,4 +1,4 @@
-# The blackduck operator isnt required to run on your cluster to install the hub.
+# The blackduck operator isn't required to run on your cluster to install the hub.
 
 Although it is very complicated to install and run the hub without the operator, it is not impossible.  IF you want to run the hub on your cluster, without the operator running on your cluster, you can do the following.
 
@@ -8,7 +8,7 @@ On a mac, this can be as easy as `brew cask install minikube`, or you can run `m
 
 2) Run the blackduck operator on it.
 
-Follow the directions as you normally would to install the operator, and then install a hub.  Make sure your cluster has at least enough memory to provision postgres, and then wait for at least 2 pods to show up, some may be in a state of `Pending`. r
+Follow the directions as you normally would to install the operator, and then install a hub.  Make sure your cluster has at least enough memory to provision postgres, and then wait for at least 2 pods to show up, some may be in a state of `Pending`.
 
 3) Export your yaml artifacts.
 
