@@ -1,0 +1,2 @@
+- `kubectl get pods -n halshub -o yaml | grep image | grep -v Pull` quick and dirty print images for the hub you deployed.
+- `kubectl get pods -o yaml -n halshub` show if any containers are pending (use `kubectl describe <pod> -n halshub` afterwards to see why it wont schedule)
