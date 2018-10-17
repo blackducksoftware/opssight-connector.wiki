@@ -5,10 +5,9 @@ The best way to install OpsSight is to quickly get a simple installation running
 ## 1) Install the "Blackduck Operator":
 
 ```
-wget https://github.com/blackducksoftware/opssight-connector/archive/2.1.0.zip
-unzip 2.1.0.zip
-cd opssight-connector-2.1.0/kube/
-./install.sh <namespace-for-operator> <my-blackduck-reg-key> 2.1.0
+git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
+cd opssight-connector/install/openshift
+./install.sh blackduck-operator <my-blackduck-reg-key> 2.1.0
 ```
 
 ## 2) Create an OpsSight Installation
