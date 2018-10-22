@@ -1,10 +1,12 @@
 # Introduction
 
-OpsSight 2.1.0 features the *Black Duck Operator*, and is completely CRD driven.  
+The *Black Duck Operator*, which was introduced in OpsSight 2.1.0, assists in the deployment and management of Black Duck software in cloud-native environments.
 
-The Black Duck Operator uses Custom Resource Definitions (CRDs) to define Black Duck, OpsSight, Alert, and any other applications that you want to run in your cloud-native environment.
+The Black Duck Operator is a [Kubernetes Operator](https://coreos.com/blog/introducing-operators.html), which is an application-specific controller that extends the Kubernetes API to create, configure, and manage instances of complex stateful applications on behalf of a Kubernetes user.
 
-This page describes, in detail, the various Black Duck components that you'll need to install OpsSight, or Black Duck itself (formerly known as the Hub), and Black Duck Alert.
+The Black Duck Operator leverages CRDs, or [Custom Resource Definitions](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/).  A CRD is an extension of the Kubernetes API, and defines a set of custom objects that allows you to access and manipulate structured data via the Kubernetes API.
+
+Operators are designed to bring a cluster into a desired state; the Black Duck Operator is designed to ensure that a cluster is running healthy, operational Black Duck software.  The Black Duck Operator can be used to deploy Black Duck servers, the OpsSight Connector, and other components like Black Duck Alert.
 
 # Installing Black Duck
 
