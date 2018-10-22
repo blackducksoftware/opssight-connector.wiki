@@ -1,5 +1,5 @@
 ## Version 2.1.0
-*Target: October 2017*
+*October 2017*
 * Introduced namespace scanning filter, which limits scanning to namespaces with specified labels
 * Introduced Black Duck Operator, which leverages Custom Resource Definitions (CRDs) to simplify deployment and management of Black Duck components 
 * Ability to distribute OpsSight data across multiple Black Duck instances for improved scalability
