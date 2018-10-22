@@ -4,11 +4,13 @@ The *Black Duck Operator*, which was introduced in OpsSight 2.1.0, assists in th
 
 The Black Duck Operator is a [Kubernetes Operator](https://coreos.com/blog/introducing-operators.html), which is an application-specific controller that extends the Kubernetes API to create, configure, and manage instances of complex stateful applications on behalf of a Kubernetes user.
 
-The Black Duck Operator leverages CRDs, or [Custom Resource Definitions](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/).  A CRD is an extension of the Kubernetes API, and defines a set of custom objects that allows you to access and manipulate structured data via the Kubernetes API.
+The Black Duck Operator leverages CRDs, or [Custom Resource Definitions](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/).  A CRD is an extension of the Kubernetes API, and defines a set of **custom objects** that allows you to access and manipulate structured data via the Kubernetes API.
 
 Operators are designed to bring a cluster into a desired state; the Black Duck Operator is designed to ensure that a cluster is running healthy, operational Black Duck software.  The Black Duck Operator can be used to deploy Black Duck servers, the OpsSight Connector, and other components like Black Duck Alert.
 
-The Black Duck Operator runs as a single container in your cluster.  It is installed 
+The Black Duck Operator runs as a single container in your cluster.
+
+# Installing the Black Duck Operator
 
 
 
