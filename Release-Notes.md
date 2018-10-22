@@ -1,5 +1,5 @@
 ## Version 2.1.0
-*October 2017*
+*October 2018*
 * Introduced namespace scanning filter, which limits scanning to namespaces with specified labels
 * Introduced Black Duck Operator, which leverages Custom Resource Definitions (CRDs) to simplify deployment and management of Black Duck components 
 * Ability to distribute OpsSight data across multiple Black Duck instances for improved scalability
@@ -7,7 +7,7 @@
 * Fixed an issue in which images added by SHA (rather than by Tag) are scanned duplicatively
 
 ## Version 2.0.3
-*September 2017*
+*September 2018*
 * Added support for Red Hat OpenShift version 3.10.
 * Introduced the following installation command line parameter:
 > -a,--annotation-interval-seconds <value in seconds>
@@ -17,7 +17,7 @@
 * Resolved an issue that caused the OpsSight Connector to be unable to pull images from a registry which caused the OpsSight Connector to stop scanning new images.
 
 ## Version 2.0.2
-*August 2017*
+*August 2018*
 * Introduced usability improvements in the display of OpsSight data in the Black Duck UI. Secure Hash Algorithm (SHA) hashes were removed from the project name, and the version name was changed to be the image tag, plus a hyphen, plus the SHA message digest.
 * Added a priority queue mechanism that gives preference to scanning images that are running in pods over images that are sitting latent in a container registry.
 * Introduced a circuit breaker that causes the OpsSight Connector to suspend future scans and suspend talking to Black Duck for vulnerability updates if Black Duck becomes unresponsive due to heavy loading.
@@ -25,11 +25,11 @@
 * Reintroduced remediation guidance (update recommendations) in the Black Duck UI for OpsSight data, beginning with Hub version 4.7.0.
 
 ## Version 2.0.1
-*July 2017*
+*July 2018*
 * Added support for Black Duck Hub version 4.7.0.
 * Changed OpsSight Connector Scanner image to CentOS.
 
 ## Version 2.0.0
-*May 2017*
+*May 2018*
 * Added support for native Kubernetes and OpenShift.
 * Publishes metrics for all container statuses, embeds an optional Prometheus server, with the overall main metrics source of opssight-core:3001/metrics.
