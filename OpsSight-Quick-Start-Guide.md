@@ -2,13 +2,11 @@
 
 This page describes how to quickly get up and running with OpsSight. Although these instructions are best suited for creating an evaluation/testing deployment of OpsSight, OpsSight deployed in the manner described below could be modified over time to function in a production environment.
 
-To deploy OpsSight, you must install three components: The Black Duck Operator, the OpsSight Connector, and one or more Black Duck servers. Once these are are installed, you can customize your OpsSight configuration to suit your needs.
+To deploy OpsSight, you must install three components: The Black Duck Operator, the OpsSight Connector, and one or more Black Duck instances (the quick start instructions below will create one Black Duck instance). Once these are are installed, you can customize your OpsSight configuration to suit your needs.
 
 ## Component Installation
 
 ### 1) Black Duck Operator
-
-
 
 ```
 git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
@@ -24,11 +22,11 @@ After you've installed the operator, you can create a new OpsSight Connector, by
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/opssight_with_min_parameter.yaml
 ```
 
-Note that step 3 can be done with Ephemeral, or durable hubs.  For a very quick start, just use ephemeral hubs.  Otherwise, skip to the *Setting up permanent Black Duck instances* section.
+Note that step 3 can be done with Ephemeral or durable Black Duck instances.  For a very quick start, just use an ephemeral Black Duck instance.  Otherwise, skip to the *Setting up permanent Black Duck instances* section.
 
-### 3) Ephemeral Black Duck Server
+### 3) Ephemeral Black Duck Instance
 
-Now create a hub (or a few hubs) each instance will create a Black Duck instance that OpsSight can leverage to scan.  The more instances, the faster you'll scan everything in your cluster!
+Now create a Black Duck instance:
 ```
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.x/examples/hub_no_backup.yaml
 ```
