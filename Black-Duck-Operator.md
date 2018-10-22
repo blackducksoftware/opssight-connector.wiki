@@ -8,6 +8,10 @@ The Black Duck Operator leverages CRDs, or [Custom Resource Definitions](https:/
 
 Operators are designed to bring a cluster into a desired state; the Black Duck Operator is designed to ensure that a cluster is running healthy, operational Black Duck software.  The Black Duck Operator can be used to deploy Black Duck servers, the OpsSight Connector, and other components like Black Duck Alert.
 
+The Black Duck Operator runs as a single container in your cluster.  It is installed 
+
+
+
 # Installing Black Duck
 
 Black Duck is defined entirely in a CRD - an example is given below.  Once you have started the `blackduck-operator`, you simply can create a Black Duck instance like any other Kubernetes object in your cluster with kubectl create -f (replace 'kubectl' with 'oc' if using OpenShift).
