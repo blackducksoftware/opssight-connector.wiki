@@ -20,4 +20,4 @@ If you need help finding resources, you can contact Black Duck by Synopsys suppo
 
 ## Black Duck
 
-OpsSight incorporates the Black Duck solution - it is the "brain" that processes scanning information, and determines container content and vulnerabilities. If you are unfamiliar with the Black Duck offering, check out the online offerings [here](https://www.blackducksoftware.com/services/training/online-training).
+OpsSight relies on one or more running instance of Black Duck.  Your Black Duck server is the "brain" that processes scanning information, and determines container content and vulnerabilities. If you are unfamiliar with the Black Duck offering, check out the online offerings [here](https://www.blackducksoftware.com/services/training/online-training).
