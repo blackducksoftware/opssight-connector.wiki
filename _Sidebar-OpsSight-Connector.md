@@ -6,8 +6,9 @@
 - [[Component Architecture]]
 - [[Release Notes]]
 - [[Contact Us]]
-- [Deploying the Blackduck Operator (and OpsSight)](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-End-to-End-OpsSight-Installation)
-- [Deploy the Blackduck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
+- [Quick Start: Deploying the Black Duck Operator (and OpsSight)](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Quick-Start-Guide)
+- [End-to-End OpsSight Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0:-End-to-End-OpsSight-Installation)
+- [Deploy the Black Duck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
 - [Making Black Duck Instances Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Black-Duck-Instances-Persistent)
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation)
