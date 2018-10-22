@@ -24,7 +24,7 @@ After you've installed the operator, you can create a new OpsSight Connector, by
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/opssight_with_min_parameter.yaml
 ```
 
-Note that step 3 can be done with Ephemeral, or durable hubs.  For a very quick start, just use ephemeral hubs.  Otherwise, skip to the *Durable Hubs* section.
+Note that step 3 can be done with Ephemeral, or durable hubs.  For a very quick start, just use ephemeral hubs.  Otherwise, skip to the *Setting up permanent Black Duck instances* section.
 
 ### 3) Ephemeral Black Duck Server
 
@@ -38,7 +38,7 @@ kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/r
 
 Black Duck can be deployed [using different proxy or certificate settings](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation).  These can easily be set up before or after you install your Black Duck instance, whether or not it has started scanning data.
 
-### Set up permanent Black Duck instances if needed
+### Setting up permanent Black Duck instances
 
 If you prefer to use persistent Black Duck instances for your data, follow the directions at [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Black-Duck-Instances-Persistent) page to create new Black Duck instances.  When you're done setting up Black Duck storage support, you can delete your existing ephemeral Black Duck instances and all your data will be rescanned and backed up in a durable fashion.
 
