@@ -1,14 +1,14 @@
-# The blackduck operator isn't required to run on your cluster to install the hub.
+# The blackduck operator isn't required to run on your cluster to install Black Duck.
 
-Although it is very complicated to install and run the hub without the operator, it is not impossible.  IF you want to run the hub on your cluster, without the operator running on your cluster, you can do the following.
+Although it is very complicated to install and run Black Duck without the operator, it is not impossible.  IF you want to run Black Duck on your cluster without the operator running on your cluster, you can do the following.
 
 1) Pick a sandbox kubernetes environment.
 
-On a mac, this can be as easy as `brew cask install minikube`, or you can run `minishift`.  These products run on any operating system: Windows, Mac, or Linux.  If you need a recommendation on how to set one up, contact blackduck support,  or simply read kubernetes.io/docs/setup/minikube .
+On a Mac this can be as easy as `brew cask install minikube`, or you can run `minishift`.  These products run on any operating system: Windows, Mac, or Linux.  If you need a recommendation on how to set one up, contact Black Duck support,  or simply read kubernetes.io/docs/setup/minikube .
 
 2) Run the blackduck operator on it.
 
-Follow the directions as you normally would to install the operator, and then install a hub.  Make sure your cluster has at least enough memory to provision postgres, and then wait for at least 2 pods to show up, some may be in a state of `Pending`.
+Follow the directions as you normally would to install the operator, and then install a Black Duck instance.  Make sure your cluster has at least enough memory to provision postgres, and then wait for at least 2 pods to show up, some may be in a state of `Pending`.
 
 3) Export your yaml artifacts.
 
