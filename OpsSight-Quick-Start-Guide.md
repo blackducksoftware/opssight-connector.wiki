@@ -1,12 +1,14 @@
 ## Introduction
 
-This page describes how to quickly get up and running with OpsSight. Although these instructions are best suited for creating an evaluation/testing deployment of OpsSight, OpsSight deployed in the manner described below could be modified over time to function in a production environment.
+This page describes how to get up and running quickly with OpsSight. Although these instructions are best suited for creating an evaluation/testing deployment of OpsSight, OpsSight deployed in the manner described below could be modified over time to function in a production environment.
 
 To deploy OpsSight, you must install three components: The Black Duck Operator, the OpsSight Connector, and one or more Black Duck instances (the quick start instructions below will create one Black Duck instance). Once these are are installed, you can customize your OpsSight configuration to suit your needs.
 
 ## Component Installation
 
-### 1) Black Duck Operator
+### Black Duck Operator
+
+
 
 ```
 git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
@@ -14,7 +16,7 @@ cd opssight-connector/install/openshift
 ./install.sh blackduck-operator <my-blackduck-reg-key> 2.1.0
 ```
 
-### 2) OpsSight Connector
+### OpsSight Connector
 
 After you've installed the operator, you can create a new OpsSight Connector, by using `oc` or `kubectl` to create the following (openshift users, replace `kubectl` with `oc`).
 
@@ -24,7 +26,7 @@ kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/r
 
 Note that step 3 can be done with Ephemeral or durable Black Duck instances.  For a very quick start, just use an ephemeral Black Duck instance.  Otherwise, skip to the *Setting up permanent Black Duck instances* section.
 
-### 3) Ephemeral Black Duck Instance
+### Ephemeral Black Duck Instance
 
 Now create a Black Duck instance:
 ```
