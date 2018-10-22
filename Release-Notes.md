@@ -4,7 +4,7 @@
 * Introduced Black Duck Operator, which leverages Custom Resource Definitions (CRDs) to simplify deployment and management of Black Duck components 
 * Ability to distribute OpsSight data across multiple Black Duck instances for improved scalability
 * Added support for Black Duck 5.0
-* Fixed an issue in which images added by SHA (rather than by Tag) are scanned duplicately
+* Fixed an issue in which images added by SHA (rather than by Tag) are scanned duplicatively
 
 ## Version 2.0.3
 *September 2017*
