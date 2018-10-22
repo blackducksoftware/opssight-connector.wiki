@@ -34,12 +34,12 @@ kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/r
 ```
 ## Post-installation Configuration
 
-### Fine tune the way you deploy blackduck.
+### Fine tune the way you deploy Black Duck
 
-Blackduck can be deployed [using different proxy or certificate settings](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Configuration).  These can easily be setup after you install your hub, wehter or not it has started scanning data.
+Black Duck can be deployed [using different proxy or certificate settings](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation).  These can easily be set up before or after you install your Black Duck instance, whether or not it has started scanning data.
 
-### Setup a permanant blackduck instances, if needed.
+### Set up permanent Black Duck instances if needed
 
-Now that OpsSight is up and running, if you prefer to use persistent hubs for your data, follow the directions on the [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Hubs-Persistent) page to create new hubs.  When your done setting up blackduck storage support, you can delete your existing ephemeral hubs, and all your data will be rescanned and backed up in a durable fashion.
+If you prefer to use persistent Black Duck instances for your data, follow the directions at [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Black-Duck-Instances-Persistent) page to create new Black Duck instances.  When you're done setting up Black Duck storage support, you can delete your existing ephemeral Black Duck instances and all your data will be rescanned and backed up in a durable fashion.
 
-As your hubs fill up with data over time, you can continue creating new ones, or delete old ones and recreate them.  OpsSight will do the "right thing" and figure out what needs to be rescanned if you lose data.
+As your Black Duck instances fill up with data over time, you can continue creating new ones or delete old ones and recreate them. OpsSight will do the "right thing" and figure out what needs to be rescanned if you lose data.
