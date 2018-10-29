@@ -16,11 +16,11 @@ apiVersion: synopsys.com/v1
 kind: Hub
 metadata:
   clusterName: ""
-  name: hub-test3 # Required, lowercase letters, numbers, and hyphens only. Cannot start or end with hypens.                                                    
+  name: hub-test7 # Required, lowercase letters, numbers, and hyphens only. Cannot start or end with hypens.
 spec:
-  namespace: hub-test3 # Required, lowercase letters, numbers, and hyphens only. Cannot start or end with hypens.                                               
+  namespace: hub-test7 # Required, lowercase letters, numbers, and hyphens only. Cannot start or end with hypens.
   backupSupport: "No" # Required, possible values are 'Yes', 'No'
-  certificateName: default # Required, possible values are 'default', 'manual' or other hub names                                                               
+  certificateName: default # Required, possible values are 'default', 'manual' or other hub names
   environs:
     - key: "IPV4_ONLY"
       value: "1"
@@ -28,10 +28,11 @@ spec:
       value: "0.0.0.0"
   dbPrototype: "empty" # Required, possible values are empty or other hub names
   dockerRegistry: gcr.io # Required
-  dockerRepo: gke-verification/blackducksoftware # Required
-  hubVersion: 5.0.0 # Required
-  flavor: small # Required, possible values are 'small', 'medium', 'large' or 'opssight'                                                                        
+  dockerRepo: saas-hub-stg/blackducksoftware # Required
+  hubVersion: 2018.11.0 # Required
+  flavor: small # Required, possible values are 'small', 'medium', 'large' or 'opssight'
   hubType: worker # Required, possible values are 'master' or 'worker'
+  imagePrefix: blackduck
   imageTagMap:
     authentication: 2018.11.0
     cfssl: 1.0.0
@@ -45,9 +46,6 @@ spec:
     registration: 2018.11.0
     scan: 2018.11.0
     solr: 1.0.0
-    webapp: 2018.11.0
-    webserver: 1.0.0
-    zookeeper: 1.0.0
 ```
 
 Thanks to Jason and our pivotal partners for helping us test this !
