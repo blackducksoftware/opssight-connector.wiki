@@ -12,40 +12,53 @@ There are (unreleased) containers which can be run which support IPv6 addresses.
 
  
 ```
-apiVersion: synopsys.com/v1
-kind: Hub
-metadata:
-  clusterName: ""
-  name: hub-test7 # Required, lowercase letters, numbers, and hyphens only. Cannot start or end with hypens.
-spec:
-  namespace: hub-test7 # Required, lowercase letters, numbers, and hyphens only. Cannot start or end with hypens.
-  backupSupport: "No" # Required, possible values are 'Yes', 'No'
-  certificateName: default # Required, possible values are 'default', 'manual' or other hub names
-  environs:
-    - key: "IPV4_ONLY"
-      value: "1"
-    - key: "BLACKDUCK_HUB_SERVER_ADDRESS"
-      value: "0.0.0.0"
-  dbPrototype: "empty" # Required, possible values are empty or other hub names
-  dockerRegistry: gcr.io # Required
-  dockerRepo: saas-hub-stg/blackducksoftware # Required
-  hubVersion: 2018.11.0 # Required
-  flavor: small # Required, possible values are 'small', 'medium', 'large' or 'opssight'
-  hubType: worker # Required, possible values are 'master' or 'worker'
-  imagePrefix: blackduck
-  imageTagMap:
-    authentication: 2018.11.0
-    cfssl: 1.0.0
-    documentation: 2018.11.0
-    hub-authentication: 2018.11.0
-    hub-scan: 2018.11.0
-    jobrunner: 2018.11.0
-    logstash: 1.0.0
-    nginx: 1.0.0
-    postgres: 1.0.0
-    registration: 2018.11.0
-    scan: 2018.11.0
-    solr: 1.0.0
+{
+        "apiVersion": "synopsys.com/v1",
+        "kind": "Hub",
+        "metadata": {
+                "clusterName": "",
+                "name": "hub-test-a"
+        },
+        "spec": {
+                "namespace": "hub-test-a",
+                "backupSupport": "No",
+                "certificateName": "default",
+                "environs": [
+                        {
+                                "key": "IPV4_ONLY",
+                                "value": "1"
+                        },
+                        {
+                                "key": "BLACKDUCK_HUB_SERVER_ADDRESS",
+                                "value": "0.0.0.0"
+                        }
+                ],
+                "dbPrototype": "empty",
+                "dockerRegistry": "gcr.io",
+                "dockerRepo": "saas-hub-stg/blackducksoftware",
+                "hubVersion": "2018.11.0",
+                "flavor": "small",
+                "hubType": "worker",
+                "imagePrefix": "blackduck",
+                "imageTagMap": {
+                        "authentication": "2018.11.0",
+                        "cfssl": "1.0.0",
+                        "documentation": "2018.11.0",
+                        "hub-authentication": "2018.11.0",
+                        "hub-scan": "2018.11.0",
+                        "jobrunner": "2018.11.0",
+                        "logstash": "1.0.0",
+                        "nginx": "1.0.0",
+                        "postgres": "1.0.0",
+                        "registration": "2018.11.0",
+                        "scan": "2018.11.0",
+                        "solr": "1.0.0",
+                        "webapp": "2018.11.0",
+                        "webserver": "1.0.0",
+                        "zookeeper": "1.0.0"
+                }
+        }
+}
 ```
 
 Thanks to Jason and our pivotal partners for helping us test this !
