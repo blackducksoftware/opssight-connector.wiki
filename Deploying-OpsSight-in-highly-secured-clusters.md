@@ -6,7 +6,7 @@ In openshift environments that use the `ovs` plugin, or kube clusters with Netwo
 
 ## My containers cant be pulled down.
 
-To manage this, you'll need to get the list of all blackduck images in your deployment, and push them to a registry which works on your cluster.  Then, you can edit the CRD for hub installations to reflect the correct repositorys, and tags.  And example for gcr.io is below, which you can adopt to your own registry as needed. Note that if your registry is on a custom port, it goes in the DockerRepo field of the CRD yaml below.
+To manage this, you'll need to get the list of all blackduck images in your deployment, and push them to a registry which works and is pullable on your cluster's docker daemons.  Then, you can edit the CRD for hub installations to reflect the correct repositorys, and tags.  And example for gcr.io is below, which you can adopt to your own registry as needed. Note that if your registry is on a custom port, it goes in the DockerRepo field of the CRD yaml below.
 
 ```
  dockerRegistry: gcr.io # Required
