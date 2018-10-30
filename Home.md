@@ -20,7 +20,11 @@ This wiki contains the latest technical information on the OpsSight Connector, a
 
 Unless otherwise specified, this Developers' Guide describes version **2.1.0** of the OpsSight Connector, which is  the latest stable and released version of OpsSight. See the [[Release Notes]] page for the latest information on OpsSight Connector releases.
 
-## Getting Started
+## Getting Started With a Production deployment
+
+Its good to learn about opssight before deploying it in production.  If you want to do a POC, and consider yourself well versed in operations and/or blackduck administration, skip to the next section.
+
+Otherwise, the following is a systematic, extensive end to end walk through of the professionally supported and currently documented OpsSight product.
 
 This wiki contains extensive information on the architecture and capabilities of OpsSight. To get started, it is best to start with the links, below. The sidebar on the right of each page also contains links to the most important pages.
 * [[Before You Begin]]
@@ -30,7 +34,7 @@ This wiki contains extensive information on the architecture and capabilities of
 * [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 * [[Contact Us]]
 
-#### Quickly Getting Started (for experts only).
+#### For expert users or POCs: Quickly Getting Started with OpsSight.
 
 Sometimes the fastest way to learn a new technology is to just try it out, so, if you feel comfortable flying a little bit blind, you can try the below commands for a quick opssight installation, which you can iteratively refine after you get a feel for the product (replace "openshift" with "kube", and replace the registration key with your hub registration key).
  
