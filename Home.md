@@ -22,6 +22,9 @@ Unless otherwise specified, this Developers' Guide describes version **2.1.0** o
 
 ## Getting Started
 
+There are 2 typical paths users go down when they are interested in OpsSight: Learn by reading, or learn by doing.  For developers and/or openshift/kubernetes adminsitrators, the latter might be faster and more enjoyable.
+
+
 #### Option 1) Learn about OpsSight by reading the documentation comprehensively, and then deploy it at a later date.
 
 Its good to learn about opssight before deploying it in production.  If you want to do a POC, and consider yourself well versed in operations and/or blackduck administration, skip to the next section.
