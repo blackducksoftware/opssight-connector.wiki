@@ -22,7 +22,7 @@ Unless otherwise specified, this Developers' Guide describes version **2.1.0** o
 
 ## Getting Started
 
-#### Option 1) Read the End to End Production Deployment Documentation for the OpsSight product 
+#### Option 1) Learn about OpsSight by reading the documentation comprehensively, and then deploy it at a later date.
 
 Its good to learn about opssight before deploying it in production.  If you want to do a POC, and consider yourself well versed in operations and/or blackduck administration, skip to the next section.
 
@@ -36,9 +36,11 @@ This wiki contains extensive information on the architecture and capabilities of
 * [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 * [[Contact Us]]
 
-#### Option 2) For expert users or POCs: Quickly Getting Started with OpsSight.
+#### Option 2) Learn about OpsSight by deploying it right now, and iterate your deployment into production.
 
-Sometimes the fastest way to learn a new technology is to just try it out, so, if you feel comfortable flying a little bit blind, you can try the below commands for a quick opssight installation, which you can iteratively refine after you get a feel for the product (replace "openshift" with "kube", and replace the registration key with your hub registration key).
+Highly recommended for those well versed in blackduck, kubernetes, or both.  This will get you up and running within minutes, so you can evaluate the product and how it fits in with your production needs, and how you need to evolve your configuration.
+
+Just do a few simple replacements to the commands below (i.e. swap out "openshift" with "kube" if your running kubernetes, replace the registration key with your hub registration key), and your off to the races with *the blackduck operator* as well as *the opssight connector*.  Note these directions can also be used to run the *blackduck operator* without running the connector product.
  
 ```
 git clone -b release-2.1.0 --single-branch https://github.com/blackducksoftware/opssight-connector.git
