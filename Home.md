@@ -30,7 +30,7 @@ This wiki contains extensive information on the architecture and capabilities of
 * [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 * [[Contact Us]]
 
-### Quickly Getting Started (for experts only).
+#### Quickly Getting Started (for experts only).
 
 Sometimes the fastest way to learn a new technology is to just try it out, so, if you feel comfortable flying a little bit blind, you can try the below commands for a quick opssight installation, which you can iteratively refine after you get a feel for the product (replace "openshift" with "kube", and replace the registration key with your hub registration key).
  
