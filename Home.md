@@ -21,6 +21,7 @@ This wiki contains the latest technical information on the OpsSight Connector, a
 Unless otherwise specified, this Developers' Guide describes version **2.1.0** of the OpsSight Connector, which is  the latest stable and released version of OpsSight. See the [[Release Notes]] page for the latest information on OpsSight Connector releases.
 
 ## Getting Started
+
 This wiki contains extensive information on the architecture and capabilities of OpsSight. To get started, it is best to start with the links, below. The sidebar on the right of each page also contains links to the most important pages.
 * [[Before You Begin]]
 * [[Overview]]
@@ -29,3 +30,21 @@ This wiki contains extensive information on the architecture and capabilities of
 * [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
 * [[Contact Us]]
 
+## Quickly Getting Started (for experts only).
+
+Sometimes the fastest way to learn a new technology is to just try it out, so, if you feel comfortable flying a little bit blind, you can try the below commands for a quick opssight installation, which you can iteratively refine after you get a feel for the product (replace "openshift" with "kube", and replace the registration key with your hub registration key).
+ 
+```
+git clone -b release-2.1.0 --single-branch https://github.com/blackducksoftware/opssight-connector.git
+cd opssight-connector/install/openshift
+./install.sh blackduck-operator my-blackduck-reg-key 2.1.0
+```
+After the operator is installed, you can create an opssight installation:
+```
+kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-
+2.1.0/examples/opssight_with_min_parameter.yaml
+```
+And then, create a blackduck instance:
+```
+kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/hub_no_backup.yaml
+```
