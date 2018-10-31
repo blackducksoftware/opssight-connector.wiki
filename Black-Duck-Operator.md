@@ -6,17 +6,31 @@ The Black Duck Operator is a [Kubernetes Operator](https://coreos.com/blog/intro
 
 The Black Duck Operator leverages CRDs, or [Custom Resource Definitions](https://kubernetes.io/docs/concepts/extend-kubernetes/api-extension/custom-resources/).  A CRD is an extension of the Kubernetes API, and defines a set of **custom objects** that allows you to access and manipulate structured data via the Kubernetes API.
 
-Operators are designed to bring a cluster into a desired state; the Black Duck Operator is designed to ensure that a cluster is running healthy, operational Black Duck software.  The Black Duck Operator can be used to deploy Black Duck servers, the OpsSight Connector, and other components like Black Duck Alert.
+Operators are designed to bring a cluster into a desired state; the Black Duck Operator is designed to ensure that a Black Duck deployment in a cluster is healthy and operational.  The Black Duck Operator can be used to deploy Black Duck servers, the OpsSight Connector, and other components - like Black Duck Alert.
+
+Because the Black Duck Operator uses CRDs, it makes Black Duck objects "first-class citizens" in your cluster. After installing the Black Duck Operator, you can access Back Duck objects in your cluster with the same commands you would to access other cluster primitives, for example:
+
+kubectl get hubs
+kubectl get opssights
+
+(Replace 'kubectl' with 'oc' if using OpenShift.)
 
 The Black Duck Operator runs as a single container in your cluster.
 
 # Installing the Black Duck Operator
 
+The Black Duck Operator is part of the larger 
+
+```
+git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
+cd opssight-connector/install/<kube or openshift>
+./install.sh blackduck-operator <my-blackduck-reg-key> 2.1.0
+```
 
 
 # Installing Black Duck
 
-Black Duck is defined entirely in a CRD - an example is given below.  Once you have started the `blackduck-operator`, you simply can create a Black Duck instance like any other Kubernetes object in your cluster with kubectl create -f (replace 'kubectl' with 'oc' if using OpenShift).
+You simply can create a Black Duck instance like any other Kubernetes object in your cluster with kubectl create -f .
 
 ## Example 1: Create an ephemeral Black Duck instance for prototyping.
 
