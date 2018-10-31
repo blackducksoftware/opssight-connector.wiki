@@ -14,4 +14,6 @@ In other words, buildcop has emergency powers to interrupt anyone, doing anythin
 
 # BuildCop notes:
 
+- 10/31: Build broke due to insufficient resources in the cluster and Protoform causing a delay in creation of the namespace. Fix was to free resources by deleting old namespaces and restarting the Protoform pod. 
+
 - 10/30: Build broke because of image tag renaming in blackduck/hub saas-hub-stg registry migrations.  Fix was to make sure all images were pulling down properly by updating the blackduck operator's default CRD in our jenkins jobs.
