@@ -1,3 +1,7 @@
+# Current Buildcop: 
+
+Micheal Hammer (as of 10/15/2018).
+
 # New engineers on our perceptor team earn their stripes by being buildcop.
 
 Many open source projects have a "build cop": Someone who doesn't own a particular part of the system, but rather, is capable of 'arresting' individual engineers on demand to make sure that the build and release automation continues to be unfettered.
