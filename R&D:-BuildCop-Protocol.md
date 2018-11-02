@@ -1,16 +1,24 @@
+# The blackduck operator upstream project has a build cop !
+
 # Current Buildcop: 
 
-Micheal Hammer (as of 10/15/2018).
+Michael Hammer (as of 10/15/2018).
 
 # New engineers on our perceptor team earn their stripes by being buildcop.
 
 Many open source projects have a "build cop": Someone who doesn't own a particular part of the system, but rather, is capable of 'arresting' individual engineers on demand to make sure that the build and release automation continues to be unfettered.
 
-# The blackduck operator upstream project has a build cop !
-
-Buildcop make sure that the operator is supporting engineering units on a day to day basis and jobs are happy.  Sometimes the buildcop needs to triage work to individual engineers.
+Buildcop makes sure that the operator supports engineering units on a day to day basis and jobs are happy.  Sometimes the buildcop needs to triage work to individual engineers.
 
 In other words, buildcop has emergency powers to interrupt anyone, doing anything, to make sure that automated testing never stops working.
+
+# Operator Builds
+
+Buildcop continuously assesses the build operations to ensure that engineering units are receiving the attention they need. For example, due to the discovery of a issue in the hub, the frequency of build cop tests were increased and each test used the latest software. 
+
+Currently a test is run twice a day with the successful software images from the previous day. This was determined to not be enough coverage by buildcop Mike Hammer. Tests are going to be run with updated images whenever a CI Test is successfully completed.
+
+During a test, a hub is deployed using the Blackduck Operator and then torn down. 
 
 # BuildCop notes:
 
