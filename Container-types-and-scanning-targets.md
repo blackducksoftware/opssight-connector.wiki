@@ -27,7 +27,7 @@ Examples of Infrastructure Images:
 
 Examples of Rogue Images: 
 
-- A developer SSH's into a node, to test if their app runs on the cloud native orchestration's docker version, and forgets to kill the container.
+- A developer SSH's into a node to test if his/her app runs on the cloud native orchestration's docker version, and forgets to kill the container.
 - An image is started by a privileged container that is unknown to the overlaying orchestration environment.
 
 # Which images does OpsSight focus on?
