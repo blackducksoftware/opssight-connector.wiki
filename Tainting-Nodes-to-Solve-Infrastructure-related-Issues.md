@@ -1,4 +1,4 @@
-# Tainting a node for Black Duck can help solve infrastructure configuration mismatches.
+# Tainting Nodes - An Example
 
 Kubernetes allows you to `taint` nodes so that only certain pods can run on them.  
 
