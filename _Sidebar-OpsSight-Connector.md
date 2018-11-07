@@ -20,7 +20,6 @@
 - [[Custom Image Getters]]
 - [[OpsSight Container Scanning Targets]]
 - [[OpsSight Metrics and Troubleshooting Guide]]
-- [OpsSight Components](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Core-Component-Descriptions)
 - [Customizing Image Facades](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-customization-of-Image-source)
 - [Tainting nodes](https://github.com/blackducksoftware/opssight-connector/wiki/Creating-a-custom-blackduck-node-for-dealing-with-infrastructure-gotchas)
 - [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
