@@ -1,4 +1,4 @@
-# OpsSight is designed to accommodate different funnels for images into its work queue
+# OpsSight accommodates different image funnels into its work queue
 
 The OpsSight Image Getter container, also referred to as the "Image Facade," is responsible for obtaining tar files of Docker images.
 
