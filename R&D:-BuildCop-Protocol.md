@@ -22,6 +22,8 @@ During a test, a hub is deployed using the Blackduck Operator and then torn down
 
 # BuildCop notes:
 
+- 11/6: Blackduck conformance test broke due to failing to login to the cluster. This happens occasionally and is being looked into by IT. 
+
 - 11/2: Blackduck operator conformance test broke due to a bug in the hub-authentication container's contents. Diagnosed by noticing that the hub-authentication pod had a CrashLoopBackOff error. The logs for the pod showed that there was an authentication issue with the hub. (Ticket: https://jira.dc1.lan/browse/OPSSIGHT-480)
 
 - 10/31: Blackduck operator conformance test broke due to insufficient resources in the cluster and Protoform causing a delay in creation of the namespace. Fix was to free resources by deleting old namespaces and restarting the Protoform pod. 
