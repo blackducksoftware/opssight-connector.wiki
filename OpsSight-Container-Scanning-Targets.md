@@ -1,4 +1,4 @@
-# OpsSight focuses on scanning vulnerabilities in your applications
+# Container Types
 
 In the OpsSight 2.0+ worldview, container images in an OpenShift or Kubernetes cluster come in three types:
 
@@ -30,13 +30,13 @@ Examples of Rogue Images:
 - A developer SSH's into a node to test if his/her app runs on the cloud native orchestration's docker version, and forgets to kill the container.
 - An image is started by a privileged container that is unknown to the overlaying orchestration environment.
 
-# Which images does OpsSight focus on?
+# OpsSight Scanning Targets
 
 OpsSight focuses on *Application* images.  It is assumed that infrastructure images and rogue images may not be (and often *should not* be) pullable through any registry, and should not be pulled down for any reason.
 
 In other words: OpsSight focuses on scanning images that are available through *registries* that are *by default*, pullable by default using the image SHA.
 
-Workarounds:
+# Workarounds
 
 ## Implement a custom Perceiver
 
@@ -59,10 +59,10 @@ When implementing a custom Perceiver to report special images to Perceptor, a cu
  - be scheduled to run on specific nodes, the docker daemons of which are known to have images of interest
  - be run as a DaemonSet to provide access to all docker daemons in the cluster
 
-## Populate repo digest metadata on a case by case basis.
+## Populate repo digest metadata on a case-by-case basis
 
 Images that are not handled by a standard OpsSight installation can handled by a slightly augmented OpsSight installation.  See the "Implement a Custom Perceiver" section above.
 
-## Systematically triage your un-pullable images, by inspecting the perceptor API.
+## Systematically triage your unpullable images by inspecting the Perceptor API
 
 This information may be accessed from the Perceptor REST API at the `/model` path.  POSTing to this endpoint returns a JSON document that contains every image which has been reported to Perceptor, and its current status.    Using a tool such as `jq` or the JSON library of a general-purpose programming language, the desired images can be extracted.
