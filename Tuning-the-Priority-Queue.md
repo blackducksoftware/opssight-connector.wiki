@@ -21,7 +21,7 @@ If you look at the far left, you'll see what this looks like: A single image con
 
 After applying one or more of the workarounds below, you will see a metrics story which looks like what is on the right side: Scan throughput again goes back up.  
 
-## Workarounds (Note again, priority queue tuning won't be required after 2.0.2.)
+## Workarounds
 
 - One way to prevent starvation is to make sure your "image getter" is capable of pulling all images, or simply introducing another image getter to the system.
 - OpsSight tries to pull from registries, to decrease the amount of privileged containers needed on your cluster.  However, if you don't mind having more scanner pods (note that each one is privileged, so for some this is a security concern), then another way to prevent starvation is to increase the amount of scanners you have: That way, any images from pods that are *already* local to your system will be docker *GET*table, even though they may not pull from the Registry.
