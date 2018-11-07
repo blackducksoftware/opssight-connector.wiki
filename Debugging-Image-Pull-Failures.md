@@ -18,7 +18,7 @@ There are several possible causes:
 
 1. (Kubernetes, Openshift) the image no longer exists at the given URL.  Solution: OpsSight will not be able to pull and scan this image. 
 
-2. (Openshift only) the image lives in the internal docker registry, but the imagefacade configmap is misconfigured.  Solution: fix the imagefacade configmap format to match the following example.
+2. (Openshift only) the image lives in the internal docker registry, but the Image Getter configmap is misconfigured.  Solution: fix the Image Getter configmap format to match the following example.
 
 ```
 {
@@ -35,5 +35,5 @@ There are several possible causes:
 }
 ```
 
-3. (Kubernetes, Openshift) the image lives in a different private registry requiring authentication.  Solution: edit the imagefacade configmap to include the login credentials -- see the example above.
+3. (Kubernetes, OpenShift) The image lives in a different private registry requiring authentication.  Solution: edit the Image Getter configmap to include the login credentials -- see the example above.
 
