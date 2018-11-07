@@ -1,6 +1,6 @@
-# Metrics overview
+# Metrics Overview
 
-## OpsSight provides metrics for every critical process in its scanning 'state-machine'.
+## OpsSight provides metrics for every critical process in its scanning 'state-machine'
 
 Each OpsSight container publishes Prometheus metrics from an HTTP endpoint `/metrics`.  
 
@@ -56,7 +56,7 @@ As you can see in the image, at some point, the number of HTTP errors between th
 
 During this period, OpsSight is unable to scan any images, because it relies on the Hub for scanning.
 
-## Further useful metrics
+## Other useful metrics
 
 OpsSight includes lots of useful metrics -- feel free to play around and experiment with them!  Try adding new images and pods to your cluster while watching the metrics.
 
