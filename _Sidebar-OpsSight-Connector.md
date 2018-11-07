@@ -17,7 +17,6 @@
 ## Advanced Topics
 
 - [[Collaboration]]
-- [[Custom Image Facades]]
 - [[Custom Image Getters]]
 - [[OpsSight Container Scanning Targets]]
 - [[OpsSight Metrics and Troubleshooting Guide]]
