@@ -21,9 +21,9 @@
 
 ## Troubleshooting
 
-- [[Using Metrics for Troubleshooting]]
+- [[Debugging Image Pull Failures]]
 - [[Tainting Nodes to Fix Infrastructure Issues]]
-- [Debugging Image pull failures](https://github.com/blackducksoftware/opssight-connector/wiki/Debugging-image-pull-failures)
+- [[Using Metrics for Troubleshooting]]
 - [Tuning the Priority Queue](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Connector:-Tuning-the-Priority-Queue)
 - [Problems and solutions](https://github.com/blackducksoftware/opssight-connector/wiki/Common-problems-and-solutions)
 
