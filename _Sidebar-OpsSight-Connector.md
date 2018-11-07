@@ -22,11 +22,11 @@
 ## Troubleshooting
 
 - [[Debugging Image Pull Failures]]
+- [[Common Problems and Solutions]]
 - [[Tainting Nodes to Fix Infrastructure Issues]]
 - [[Using Metrics for Troubleshooting]]
 - [[Tuning the Polling Interval]]
 - [[Image Starvation]]
-- [Problems and solutions](https://github.com/blackducksoftware/opssight-connector/wiki/Common-problems-and-solutions)
 
 ## Collaboration
 
