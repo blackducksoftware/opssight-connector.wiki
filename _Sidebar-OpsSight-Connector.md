@@ -16,7 +16,7 @@
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
 
 ## Configuration
-- [Making Black Duck Instances Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Black-Duck-Instances-Persistent)
+- [[Configuring DB Backups]]
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation)
 
 ## Troubleshooting
