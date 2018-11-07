@@ -13,7 +13,7 @@ The OpsSight Connector works with Black Duck to scan applications in your cloud-
 ## Audience
 The OpsSight Developers' Guide provides information for **developers** who wish to contribute to the OpsSight Connector, which is 100% open source. This guide gives developers a comprehensive view of not only how to install OpsSight, but how to tune it, curate its results, and extend it to implement custom functionality or use logic custom to your data center.
 
-Note: If you simply wish to **use** the latest released and supported version of OpsSight, please reference the [official OpsSight documentation](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight). 
+Note: If you simply wish to **use** the latest released and supported version of OpsSight, please reference the [official OpsSight documentation](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/8355864/Black+Duck+OpsSight). 
 
 ## Versions
 This wiki contains the latest technical information on the OpsSight Connector, and may describe versions that are not yet released. 
