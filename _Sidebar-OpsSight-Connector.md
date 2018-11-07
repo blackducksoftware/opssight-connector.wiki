@@ -12,7 +12,7 @@
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
 - [Making Black Duck Instances Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Black-Duck-Instances-Persistent)
 - [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation)
-- [Official Customer Docs](https://blackducksoftware.atlassian.net/wiki/spaces/BDLM/pages/107675723/Black+Duck+OpsSight)
+- [Official Customer Docs](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/8355864/Black+Duck+OpsSight)
 
 ## Advanced Topics
 
