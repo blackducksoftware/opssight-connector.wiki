@@ -6,7 +6,7 @@ Welcome to the OpsSight Connector Developers' Guide! This document describes the
 The OpsSight Connector works with Black Duck to scan applications in your cloud-native environment (Kubernetes and OpenShift) for open-source security vulnerabilities. The OpsSight Connector:
 * discovers new objects in your cluster
 * determines their content and sends signature information to one or more Black Duck instances
-* receives security-scan information back from the Black Duck
+* receives security-scan information back from Black Duck
 * annotates and labels cluster objects with security status
 * provides metrics about security scanning rates
 
