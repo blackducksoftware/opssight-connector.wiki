@@ -1,6 +1,6 @@
 ## Introduction
 
-The OpsSight Connector is considered a “downstream” project, which means that the bulk of its content is implemented in several “upstream” open-source projects. Each upstream project is inherited to create one or more components (containers) in an OpsSight Connector Deployment.
+The OpsSight Connector is considered a “downstream” project, which means that the bulk of its content is implemented in several “upstream” open-source projects. Each upstream project is inherited to create one or more components (containers) in an OpsSight Connector deployment.
 
 ## Component List
 
