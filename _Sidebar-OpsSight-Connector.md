@@ -16,7 +16,7 @@
 - [[Installing from the Red Hat Container Catalog]]
 - [[Deploying OpsSight in secured clusters]]
 - [Deploy the Black Duck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
-- [[Alternate OpsSight Deployments]]
+- [[Alternative OpsSight Deployments]]
 
 ## Configuration
 - [[Common Configuration Tasks]]
