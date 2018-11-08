@@ -1,3 +1,5 @@
+**Note: This page is deprecated, and is provided only for historical documentation of OpsSight 2.0.x.**
+
 # OpsSight Connector Developers' Guide
 
 ## In a hurry to try OpsSight? 
