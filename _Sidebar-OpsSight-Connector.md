@@ -19,17 +19,19 @@
 - [[Alternative OpsSight Deployments]]
 
 ## Configuration
+
 - [[Common Configuration Tasks]]
+- [[Tuning the Polling Interval]]
 - [[Configuring DB Backups]]
 - [[Using an External DB]]
 
 ## Troubleshooting
 
-- [[Debugging Image Pull Failures]]
 - [[Common Problems and Solutions]]
+- [[Debugging Image Pull Failures]]
+- [[Debugging Scan Failures]]
 - [[Tainting Nodes to Fix Infrastructure Issues]]
 - [[Using Metrics for Troubleshooting]]
-- [[Tuning the Polling Interval]]
 - [[Image Starvation]]
 
 ## Collaboration
