@@ -1,10 +1,12 @@
-# OpsSight loads can be hard to manage on a containerized database
+# Introduction
 
-As load increases over time, there are alot of database parameters that are tricky to manage and monitor from inside a container.  Although containers themselves are easily tuned in the same way that any postgres instance is managed, many customers wanting maximum performance prefer to use RDS, Cloud SQL, or an internal VM administered by their IT department for the Black Duck Hub's postgres database. It is also easier to manage database backups for externally managed databases.
+OpsSight loads can be hard to manage with a containerized database.  As load increases over time, there are a lot of database parameters that are tricky to manage and monitor from inside a container.  Although containers themselves are easily tuned in the same way that any postgres instance is managed, many users wanting maximum performance prefer to use RDS, Cloud SQL, or an internal VM administered by their IT department for Black Duck's postgres database. It is also easier to manage database backups for externally managed databases.
 
-# Step-by-step instructions on how to migrate your Hub to an external database service, using Amazon RDS "Aurora DB" as an example.  This can be used without loss of generality to migrate to any external postgres.
+# Instructions
 
-## Create the db instance 
+The following provides step-by-step instructions on how to configure Black Duck to use an external database service, using Amazon RDS "Aurora DB" as an example.  This can be used without loss of generality to migrate to any external Postgres.
+
+## Create the DB instance 
 
 *  Login to AWS and under Services find and select RDS
 *  Select the '**Launch DB** Instance' button
@@ -21,7 +23,7 @@ As load increases over time, there are alot of database parameters that are tric
 *  Disable Encryption
 *  Everything else on this page is Optional/up to you
 
-## Connecting to the Aurora DB Instance
+## Connect to the Aurora DB Iinstance
 
 *  We recommend connecting to your Aurora RDS Instance using [pgAdmin4](https://www.pgadmin.org/)
 *  Launch pgAdmin and select 'Add New Server' from the main pgAdmin screen
@@ -39,22 +41,21 @@ As load increases over time, there are alot of database parameters that are tric
 *  From the pdAdmin tool open the blackduck database, expand Login/Group Roles, right click on the blackduck_user and select 'Properties' >> Select the 'Definition' tab and enter a PASSWORD for blackduck_user
 *  Do the exact same steps ^^^ for user blackduck_reporter ^^^
 
-One nice thing about the hub's config maps is that you can use them to 'hot swap' over to a new database easily.
+One nice thing about Black Duck's config maps is that you can use them to 'hot swap' over to a new database easily.
 
-##  Configuring Your HUB Yamls to connect to the Aurora DB
+##  Configuring your Black Duck YAMLs to connect to the Aurora DB
 
-*  Disclaimer: These are mostly going to be used for hub 4.7 and forward, but will work for opssight YAMLs for 4.6.2.
-*  Even though we're discussing OpenShift I am about to instruct you to edit the yaml file in the Kube directory - trust me.  :)
+*  Even though the instructions discuss editing the YAML file in the Kubernetes directory, they are applicable to OpenShift as well.
 *  Edit/vi/vim the file _**1-cm-hub.yml**_ and under **HUB_POSTGRES_HOST** change '_postgres_' to be your Aurora RDS Endpoint (e.g. _hub47-aurora-jfs.XXXXXXXX.us-east-2.rds.amazonaws.com_), leave all other settings **as is** UNLESS you've specified a different PORT than '5432'
 *  Save the file and exit
 
 ##  Inject database secrets
 
-*  In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database, you can create a Secret using the following command.  Modify the command to meet your actual passwords and namespace your Black Duck Powered by Synopsys Hub is running in within your OpenShift cluster (the -n option below):
+*  In OpenShift we utilize OpenShift Secrets to store and pass credentials to the database.  You can create a Secret using the following command.  Modify the command to meet your actual passwords and namespace your Black Duck Powered by Synopsys Hub is running in within your OpenShift cluster (the -n option below):
 *  oc create secret generic db-creds --from-literal=blackduck=blackduck123! --from-literal=blackduck_user=blackduck123! -n joel-2
-*  In the case where your Hub Containers were already running and you're switching from a local DB to a remote DB you'll need to:
-1. Stop all the Hub running PODs (in Deployments, Scale down each Deployment to 0)
-1. Delete the existing Secret like so 'oc delete secret db-creds'
+*  In the case where your Black Duck containers were already running and you're switching from a local DB to a remote DB you'll need to:
+1. Stop all the running Black Duck pods (in deployments, scale down each deployment to 0)
+1. Delete the existing Secret with the command 'oc delete secret db-creds'
 1. Reload the new Secret with the new/updated Secrets running the 'oc create secret' command from above ^ ^ ^
 1. Edit the ConfigMap named 'hub-db-config' updating the HUB_POSTGRES_HOST from 'postgres' to your Amazon Aurora RDS.  You do this by opening the ConfigMap, selecting the 'Actions' dropdown and selecting Edit YAML, and add your Aurora RDS in the place of 'postgres'
 1. Go back to Deployments and Open the latest Deployment for each Hub POD and click/scale up 1 POD each
