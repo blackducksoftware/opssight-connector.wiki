@@ -4,7 +4,7 @@ In addition to changing your image facade, you can also scale OpsSight using dif
 
 ## Scannerless
 
-If you want to create a work queue without actually scanning, as a reporting mechansim or simply as a way to 'mock' OpsSight functionality for experimentation / educational purposes, you can easily do so by reducing the replica count of opssite-scanner pods to zero.  In this case, you can see the work that is queued up by accessing it over the Perceptor REST API, or curling from the `/model` endpoint of your Perceptor container.
+If you want to create a work queue without actually scanning, as a reporting mechanism or simply as a way to 'mock' OpsSight functionality for experimentation / educational purposes, you can easily do so by reducing the replica count of opssite-scanner pods to zero.  In this case, you can see the work that is queued up by accessing it over the Perceptor REST API, or curling from the `/model` endpoint of your Perceptor container.
 
 ## Different horizontal scaling patterns
 
