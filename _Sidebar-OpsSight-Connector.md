@@ -22,6 +22,7 @@
 ## Configuration
 
 - [[Common Configuration Tasks]]
+- [[OpsSight Configuration Parameters]]
 - [[Tuning the Polling Interval]]
 - [[Configuring DB Backups]]
 - [[Using an External DB]]
