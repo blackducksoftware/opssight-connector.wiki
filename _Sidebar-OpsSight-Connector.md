@@ -11,7 +11,7 @@
 ## Installation
 
 - [[Black Duck Operator]]
-- [Quick Start: Deploying the Black Duck Operator (and OpsSight)](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Quick-Start-Guide)
+- [[OpsSight Quick Start Guide]]
 - [[Installing OpsSight]]
 - [[OpsSight Connector Installation Guide]]
 - [[Black Duck Installation Guide]]
