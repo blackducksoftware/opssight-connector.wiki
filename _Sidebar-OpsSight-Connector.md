@@ -20,6 +20,7 @@
 ## Configuration
 - [[Common Configuration Tasks]]
 - [[Configuring DB Backups]]
+- [[Using an External DB]]
 
 ## Troubleshooting
 
