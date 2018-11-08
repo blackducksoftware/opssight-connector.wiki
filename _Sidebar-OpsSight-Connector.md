@@ -8,7 +8,7 @@
 - [[Contact Us]]
 - [Official Customer Docs](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/8355864/Black+Duck+OpsSight)
 
-## Deploying OpsSight
+## Installation
 
 - [[Black Duck Operator]]
 - [Quick Start: Deploying the Black Duck Operator (and OpsSight)](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Quick-Start-Guide)
@@ -27,6 +27,10 @@
 - [[Tuning the Polling Interval]]
 - [[Configuring DB Backups]]
 - [[Using an External DB]]
+
+## Usage
+
+- [[Using OpsSight]]
 
 ## Troubleshooting
 
