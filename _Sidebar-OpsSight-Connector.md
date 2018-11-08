@@ -13,7 +13,7 @@
 - [[Black Duck Operator]]
 - [Quick Start: Deploying the Black Duck Operator (and OpsSight)](https://github.com/blackducksoftware/opssight-connector/wiki/OpsSight-Quick-Start-Guide)
 - [[Installing OpsSight]]
-- [[OpsSight Black Duck Hub Installation Guide]]
+- [[Black Duck Installation Guide]]
 - [[Installing from the Red Hat Container Catalog]]
 - [[Deploying OpsSight in secured clusters]]
 - [Deploy the Black Duck Operator to generate orchestration files](https://github.com/blackducksoftware/opssight-connector/wiki/Using-the-blackduck-operator-as-a-YAML-generator)
