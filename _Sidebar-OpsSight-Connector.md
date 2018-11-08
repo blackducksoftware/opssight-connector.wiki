@@ -17,7 +17,7 @@
 
 ## Configuration
 - [[Configuring DB Backups]]
-- [Post Installation](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation)
+- [[Common Configuration Tasks]]
 
 ## Troubleshooting
 
