@@ -42,3 +42,4 @@
 - [[Collaboration]]
 - [[Custom Image Getters]]
 - [[OpsSight Container Scanning Targets]]
+- [[OpsSight Feature Requests]]
