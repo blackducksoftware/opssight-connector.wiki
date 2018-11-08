@@ -17,8 +17,8 @@
 - [Alternate Deployments](https://github.com/blackducksoftware/opssight-connector/wiki/Alternate-OpsSight-deployment-strategies)
 
 ## Configuration
-- [[Configuring DB Backups]]
 - [[Common Configuration Tasks]]
+- [[Configuring DB Backups]]
 
 ## Troubleshooting
 
