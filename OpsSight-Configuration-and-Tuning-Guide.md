@@ -1,50 +1,50 @@
-**OpsSight Configuration Overview**
+## Overview
 
-The OpsSight Connector can be customized at every level.  Logging, memory usage, CPU, timeouts and other fields can be changed any time to tune OpsSight for your cluster.  When you first install OpsSight, reasonable defaults are picked for you, and taken in from your command-line input.  Once OpsSight is running, you can manually edit the ConfigMap entities for OpsSight.  Each pod in OpsSight has its *own* ConfigMap, and understanding the configuration parameters, or playing with them in a test cluster, can give you insight into how OpsSight works, as well as how you might best set up or evolve your production cluster's configuration over time.
+The OpsSight Connector can be customized at every level.  Logging, memory usage, CPU, timeouts and other parameters can be changed any time to tune OpsSight for your cluster.  When you first install OpsSight, reasonable defaults are picked for you, and taken in from your command-line input.  Once OpsSight is running, you can manually edit the ConfigMap entities for OpsSight.  Each pod in OpsSight has its *own* ConfigMap, and understanding the configuration parameters, or playing with them in a test cluster, can give you insight into how OpsSight works, as well as how you might best set up or evolve your production cluster's configuration over time.
 
-**Use cases for custom configuration**
+## Use cases
 
 Since major configuration isn't expected to be needed for most OpsSight users, we will highlight a few exceptions where "configuration hacking" might be a good idea:
 
 - You are running OpsSight in a prototypical environment (i.e. minishift or minikube), and only want to scan a small number of images
-- You are running OpsSight with an extremely fast Hub instance, an on-premises KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the Hub webapp, and OpsSight-scanner pods to their performance limits
+- You are running OpsSight with an extremely fast Black Duck instance, an on-premises KB, in the same cluster as OpsSight, so you expect extremely fast performance, and aren't afraid to push PostgreSQL, the Hub webapp, and OpsSight-scanner pods to their performance limits
 - You are running on unusually large images, or you don't want to use the stock "image getter" (Image facade) and are providing your own
 
-**Ok... Show me the Knobs!!!**
+## Using the defaults
 
-The configuration knobs are listed below.  We expect that the defaults that are shipped will work reasonably well in the following scenario:
+The configuration defaults will work reasonably well in the following scenario:
 
-- Your Hub is performant, fast, and running in the same data center as the OpsSight Connector
+- Your Black Duck instance is performant, fast, and running in the same data center as the OpsSight Connector
 - Your Hub has at least 4 scanners, 4 jobrunners, 32GB of memory (4 cores) for the webapp, 10GB of memory (2 or more cores) for Postgres
-- You have the correct user name, and password for your Hub
-- You are not using your Hub for other use cases.  For example, you are not manually deleting scans on your Hub, and you are not continuously restarting or rescheduling your Hub (i.e. it is stable for several hours at a time)
+- You have the correct user name, and password for your Black Duck instance
+- You are not using Black Duck for other use cases.  For example, you are not manually deleting scans, and you are not continuously restarting or rescheduling Black Duck (i.e. it is stable for several hours at a time).
 
 That said, deviating from the norm is expected, given that no two data centers are the same.  OpsSight is resilient enough to adjust and restart.  All configuration is injected via ConfigMaps, and you can fine tune those ConfigMaps after installation, and bounce pods as needed.  
 
-Changing these settings is only for advanced users, consult with Black Duck Support if you have any questions!
+Changing these settings is only for advanced users; consult with Black Duck Support if you have any questions!
 
-**Knobs**
+## Configuration parameters
 
-_**CPU usage**_
+### CPU usage
 
 Each container in a pod can specify the amount of CPU it requests on a node. The Kubernetes scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicores.
 
 CPU usage can be changed by modifying the appropriate value in the ConfigMaps and restarting the containers.  The scanner container is the most likely to benefit from increased CPU availability; this will allow it to scan images more quickly.
 
-_**Memory usage**_
+### Memory usage
 
 By default, a container is able to consume as much memory on the node as possible. In order to improve placement of pods in the cluster, specify the amount of memory required for a container to run. The default memory request is 1.3 Gigabytes. 
 
 Memory usage can be changed by modifying the appropriate value in the ConfigMaps and restarting the containers.
 The scanner container is the most likely container to require additional memory -- if it repeatedly fails to scan images due to memory limitations, it may benefit from increased memory resources.  If very large images need to be scanned (larger than 5 GBs), it may be beneficial to increase memory resources for the scanner containers.
 
-_**Log Level**_
+### Log Level
 
 The default Log level is _'info'_.  This controls the log messages that are produced by each individual OpsSight container.  
 
 Changing the log level to `debug` and restarting each container will cause them to produce additional logging output, which may help in debugging and understanding the OpsSight workflow.
 
-_**Hub Client Timeout of opssight-core container**_
+### Hub Client Timeout of opssight-core container
 
 The default Hub client timeout to talk with the Hub API is _'5 seconds'_.
 
@@ -52,7 +52,7 @@ This is the amount of time which HTTP requests from opssight-core to the Hub are
 
 In some cases, such as when the Black Duck Hub is not in the same cluster as OpsSight, the network connection between opssight-core and the Hub may be slow, causing requests to take longer.  While we recommend ensuring that the connection is fast, if that is impossible, it may be necessary to increase this timeout.  However, treat this with caution -- increasing the timeout may only exacerbate the problem.
 
-_**Hub Client Timeout of opssight-scanner container**_
+### Hub Client Timeout of opssight-scanner container
 
 The default Hub client timeout to download the scan client is _'120 seconds'_.
 
@@ -60,7 +60,7 @@ The opssight-scanner containers bootstrap themselves by downloading a scan clien
 
 This setting controls the amount of time the HTTP request is allowed to take before it is automatically canceled and treated as an error.  This option may be changed by editing the ConfigMap and restarting the opssight-scanner pods.
 
-_**Concurrent scan limit**_
+### Concurrent scan limit
 
 The default concurrent scan limit is _'7'_.  This controls the maximum number of concurrent scans that OpsSight will perform, in order to prevent the Hub from being overloaded.
 
@@ -68,7 +68,7 @@ If the Hub that OpsSight is using is very performant, this number may be increas
 
 This option may be changed by editing the ConfigMap and restarting the opssight-core pod.
 
-_**OpenShift Internal Docker Registry**_
+### OpenShift Internal Docker Registry
 
 This option only applies to OpenShift clusters.
 
