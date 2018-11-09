@@ -1,8 +1,8 @@
-# How to parse the OpsSight Core data model
+## How to parse the OpsSight Core data model
 
-OpsSight can be used to rapidly obtain a large segment of your vulnerability data across your entire data center by parsing Perceptor data, which is served as an API resource.  
+The Perceptor component of OpsSight provides an API resource that can be used to rapidly obtain vulnerability data from across your entire data center. 
 
-In this page, we'll walk through a simple 'cut and paste' example script which can rapidly aggregate all your vulnerability data, without needing to log into the Hub.  Make sure you install [jq] first if you haven't already (https://github.com/stedolan/jq/wiki/Installation). If you need help on OS X, you can easily just use `brew install jq`.
+This page walks through a simple 'cut and paste' example script that can rapidly aggregate all your vulnerability data, without needing to log into Black Duck.  Make sure you install [jq] first if you haven't already (https://github.com/stedolan/jq/wiki/Installation). If you need help on macOS, you can easily just use `brew install jq`.
 
 ```
 #!/bin/bash
@@ -54,7 +54,6 @@ done
 
 exit 0
 ```
-
 
 ## Details
 
