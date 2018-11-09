@@ -23,9 +23,9 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
 
 - Download the OpsSight connector installer from [here](https://github.com/blackducksoftware/opssight-connector/releases).
 
-- unzip the files and ```cd install/secured-registry```
+- Unzip the files and ```cd install/secured-registry```
 
-- Run Black Duck installer
+- Run Black Duck installer:
   ```
   ./install.sh <<OPERATOR_NAMESPACE>> <<BLACKDUCK_REGISTRATION_KEY>> <<BLACKDUCK_OPERATOR_VERSION>>
   ```
