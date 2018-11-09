@@ -52,10 +52,10 @@ sudo ansible-playbook -i inventory/hosts.localhost playbooks/deploy_cluster.yml
 
 # Testing on other systems
 - OpenShift Origin: Up until opssight 2.0.3, origin was a test target.  However, given the increasingly complex nature of OpenShift installation in 3.10+, OpenShift/Ansible doesn't lend itself to reproducible, automated installation in cloud environments:
- - Node labelling modifications which require re-defining entire node-group topologies for infra. 
- - Dependency on hostname <-> dns equivalence.
- - Moving targets with storage dependencies for ETCD. 
- - GKE: Google's canonical Kubernetes is a great target, but we dont require certification on it explicitly for QA, simply because we *constantly* developer test against it, so its always very well tested.
+- Node labelling modifications which require re-defining entire node-group topologies for infra. 
+- Dependency on hostname <-> dns equivalence.
+- Moving targets with storage dependencies for ETCD. 
+- GKE: Google's canonical Kubernetes is a great target, but we don't require certification on it explicitly for QA, simply because we *constantly* developer test against it, so it's always very well tested.
 
 # Install
 
