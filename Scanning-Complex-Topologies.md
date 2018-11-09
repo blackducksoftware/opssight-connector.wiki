@@ -1,14 +1,20 @@
-Note that this is a very advanced scenario.  Only users very well versed in Kubernetes or Openshift should attempt to modify the scheduling of OpsSight scanners.  This doc page thus does not go into the details of all the necessary Kubernetes concepts (such as affinity scheduling and node labelling), as it is assumed these are well understood by advanced users.
+## Introduction
+
+This page describes how sophisticated modifications can be made to the configuration of OpsSight and of the cluster itself to accommodate unusual cluster topologies.
+
+## Caveats
+
+Note that this page describes very advanced scenarios.  Only users very well versed in Kubernetes or Openshift should attempt to modify the scheduling of OpsSight scanners.  This doc page thus does not go into the details of all the necessary Kubernetes concepts (such as affinity scheduling and node labelling), as it is assumed these are well understood by advanced users.
 
 Also note that, although this document exemplifies how to use scheduling primitives to modify the acquisition of images from special registries, you could use the exact same approach to schedule privileged containers or perceiver pods in special areas, if you have other, similar data center constraints about "where" things are run.
 
-# OpenShift and Kubernetes environments can be carved up into different Fiefdoms.
+## Taints and Tolerations
 
-The addition of taints and tolerations to the cloud native API landscape has allowed individual organizations to modify the locations where certain containers may or may not run.  In doing so, this also may effect what registries certain pods may or may not be able to pull images from, or where certain types of containers may run.
+OpenShift and Kubernetes environments can be carved up into different Fiefdoms. The addition of taints and tolerations to the cloud native API landscape has allowed individual organizations to modify the locations where certain containers may or may not run.  In doing so, this also may affect what registries certain pods may or may not be able to pull images from, or where certain types of containers may run.
 
-# Modifying OpsSight Scheduling Primitives
+## Modifying OpsSight Scheduling Primitives
 
-Lets consider a scenario, wherein:
+Consider the following scenario:
 
 - You have 3 different zones in your data center
 - You know that, in order to successfully pull all the images you're running, you need one scanner running in each of the three zones
