@@ -24,6 +24,7 @@
 
 - [[Common Configuration Tasks]]
 - [[OpsSight Configuration Parameters]]
+- [[Configuring an Ingress Controller]]
 - [[Tuning the Polling Interval]]
 - [[Configuring DB Backups]]
 - [[Using an External DB]]
