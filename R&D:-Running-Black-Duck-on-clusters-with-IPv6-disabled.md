@@ -1,12 +1,10 @@
-Note: This page should be considered obsolete in November 15th, 2018 :).
+Versions of Black Duck previous to version 2018.11.0 did not run in cluster environments where IPv6 was disabled. The root cause of this issue was that Tomcat, a component of Black Duck, malfunctioned when IPv6 was disabled.
 
-** Some tomcat configurations don't like IPv6 being disabled out of the box **
+Black Duck 2018.11.0 has updated Tomcat images that are happy without IPv6 enablement. This is a small patch with a couple of minor YAML modifications, and the CRD for creation is below.
 
-Black Duck 2018.11.0 has updated Tomcat images that are happy without IPv6 enablement. This is a small patch with a couple of minor YAML modifications, and the CRD for creation is below. If you aren't willing to upgrade your Black Duck instance to 2018.11.0, you can follow the directions below to run in clusters that have IPv6 disabled.
+If you aren't willing to upgrade your Black Duck instance to 2018.11.0 but need to run where IPv6 is disabled, you can follow the directions, below.
 
-The containers referenced herein really are only for POCs or customers wanting to experiment with the 'latest' IPv6 changes.
-
-There are (unreleased) containers which can be run which support IPv6 addresses.  As a convenience for customers that want to try these and validate their production readiness for clusters which disable IPv6.
+Note: The containers referenced herein really are only for POCs or customers wanting to experiment with the 'latest' IPv6 changes. There are (unreleased) containers which can be run which support IPv6 addresses.  As a convenience for customers that want to try these and validate their production readiness for clusters which disable IPv6.
 
  
 ```
