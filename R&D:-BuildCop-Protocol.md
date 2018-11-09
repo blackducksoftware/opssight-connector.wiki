@@ -22,7 +22,7 @@ During a test, a hub is deployed using the Blackduck Operator and then torn down
 
 # BuildCop notes:
 
-- 11/9: Blackduck conformance test broke due to a bug where the hub's webserver pod was not able to connect to the jobrunner service. The logs for the pod showed "nginx: [emerg] host not found in upstream "jobrunner" in /etc/nginx/nginx.conf:122".
+- 11/9: Blackduck conformance test broke due to a bug where the hub's webserver pod was not able to connect to the jobrunner service. The logs for the pod showed "nginx: [emerg] host not found in upstream "jobrunner" in /etc/nginx/nginx.conf:122". (Ticket: https://jira.dc1.lan/browse/HUB-17629)
 
 - 11/6, 11/7: Blackduck conformance test broke due to failing to login to the cluster. This happens occasionally and is being looked into by IT. 
 
