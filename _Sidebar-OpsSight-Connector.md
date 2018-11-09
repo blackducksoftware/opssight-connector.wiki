@@ -49,3 +49,5 @@
 - [[OpsSight Container Scanning Targets]]
 - [[OpsSight Feature Requests]]
 - [[OpsSight Security Model]]
+- [[Testing an OpsSight Release]]
+
