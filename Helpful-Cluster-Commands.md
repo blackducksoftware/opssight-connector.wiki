@@ -12,7 +12,7 @@ To show why a container won't schedule:
 
 `kubectl get pods -o yaml -n <namespace>` 
 
-- To delete a Black Duck instance:
+To delete a Black Duck instance:
 
 `kubectl delete hub <namespace> ; kubectl delete ns <namespace>`
 
