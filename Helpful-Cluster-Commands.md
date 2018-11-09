@@ -1,18 +1,18 @@
 This page contains a number of commands that you mind find useful when working with the Black Duck operator.
 
-To print images for a Black Duck deployment:
+**To print images for a Black Duck deployment:**
 
 `kubectl get pods -n <namespace> -o yaml | grep image | grep -v Pull`
 
-To show if any containers are pending:
+**To show if any containers are pending:**
 
 `kubectl describe <pod> -n <namespace>`
 
-To show why a container won't schedule:
+**To show why a container won't schedule:**
 
 `kubectl get pods -o yaml -n <namespace>` 
 
-To delete a Black Duck instance:
+**To delete a Black Duck instance:**
 
 `kubectl delete hub <namespace> ; kubectl delete ns <namespace>`
 
