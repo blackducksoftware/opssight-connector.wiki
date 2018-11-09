@@ -21,17 +21,26 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
   - The above command will prompt for the password. Provide the password and hit enter and make sure that a "Login Succeeded" message displays in the console.
   - Once the Docker login is successful, make sure that "registry.connect.redhat.com" Docker registry is added to the Docker configuration.
 
-- Run OpsSight Connector's installer with 
-  - `-c` option, which sets the container's parent registry
-  - `--rhcc` option, which enables the Red Hat Container Catalog (RHCC)
-  - `-D` option, which sets the Docker configuration path (default: ~/.docker/config.json)
-  - `-v` option, which sets the version of the OpsSight Connector you wish to install from RHCC
+- Download the OpsSight connector installer from [here](https://github.com/blackducksoftware/opssight-connector/releases)
+
+- unzip the files and ```cd install/secured-registry```
+
+- Run Black Duck installer
   ```
-  ./install.sh --prompt -c "registry.connect.redhat.com" --rhcc -D "~/.docker/config.json" -v "2.0.1-5"
+  ./install.sh <<OPERATOR_NAMESPACE>> <<BLACKDUCK_REGISTRATION_KEY>> <<BLACKDUCK_OPERATOR_VERSION>>
   ```
   **Note:** 
-  During the installation, 
+  During the Black Duck Operator installation, 
   - Generic file-based secret will be created using the Docker configuration file (which contains the Red Hat Container registry credentials). 
-  - The above secret will be linked to Protoform and Scanner service account. 
-  - The linking of secret to Protoform service account provides the ability to the pod to download the RHCC images
-  - The linking of secret to Perceptor Scanner service account provides the ability to scan the RHCC images
+  - The above secret will be linked to ```blackduck-operator``` and ```default``` service account. 
+  - The linking of secret to service accounts provides the ability to the pod to download the RHCC images
+
+- Run OpsSight Connector installer
+  ```
+  ./install-opssight.sh <<OPSSIGHT_NAMESPACE>> "<<DOCKER_CONFIGURATION_JSON_PATH>>"
+  ```
+  **Note:** 
+  During the OpsSight installation, 
+  - Generic file-based secret will be created using the Docker configuration file (which contains the Red Hat Container registry credentials). 
+  - The above secret will be linked to ```default```, ```opssight-processor``` and ```opssight-scanner``` service account. 
+  - The linking of secret to service accounts provides the ability to the pod to download the RHCC images
