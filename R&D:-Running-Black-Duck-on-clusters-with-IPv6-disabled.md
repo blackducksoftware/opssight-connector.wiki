@@ -1,12 +1,10 @@
-# This page should be considered obsolete in November 15th, 2018 :).
+Note: This page should be considered obsolete in November 15th, 2018 :).
 
-** Some tomcat configurations don't like ipv6  being disabled out of the box **
+** Some tomcat configurations don't like IPv6 being disabled out of the box **
 
-The blackduck hub recently has updated our tomcat images so that they are happy without ipv6 enablement.  This is a small patch with a couple of minor yaml modifications, and the CRD for creation is below. 
+Black Duck 2018.11.0 has updated Tomcat images that are happy without IPv6 enablement. This is a small patch with a couple of minor YAML modifications, and the CRD for creation is below. If you aren't willing to upgrade your Black Duck instance to 2018.11.0, you can follow the directions below to run in clusters that have IPv6 disabled.
 
-** Note this is not released yet **
-
-The containers referenced herein aren'tin an official release, and really are only for POCs or customers wanting to experiment with the 'latest' ipv6 changes.
+The containers referenced herein really are only for POCs or customers wanting to experiment with the 'latest' IPv6 changes.
 
 There are (unreleased) containers which can be run which support IPv6 addresses.  As a convenience for customers that want to try these and validate their production readiness for clusters which disable IPv6.
 
@@ -61,4 +59,4 @@ There are (unreleased) containers which can be run which support IPv6 addresses.
 }
 ```
 
-Thanks to Jason and our pivotal partners for helping us test this !
+Thanks to our Pivotal partners for helping test this.
