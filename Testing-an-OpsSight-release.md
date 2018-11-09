@@ -1,6 +1,6 @@
-# Test plan for OpsSight
+# Setting up a test environment
 
-### Minishift OCP compatibility test:
+## Minishift OCP compatibility test:
 
 Download the latest openshift-cdk from:
 https://developers.redhat.com/products/cdk/hello-world/
@@ -29,7 +29,7 @@ minishift ssh, then sudo su... At which point you can 'oc login', into localhost
 ```
 Which effectively makes your developer account an administrative one.
 
-### KubeADM Compatibility test:
+## KubeADM Compatibility test:
 
 Kubeadm based 'real' clusters: These are 'real world' minimal featured scale clusters.
 
