@@ -26,7 +26,7 @@ How do OpenShift 'policies', which OpsSight grants, map to the equivalent Kubern
 
 In Kubernetes pods are given a specific context that defines, for example, what user they run as, or what permissions they have.
 
-Openshift layers SCC's on top of this concept. An `oc policy` command simply adds a role, or a *security context constraint* to a particular user type, so that it can execute with a given *security context*.  
+OpenShift layers SCC's on top of this concept. An `oc policy` command simply adds a role, or a *security context constraint* to a particular user type, so that it can execute with a given *security context*.  
 
 In other words, it is a simple mechanism for associating a service account, which ultimately is associated with a pod that runs, to the permissions API calls that are needed.
 
@@ -75,7 +75,7 @@ Note: Black Duck can't guarantee that OpsSight will work as intended with any ar
 
 ### Security Model Differences
 
-Why are Openshift and Kubernetes security models different if they are built on the same API?  OpenShift has had administrative utilities available since version 3.0, and its ability to manage fine-grained RBAC pre-dates that of Kubernetes.  The convergence of these APIs is a more recent phenomenon.
+Why are OpenShift and Kubernetes security models different if they are built on the same API?  OpenShift has had administrative utilities available since version 3.0, and its ability to manage fine-grained RBAC pre-dates that of Kubernetes.  The convergence of these APIs is a more recent phenomenon.
 
 ### OpsSight RBAC constructs
 
