@@ -57,7 +57,7 @@ sudo ansible-playbook -i inventory/hosts.localhost playbooks/deploy_cluster.yml
 - Moving targets with storage dependencies for ETCD. 
 - GKE: Google's canonical Kubernetes is a great target, but we don't require certification on it explicitly for QA, simply because we *constantly* developer test against it, so it's always very well tested.
 
-# Install
+# Installing OpsSight release candidates
 
 ## Acquiring and testing a release candidate
 
