@@ -27,6 +27,7 @@
 - [[Tuning the Polling Interval]]
 - [[Configuring DB Backups]]
 - [[Using an External DB]]
+- [[Scanning Complex Topologies]]
 
 ## Usage
 
