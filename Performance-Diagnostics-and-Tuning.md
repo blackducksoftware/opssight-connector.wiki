@@ -1,34 +1,34 @@
-# What is "large scale" for the Hub?
+## What is "large scale" for Black Duck?
 
-Black Duck's Hub is used by customers to scan anywhere from 1 project to 1000s of projects. 
+Black Duck is used by customers to scan anywhere from 1 project to 1000s of projects. 
 
-Since the Hub's data is relationally managed, there are some instances where you might want to interact with postgres, to see how its doing.  
+Since Black Duck data is relationally managed, there are some instances where you might want to interact with pPostgres, to see how its doing.  
 
 This is an advanced topic - if you're not comfortable with performance tuning relational databases, you might be better off contacting Black Duck support for direct assistance.
 
-# Black Duck Hub is heavily reliant on Postgres
+## Black Duck is heavily reliant on Postgres
 
 When running OpsSight at large scales, you'll want to tune a few things:
 - scan services
 - jobrunner services
 - postgres parameters and cores
 
-In general, you'll first want to poke around in the Hub, and then, if you think there's a problem in the database, you can check your postgres database.
+In general, you'll first want to check your postgres database for performance bottlenecks.
 
-# How should I tune postgres for high performance? 
+## How should I tune postgres for high performance? 
 
-The simplest thing to set initially is to make sure your `shared_buffers` to 25% of your total system RAM.  Its default is generally lower.  You also may want to either limit or increase the total number of connections postgres allows.  If you have lots of jobrunners, you might end up getting 100s of connections to your database, which may not scale well in terms of whther or not your postgres instance can handle it.
+The simplest thing to set initially is to make sure your `shared_buffers` to 25% of your total system RAM.  Its default is generally lower.  You also may want to either limit or increase the total number of connections postgres allows.  If you have lots of jobrunners, you might end up getting 100s of connections to your database, which may not scale well in terms of whether or not your postgres instance can handle it.
 
 In our experience, even with a postgres that has several cores, reducing the query load is a better performance optimization then increasing the hardware specification.
 
-# Where should I look to tell how my Hub is doing?
+## Where should I look to tell how Black Duck is doing?
 
 - If the dashboard is routinely taking more then 45 seconds to load.
 - Several or all jobs that are running do not seem to be making progress, based on log data or based on the progress meters in the Hub UI.
 
-# How can I know if my database is oversubscribed?
+## How can I know if my database is oversubscribed?
 
-## Using just a terminal
+### Using just a terminal
 
 An easy place to start is by exec'ing into your postgres (if you are in a container, use `kubectl exec` to create a `/bin/sh` shell).  From there, run `top` and take a look at a few parameters.
 
@@ -38,7 +38,7 @@ An easy place to start is by exec'ing into your postgres (if you are in a contai
 
 If any of these are true, you can assume that your database needs more resources in one way or other.  To dive deeper, read on.
 
-## Using raw SQL
+### Using raw SQL
 
 You can quickly get a sense of what queries are taking a long time by running: 
 
@@ -50,7 +50,7 @@ If you see that any queries are taking more then 20 minutes to run, you can send
 
 ## Using PGHero
 
-PGHero is one of the easist tools to use to get a quick view of what might be slow.
+PGHero is one of the easiest tools to use to get a quick view of what might be slow.
 
 ![pghero](https://github.com/blackducksoftware/opssight-connector/raw/master/docs/images/pghero.png)
 
