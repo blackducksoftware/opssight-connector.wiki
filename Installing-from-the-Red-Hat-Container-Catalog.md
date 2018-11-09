@@ -30,17 +30,17 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
   ./install.sh <<OPERATOR_NAMESPACE>> <<BLACKDUCK_REGISTRATION_KEY>> <<BLACKDUCK_OPERATOR_VERSION>>
   ```
   **Note:** 
-  During the Black Duck Operator installation, 
+  During the Black Duck Operator installation: 
   - Generic file-based secret will be created using the Docker configuration file (which contains the Red Hat Container registry credentials). 
-  - The above secret will be linked to ```blackduck-operator``` and ```default``` service account. 
-  - The linking of secret to service accounts provides the ability to the pod to download the RHCC images
+  - The above secret will be linked to the ```blackduck-operator``` and ```default``` service accounts. 
+  - The linking of secret to service accounts gives the pod the ability to download the RHCC images.
 
-- Run OpsSight Connector installer
+- Run OpsSight Connector installer:
   ```
   ./install-opssight.sh <<OPSSIGHT_NAMESPACE>> "<<DOCKER_CONFIGURATION_JSON_PATH>>"
   ```
   **Note:** 
-  During the OpsSight installation, 
+  During the OpsSight installation: 
   - Generic file-based secret will be created using the Docker configuration file (which contains the Red Hat Container registry credentials). 
-  - The above secret will be linked to ```default```, ```opssight-processor``` and ```opssight-scanner``` service account. 
-  - The linking of secret to service accounts provides the ability to the pod to download the RHCC images
+  - The above secret will be linked to the ```default```, ```opssight-processor``` and ```opssight-scanner``` service accounts. 
+  - The linking of secret to service accounts gives the pod the ability to download the RHCC images.
