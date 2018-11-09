@@ -42,9 +42,10 @@
 - [[Using Metrics for Troubleshooting]]
 - [[Image Starvation]]
 
-## Collaboration
+## Development
 
 - [[Collaboration]]
 - [[Custom Image Getters]]
 - [[OpsSight Container Scanning Targets]]
 - [[OpsSight Feature Requests]]
+- [[OpsSight Security Model]]
