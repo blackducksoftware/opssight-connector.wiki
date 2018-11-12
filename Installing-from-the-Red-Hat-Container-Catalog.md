@@ -18,8 +18,10 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
   ```
   docker login -u <<RED_HAT_CUSTOMER_PORTAL_USER_ID>> registry.connect.redhat.com
   ```
-  - The above command will prompt for the password. Provide the password and hit enter and make sure that a "Login Succeeded" message displays in the console.
-  - Once the Docker login is successful, make sure that "registry.connect.redhat.com" Docker registry is added to the Docker configuration.
+
+- The above command will prompt for the password. Provide the password and hit enter and make sure that a "Login Succeeded" message displays in the console.
+
+Note: Once the Docker login is successful, the "registry.connect.redhat.com" Docker registry will be added to the Docker configuration. You can verify this by opening the .docker/config.json file, which should exist your user directory.
 
 - Download the OpsSight connector installer from [here](https://github.com/blackducksoftware/opssight-connector/releases).
 
