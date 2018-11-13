@@ -21,7 +21,7 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
 
 - The above command will prompt for the password. Provide the password and hit enter and make sure that a "Login Succeeded" message displays in the console.
 
-  **Note**: Once the Docker login is successful, the "registry.connect.redhat.com" Docker registry will be added to the Docker configuration. You can verify this by opening the .docker/config.json file, which should exist your user directory.
+  **Note**: Once the Docker login is successful, the "registry.connect.redhat.com" Docker registry will be added to the Docker configuration. You can verify this by opening the ".docker/config.json" file, which should exist your user directory.
   ```
   {
         "auths": {
@@ -38,7 +38,8 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
 
 - Run Black Duck installer:
   ```
-  ./install.sh <<OPERATOR_NAMESPACE>> <<BLACKDUCK_REGISTRATION_KEY>> <<BLACKDUCK_OPERATOR_VERSION>>
+  cd operator
+  ./install.sh --registration-key <<BLACKDUCK_REGISTRATION_KEY>> --docker-config <<DOCKER_CONFIGURATION>>
   ```
   **Note:** 
   During the Black Duck Operator installation: 
@@ -48,7 +49,8 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
 
 - Run OpsSight Connector installer:
   ```
-  ./install-opssight.sh <<OPSSIGHT_NAMESPACE>> "<<DOCKER_CONFIGURATION_JSON_PATH>>"
+  cd opssight
+  ./install-opssight.sh --docker-config <<DOCKER_CONFIGURATION>>
   ```
   **Note:** 
   During the OpsSight installation: 
