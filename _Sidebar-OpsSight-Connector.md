@@ -27,6 +27,7 @@
 - [[Configuring an Ingress Controller]]
 - [[DB Config: DB Backups]]
 - [[DB Config: External Databases]]
+- [[DB Config: Persistent Storage]]
 - [[Scanning Complex Topologies]]
 - [[Tuning the Polling Interval]]
 
