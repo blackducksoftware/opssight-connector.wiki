@@ -25,10 +25,10 @@
 - [[Common Configuration Tasks]]
 - [[OpsSight Configuration Parameters]]
 - [[Configuring an Ingress Controller]]
-- [[Tuning the Polling Interval]]
 - [[DB Config: DB Backups]]
-- [[Using an External DB]]
+- [[DB Config: External Databases]]
 - [[Scanning Complex Topologies]]
+- [[Tuning the Polling Interval]]
 
 ## Usage
 
