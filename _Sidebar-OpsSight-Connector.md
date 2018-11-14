@@ -26,7 +26,7 @@
 - [[OpsSight Configuration Parameters]]
 - [[Configuring an Ingress Controller]]
 - [[Tuning the Polling Interval]]
-- [[Configuring DB Backups]]
+- [[DB Config: DB Backups]]
 - [[Using an External DB]]
 - [[Scanning Complex Topologies]]
 
