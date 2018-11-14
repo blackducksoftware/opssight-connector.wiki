@@ -1,6 +1,8 @@
-## A list of storage volumes that must be replaced in the Hub for production deployments.
+## Replacing emptyDir with Persistent Storage
 
-The following lists the `emptyDir` stanzas that you will replace with persistentVolumeClaim, HostPath, or other Volume types before deploying the Hub to production.
+By default, the Black Duck installation will create containers that use "[emptyDir](https://kubernetes.io/docs/concepts/storage/volumes/#emptydir)" for storage.  emptyDir persists for a pod as long as it runs on a node, but if the pod is removed from node, then the data in emptyDir is deleted.
+
+You can replace emptyDir with persistentVolumeClaim, HostPath, or other Volume types to provide your Black Duck instance with persistent storage.  The following containers would need to be modified to give them persistent storage:
 
 ```
 postgres-persistent-vol 100G (or more, talk to support if you have large scan volumes)
@@ -15,9 +17,11 @@ dir-authentication 100M
 
 If you are well-versed in Kubernetes storage, you can use the above as a guideline and easily setup storage for these emptyDir volumes on your own.  If not, or if you simply need a refresher on how Kubernetes volumes and PVCs work, read on.
 
-# Example: Configuring persistent storage for OpsSight's CFSSL container in a production scenario
+# Example
 
-In this article, we will present two examples of how to use persistent storage for cloud native environments with OpsSight.  One with dynamic storage, and one with NFS based storage.
+The following describes how to configure persistent storage for the CFSSL container in a production scenario.
+
+In this article, we will present two examples of how to use persistent storage for cloud native environments with OpsSight.  One with with NFS based storage and one with dynamic storage.
 
 ### Example of attaching an NFS PVC
 
@@ -113,9 +117,9 @@ Further down the configuration YAML file - in the same service stanza - there sh
 
 Ensure that the VOLUME_NAME here in the volume mount section matches the VOLUME_NAME in the previous step. They must match, as it is this common VOLUME_NAME that associates the claim with the mount. If they don't match, change VOLUME_NAME here to match the name you used in the previous step.
 
-# Before you install the Hub
+## Verifying Success
 
-Now, when you create your Hub containers, you should see that each one of your pods schedules with attached storage.  To make sure your PVCs are correctly working, you should see something like this:
+After making this configuration and starting your Black Duck containers, you should see that each one of your pods schedules with attached storage.  To make sure your PVCs are correctly working, you should see something like this:
 
 ```
 [19:30:49] training:hub git:(master*) $ kubectl get pvc -n myhub
