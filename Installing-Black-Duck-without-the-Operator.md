@@ -1,23 +1,30 @@
 ## Introduction
 
-Synopsys provides the **Synopsys Operator** to simplify the deployment of Black Duck software in Kubernetes and OpenShift clusters.  In adition to 
+Synopsys provides the **Synopsys Operator** to simplify the deployment of Black Duck software in Kubernetes and OpenShift clusters.  In addition to deploying software, the Synopsys Operator also monitors and maintains the state of the software it deploys.
+
+If you would like to install Black Duck software without having the Synopsys Operator installed in your cluster (perhaps because you don't want the Operator monitoring and maintaining state), then there is a process you can follow.  The process is complex, but not impossible.  In short, you can install the Operator in a temporary local environment (for example, minikube or minishift), extract configuration information from it, then use this configuration information to bootstrap software installations in your cluster.
+
+The steps below describe this procedure.
+
 ## Procedure
 
-Although it is very complicated to install and run Black Duck without the operator, it is not impossible.  IF you want to run Black Duck on your cluster without the operator running on your cluster, you can do the following.
+1) Pick a temporary sandbox Kubernetes environment.
 
-1) Pick a sandbox kubernetes environment.
+The first step is installing a local copy of minishift or minikube.  On a Mac this can be as easy as `brew cask install minikube`, or you can run `minishift`.  These products run on any operating system: Windows, Mac, or Linux.  If you need a recommendation on how to set one up, contact Black Duck support,  or simply read kubernetes.io/docs/setup/minikube.
 
-On a Mac this can be as easy as `brew cask install minikube`, or you can run `minishift`.  These products run on any operating system: Windows, Mac, or Linux.  If you need a recommendation on how to set one up, contact Black Duck support,  or simply read kubernetes.io/docs/setup/minikube .
+2) Run the Synopsys Operator on it.
 
-2) Run the blackduck operator on it.
+Follow the directions as you normally would to install the Operator, and then install a Black Duck instance.  Make sure your cluster has at least enough memory to provision postgres, and then wait for at least 2 pods to show up, some may be in a state of `Pending`.
 
-Follow the directions as you normally would to install the operator, and then install a Black Duck instance.  Make sure your cluster has at least enough memory to provision postgres, and then wait for at least 2 pods to show up, some may be in a state of `Pending`.
+3) Export your YAML artifacts.
 
-3) Export your yaml artifacts.
+In your sandbox environment, collect your configuration information with the following command:
+`kubectl get deployments,secrets,configmap -o yaml -n jason-test --export=true > createme.yaml` 
 
-Run `kubectl get deployments,secrets,configmap -o yaml -n jason-test --export=true > createme.yaml`.  
+4) Import this configuration into your production cluster.
 
-4) Run `kubectl create -f createme.yaml` on your cluster.
+In your actual production cluster, run the following command:
+`kubectl create -f createme.yaml`
 
 5) Exec into your postgres pod, and run the following SQL create script in your postgres database:
 
@@ -49,7 +56,7 @@ ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT ALL PRIVILEGES ON SEQUENCES TO b
 \c bdio
 GRANT ALL PRIVILEGES ON DATABASE bdio TO blackduck_user;
 ```
-And finally, set passwords for your blackduck, and blackduck_users.  Replace the X's below with the default password you used when you installed the operator (note: this is input to the operator installation script which you ran).
+And finally, set passwords for your blackduck, and blackduck_users.  Replace the X's below with the default password you used when you installed the Operator.
 
 ```
 ALTER USER blackduck SET PASSSWORD XXXXX
