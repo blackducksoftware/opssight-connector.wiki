@@ -1,4 +1,7 @@
-# The blackduck operator isn't required to run on your cluster to install Black Duck.
+## Introduction
+
+Synopsys provides the **Synopsys Operator** to simplify the deployment of Black Duck software in Kubernetes and OpenShift clusters.  In adition to 
+## Procedure
 
 Although it is very complicated to install and run Black Duck without the operator, it is not impossible.  IF you want to run Black Duck on your cluster without the operator running on your cluster, you can do the following.
 
