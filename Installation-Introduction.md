@@ -52,7 +52,7 @@ Each step is described, below.
 
 The Black Duck Operator assists in the deployment and management of Black Duck software in cloud-native environments. It is highly recommended that you install the OpsSight Connector using the Black Duck Operator.
 
-To learn more about the Black Duck Operator, go to [[Black Duck Operator]].
+To learn more about the Black Duck Operator, go to the [[Black Duck Operator Introduction]].
 
 To install the Black Duck Operator, go to [[Black Duck Operator Installation]].
 
