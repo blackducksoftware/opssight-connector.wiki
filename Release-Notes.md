@@ -1,5 +1,6 @@
 ## Version 2.1.0
 *October 2018*
+* Added support for Kuberenetes 1.12.
 * Introduced namespace scanning filter, which limits scanning to namespaces with specified labels
 * Introduced Black Duck Operator, which leverages Custom Resource Definitions (CRDs) to simplify deployment and management of Black Duck components 
 * Ability to distribute OpsSight data across multiple Black Duck instances for improved scalability
