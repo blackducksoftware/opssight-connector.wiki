@@ -8,11 +8,11 @@ Please ensure that you have met the following prerequisites before continuing wi
 
 ### Cluster Requirements
 
-The OpsSight Connector supports only Kubernetes and Red Hat OpenShift.  The prerequisites for each cluster type are given, below.
-
-Note: To determine whether your cluster's implementation is "conformant", consider using the [Heptio Sonobuoy Scanner](https://scanner.heptio.com/).
+The OpsSight Connector supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
 
 Note: To determine whether your cluster's version is supported, check out the OpsSight Connector [[Release Notes]].
+
+Note: If you have questions about whether your cluster's implementation is "conformant", consider using the [Heptio Sonobuoy Scanner](https://scanner.heptio.com/).
 
 #### Kubernetes
 
@@ -37,44 +37,25 @@ To install the OpsSight Connector in an OpenShift cluster, you must have:
 
 To function, the OpsSight Connector requires a **Black Duck instance**, and an associated **Black Duck license key**.
 
-You can *install* the OpsSight Connector before your Black Duck instance is operational, but the OpsSight Connector won't be functional until it discovers a Black Duck instance to connect to.
+You can install the OpsSight Connector before your Black Duck instance is operational, but the OpsSight Connector won't be functional until it discovers a Black Duck instance to connect to.
 
 ## Installation Procedure
 
+There are only three steps to getting the OpsSight Connector installed in a fresh cluster:
+1. Install the Black Duck Operator
+1. Install the OpsSight Connector
+1. Install a Black Duck server
+
+Each step is described, below.
+
+### Black Duck Operator
+
+The Black Duck Operator assists in the deployment and management of Black Duck software in cloud-native environments. It is highly recommended that you install the OpsSight Connector using the Black Duck Operator.
+
+To install the Black Duck Operator, go to [[Black Duck Operator Installation]].
+
+### OpsSight Connector
+
+### Black Duck Server
 
 
-#### Option 2) Learn about OpsSight by deploying it right now, and iterate your deployment into production.so you can evaluate the product and how it fits in with your production needs, and how you need to evolve your configuration.
-
-
-Just do a few simple replacements to the commands below (i.e. swap out "openshift" with "kube" if your running kubernetes, replace the registration key with your hub registration key), and your off to the races with *the blackduck operator* as well as *the opssight connector*.  Note these directions can also be used to run the *blackduck operator* without running the connector product.
- 
-```
-git clone -b release-2.1.0 --single-branch https://github.com/blackducksoftware/opssight-connector.git
-cd opssight-connector/install/openshift
-./install.sh blackduck-operator my-blackduck-reg-key 2.1.0
-```
-After the operator is installed, you can create an opssight installation:
-```
-kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-
-2.1.0/examples/opssight_with_min_parameter.yaml
-```
-And then, create a blackduck instance:
-```
-kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/hub_no_backup.yaml
-```
-
-or 
-
-```
-$: oc login https://<your-openshift-cluster>
- 
-$: git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
- 
-$: cd opssight-connector/install/openshift
- 
-$: install.sh blackduck-operator <your-blackduck-license> 2.1.0
-     
-$: oc create -f ../../examples/hub_no_backup.yaml
- 
-$: oc create -f ../../examples/opssight_with_min_parameter.yaml
-```
