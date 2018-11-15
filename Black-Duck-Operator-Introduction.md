@@ -16,3 +16,7 @@ kubectl get opssights
 (Replace 'kubectl' with 'oc' if using OpenShift.)
 
 The Black Duck Operator runs as a single container in your cluster.
+
+## Installing the Black Duck Operator
+
+To learn how to install the Black Duck Operator, go to [[Black Duck Operator Installation]].
