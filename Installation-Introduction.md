@@ -11,6 +11,7 @@ Please ensure that you have met the following prerequisites before continuing wi
 The OpsSight Connector supports only Kubernetes and Red Hat OpenShift.  The prerequisites for each cluster type are given, below.
 
 Note: To determine whether your cluster's implementation is "conformant", consider using the [Heptio Sonobuoy Scanner](https://scanner.heptio.com/).
+
 Note: To determine whether your cluster's version is supported, check out the OpsSight Connector [[Release Notes]].
 
 #### Kubernetes
