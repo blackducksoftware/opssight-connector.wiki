@@ -11,7 +11,7 @@
 ## Installation
 
 - [[Installation Introduction]]
-- [[Black Duck Operator]]
+- [[Black Duck Operator Introduction]]
 - [[OpsSight Quick Start Guide]]
 - [[Installing OpsSight]]
 - [[OpsSight Connector Installation Guide]]
