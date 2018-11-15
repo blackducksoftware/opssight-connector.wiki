@@ -4,6 +4,7 @@
 - [[Before You Begin]]
 - [[Overview]]
 - [[Component Architecture]]
+- [[Black Duck Operator Introduction]]
 - [[Release Notes]]
 - [[Contact Us]]
 - [Official Customer Docs](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/8355864/Black+Duck+OpsSight)
@@ -11,7 +12,7 @@
 ## Installation
 
 - [[Installation Introduction]]
-- [[Black Duck Operator Introduction]]
+- [[Black Duck Operator Installation]]
 - [[OpsSight Quick Start Guide]]
 - [[Installing OpsSight]]
 - [[OpsSight Connector Installation Guide]]
