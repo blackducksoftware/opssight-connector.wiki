@@ -20,6 +20,7 @@ To install the OpsSight Connector in a Kubernetes cluster, you must have:
 - a supported, conformant Kubernetes cluster
 - a correctly-configured `kubectl` client that is able to talk to the cluster with administrator credentials
 - a user with `cluster-admin` rights (the ability to create ClusterRoleBinding objects) in the namespace you are installing OpsSight in
+  
   Note: For Kubernetes 1.9+ users, you may have to modify the `install/common/rbac.yaml.sh` files to use `apiVersion: rbac.authorization.k8s.io/v1`, instead of `apiVersion: rbac.authorization.k8s.io/v1beta1`, since v1beta1 APIs may not work in certain newer clusters.
 
 #### OpenShift
@@ -28,6 +29,7 @@ To install the OpsSight Connector in an OpenShift cluster, you must have:
 - a supported, conformant OpenShift cluster
 - a correctly-configured `oc` client that is able to talk to the cluster with administrator credentials
 - a user with the `cluster admin` role
+  
   An example of how to add this role to an existing user would be:
   `oc login -u system:admin oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
 
