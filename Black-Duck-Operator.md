@@ -187,3 +187,43 @@ spec:
   # Configuration secret
   secretName: blackduck-secret # OpsSight configuration secret
 ```
+
+
+More data:
+
+
+#### Option 2) Learn about OpsSight by deploying it right now, and iterate your deployment into production.so you can evaluate the product and how it fits in with your production needs, and how you need to evolve your configuration.
+
+
+Just do a few simple replacements to the commands below (i.e. swap out "openshift" with "kube" if your running kubernetes, replace the registration key with your hub registration key), and your off to the races with *the blackduck operator* as well as *the opssight connector*.  Note these directions can also be used to run the *blackduck operator* without running the connector product.
+ 
+```
+git clone -b release-2.1.0 --single-branch https://github.com/blackducksoftware/opssight-connector.git
+cd opssight-connector/install/openshift
+./install.sh blackduck-operator my-blackduck-reg-key 2.1.0
+```
+After the operator is installed, you can create an opssight installation:
+```
+kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-
+2.1.0/examples/opssight_with_min_parameter.yaml
+```
+And then, create a blackduck instance:
+```
+kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/hub_no_backup.yaml
+```
+
+or 
+
+```
+$: oc login https://<your-openshift-cluster>
+ 
+$: git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
+ 
+$: cd opssight-connector/install/openshift
+ 
+$: install.sh blackduck-operator <your-blackduck-license> 2.1.0
+     
+$: oc create -f ../../examples/hub_no_backup.yaml
+ 
+$: oc create -f ../../examples/opssight_with_min_parameter.yaml
+```
