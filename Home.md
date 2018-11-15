@@ -22,3 +22,6 @@ Unless otherwise specified, this Developers' Guide describes version **2.1.0** o
 
 ## Getting Started
 
+Before you attempt to install, use or contribute to OpsSight, it is highly recommended that you familiarize yourself with the basics of the OpsSight solution and ecosystem. A full list of introductory topics is given in the "Getting Started" sidebar on the right. At the very least, check out the [[Before You Begin]] and [[Overview]] sections.
+
+Once you are ready to install the product, go to the [[Installation Introduction]] page.  From there, check out the Configuration, Usage, Troubleshooting, and Development topics of your choice - all shown in the sidebar. If you have questions, don't hesitate to [[Contact Us]].
