@@ -4,10 +4,6 @@ This page describes how to install the OpsSight solution in your cluster.
 
 ## Prerequisites
 
-Please ensure that you have met the following prerequisites before continuing with the OpsSight Connector installation.
-
-### Cluster Requirements
-
 OpsSight supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
 
 Note: To determine whether your cluster's version is supported, check out the OpsSight Connector [[Release Notes]].
