@@ -8,7 +8,7 @@ Please ensure that you have met the following prerequisites before continuing wi
 
 ### Cluster Requirements
 
-The OpsSight Connector supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
+OpsSight supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
 
 Note: To determine whether your cluster's version is supported, check out the OpsSight Connector [[Release Notes]].
 
@@ -16,7 +16,7 @@ Note: If you have questions about whether your cluster's implementation is "conf
 
 #### Kubernetes
 
-To install the OpsSight Connector in a Kubernetes cluster, you must have:
+To install the OpsSight solution in a Kubernetes cluster, you must have:
 - a supported, conformant Kubernetes cluster
 - a correctly-configured `kubectl` client that is able to talk to the cluster with administrator credentials
 - a user with `cluster-admin` rights (the ability to create ClusterRoleBinding objects) in the namespace you are installing OpsSight in
@@ -25,7 +25,7 @@ To install the OpsSight Connector in a Kubernetes cluster, you must have:
 
 #### OpenShift
 
-To install the OpsSight Connector in an OpenShift cluster, you must have:
+To install the OpsSight solution in an OpenShift cluster, you must have:
 - a supported, conformant OpenShift cluster
 - a correctly-configured `oc` client that is able to talk to the cluster with administrator credentials
 - a user with the `cluster admin` role
@@ -35,7 +35,7 @@ To install the OpsSight Connector in an OpenShift cluster, you must have:
 
 ## Installation Procedure
 
-There are only three steps to getting the OpsSight Connector installed in a fresh cluster:
+There are only three steps to getting OpsSight installed in a fresh cluster:
 1. Install the Black Duck Operator
 1. Install the OpsSight Connector
 1. Install a Black Duck server
