@@ -42,7 +42,7 @@ Note: Before you begin any of the above steps, ensure that you have a Black Duck
 
 Note: Although the OpsSight Connector requires a Black Duck instance, you can install the OpsSight Connector before your Black Duck instance is operational. In this case, the OpsSight Connector will complete successfully but won't be functional until it discovers a Black Duck instance to connect to.
 
-### Black Duck Operator
+#### Black Duck Operator
 
 The Black Duck Operator assists in the deployment and management of Black Duck software in cloud-native environments. It is highly recommended that you install the OpsSight Connector using the Black Duck Operator.
 
@@ -50,8 +50,8 @@ To learn more about the Black Duck Operator, go to the [[Black Duck Operator Int
 
 To install the Black Duck Operator, go to [[Black Duck Operator Installation]].
 
-### OpsSight Connector
+#### OpsSight Connector
 
-### Black Duck Server
+#### Black Duck Server
 
 
