@@ -1,6 +1,6 @@
 ## Introduction
 
-This page describes how to install the OpsSight Connector in your cluster.
+This page describes how to install the OpsSight solution in your cluster.
 
 ## Prerequisites
 
