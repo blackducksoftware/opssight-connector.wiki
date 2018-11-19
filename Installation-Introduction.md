@@ -33,12 +33,6 @@ To install the OpsSight Connector in an OpenShift cluster, you must have:
   An example of how to add this role to an existing user would be:
   `oc login -u system:admin oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
 
-### Other Requirements
-
-To function, the OpsSight Connector requires a **Black Duck instance**, and an associated **Black Duck license key**.
-
-You can install the OpsSight Connector before your Black Duck instance is operational, but the OpsSight Connector won't be functional until it discovers a Black Duck instance to connect to.
-
 ## Installation Procedure
 
 There are only three steps to getting the OpsSight Connector installed in a fresh cluster:
@@ -47,6 +41,10 @@ There are only three steps to getting the OpsSight Connector installed in a fres
 1. Install a Black Duck server
 
 Each step is described, below.
+
+Note: Before you begin any of the above steps, ensure that you have a Black Duck license key. 
+
+Note: Although the OpsSight Connector requires a Black Duck instance, you can install the OpsSight Connector before your Black Duck instance is operational. In this case, the OpsSight Connector will complete successfully but won't be functional until it discovers a Black Duck instance to connect to.
 
 ### Black Duck Operator
 
