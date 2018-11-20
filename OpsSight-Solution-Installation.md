@@ -45,7 +45,7 @@ Note: Before you begin any of the above steps, ensure that you have a Black Duck
 
 #### Synopsys Operator
 
-The Synopsys Operator assists in the deployment and management of Black Duck software in cloud-native environments. Once the Operator is installed, you can leverage it to easily install the OpsSight Connector and the Black Duck server.
+The [Synopsys Operator](https://github.com/blackducksoftware/synopsys-operator) assists in the deployment and management of Black Duck software in cloud-native environments. Once the Operator is installed, you can leverage it to easily install the OpsSight Connector and the Black Duck server.
 
 To learn more about the Synopsys Operator, go to the [[Synopsys Operator Introduction]].
 
