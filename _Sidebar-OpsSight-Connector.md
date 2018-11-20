@@ -12,7 +12,6 @@
 ## Installation
 
 - [[OpsSight Solution Installation]]
-- [[Synopsys Operator Installation]]
 - [[OpsSight Quick Start Guide]]
 - [[Installing OpsSight]]
 - [[OpsSight Connector Installation Guide]]
