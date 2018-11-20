@@ -1,12 +1,3 @@
-# Installing the Synopsys Operator
-
-The Synopsys Operator is part o
-
-```
-git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
-cd opssight-connector/install/<kube or openshift>
-./install.sh blackduck-operator <my-blackduck-reg-key> 2.1.0
-```
 
 
 # Installing Black Duck
