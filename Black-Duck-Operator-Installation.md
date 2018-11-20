@@ -1,6 +1,6 @@
-# Installing the Black Duck Operator
+# Installing the Synopsys Operator
 
-The Black Duck Operator is part of the larger 
+The Synopsys Operator is part o
 
 ```
 git clone -b release-2.1.x --single-branch https://github.com/blackducksoftware/opssight-connector.git
