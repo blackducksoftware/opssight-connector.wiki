@@ -35,7 +35,7 @@ To install the OpsSight solution in an OpenShift cluster, you must have:
 ## Installation Procedure
 
 There are only three steps to getting OpsSight installed in a fresh cluster:
-1. Install the Black Duck Operator
+1. Install the Synopsys Operator
 1. Install the OpsSight Connector
 1. Install a Black Duck server
 
@@ -43,13 +43,13 @@ Each step is described, below.
 
 Note: Before you begin any of the above steps, ensure that you have a Black Duck license key. 
 
-#### Black Duck Operator
+#### Synopsys Operator
 
-The Black Duck Operator assists in the deployment and management of Black Duck software in cloud-native environments. Once the Operator is installed, you can leverage it to easily install the OpsSight Connector and the Black Duck server.
+The Synopsys Operator assists in the deployment and management of Black Duck software in cloud-native environments. Once the Operator is installed, you can leverage it to easily install the OpsSight Connector and the Black Duck server.
 
-To learn more about the Black Duck Operator, go to the [[Black Duck Operator Introduction]].
+To learn more about the Synopsys Operator, go to the [[Synopsys Operator Introduction]].
 
-To install the Black Duck Operator, go to [[Black Duck Operator Installation]].
+To install the Synopsys Operator, go to [[Synopsys Operator Installation]].
 
 #### OpsSight Connector
 
