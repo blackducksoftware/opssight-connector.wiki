@@ -12,7 +12,7 @@
 ## Installation
 
 - [[Installation Introduction]]
-- [[Black Duck Operator Installation]]
+- [[Synopsys Operator Installation]]
 - [[OpsSight Quick Start Guide]]
 - [[Installing OpsSight]]
 - [[OpsSight Connector Installation Guide]]
