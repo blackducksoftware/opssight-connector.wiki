@@ -26,4 +26,4 @@ Before you attempt to install, use or contribute to OpsSight, it is highly recom
 
 ## Installing and Configuring OpsSight
 
-Once you are ready to install the product, go to the [[Installation Introduction]] page.  From there, check out the Configuration, Usage, Troubleshooting, and Development topics of your choice - all shown in the sidebar. If you have questions, don't hesitate to [[Contact Us]].
+Once you are ready to install the product, go to the [[OpsSight Solution Installation]] page.  From there, check out the Configuration, Usage, Troubleshooting, and Development topics of your choice - all shown in the sidebar. If you have questions, don't hesitate to [[Contact Us]].
