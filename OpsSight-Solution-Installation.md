@@ -8,12 +8,13 @@ Note: The "OpsSight solution" in this case refers to the combination of the **Sy
 
 OpsSight supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
 
-
-
 To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must have:
 - A supported, conformant Kubernetes or OpenShift cluster
+
 -- To determine whether your cluster's version is supported, check out the OpsSight Connector [[Release Notes]].
+
 -- If you have questions about whether your cluster's implementation is "conformant", consider using the [Heptio Sonobuoy Scanner](https://scanner.heptio.com/).
+
 - A correctly-configured `kubectl` or `oc` client that is able to talk to the cluster with administrator credentials
 - For Kubernetes users: A user with `cluster-admin` rights (the ability to create ClusterRoleBinding objects) in the namespace you are installing OpsSight in
   
