@@ -1,8 +1,8 @@
 ## Introduction
 
-This page describes how to install the OpsSight solution in your cluster.
+This page describes how to install the OpsSight solution in your cluster. The "OpsSight solution" in this case refers to the combination of the Synopsys Operator, the OpsSight Connector, and the Black Duck server. 
 
-## Prerequisites
+## Cluster Prerequisites
 
 OpsSight supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
 
