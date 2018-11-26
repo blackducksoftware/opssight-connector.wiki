@@ -2,7 +2,7 @@
 
 This page describes how to install an entire OpsSight _solution_ in your cluster.
 
-Note: The "OpsSight solution" in this case refers to the combination of the **Synopsys Operator**, the **OpsSight Connector**, and the **Black Duck** server. 
+Note: The "OpsSight solution" in this case refers to the combination of the [**Synopsys Operator**](https://github.com/blackducksoftware/synopsys-operator), the **OpsSight Connector**, and the **Black Duck** server. 
 
 ## Cluster Prerequisites
 
@@ -40,18 +40,20 @@ Each step is described, below.
 
 Note: Before you begin any of the above steps, ensure that you have a Black Duck license key. 
 
-#### Installing Synopsys Operator
+#### #1 - Installing Synopsys Operator
 
 To install Synopsys Operator, follow the instructions in the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide).
 
-Note: The [Synopsys Operator](https://github.com/blackducksoftware/synopsys-operator) assists in the deployment and management of Black Duck software in cloud-native environments. Once the Operator is installed, you can leverage it to easily install the OpsSight Connector and the Black Duck server. To learn more about the Synopsys Operator, go to the [Synopsys Operator wiki](https://github.com/blackducksoftware/synopsys-operator/wiki).
+Note: The [Synopsys Operator](https://github.com/blackducksoftware/synopsys-operator) assists in the deployment and management of Synopsys software in cloud-native environments. To learn more about the Synopsys Operator, go to the [Synopsys Operator wiki](https://github.com/blackducksoftware/synopsys-operator/wiki).
 
-#### Installing OpsSight Connector
+#### #2 - Installing OpsSight Connector
 
 To install OpsSight Connector, follow the instructions in the [[OpsSight Connector Installation Guide]].
 
 Note: Although the OpsSight Connector requires a Black Duck instance, you can install the OpsSight Connector before your Black Duck instance is operational. In this case, the OpsSight Connector will complete successfully but won't be functional until it discovers a Black Duck instance to connect to.
 
-#### Installing Black Duck
+#### #3 - Installing Black Duck
 
 To install Black Duck, follow the instructions in the [[Black Duck Installation Guide]].
+
+Note: If you prefer to install Black Duck without using Synopsys Operator, see [[Installing Black Duck without the Operator]].
