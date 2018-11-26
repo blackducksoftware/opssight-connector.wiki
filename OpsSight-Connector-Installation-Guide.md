@@ -1,3 +1,19 @@
+# This is how do do a "quick start" opssight connector installation
+
+### OpsSight Connector
+
+After you've installed the operator, you can create a new OpsSight Connector, by using `oc` or `kubectl` to create the following (openshift users, replace `kubectl` with `oc`).
+
+```
+kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/opssight_with_min_parameter.yaml
+```
+
+Note that step 3 can be done with Ephemeral or durable Black Duck instances.  For a very quick start, just use an ephemeral Black Duck instance.  Otherwise, skip to the *Setting up permanent Black Duck instances* section.
+
+
+
+# Below is relevant but needs work
+
 # Configuring the OpsSight Connector
 
 The OpsSight connector in 2.1.0 load-balances scans to different Black Duck instances.
