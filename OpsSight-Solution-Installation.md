@@ -21,7 +21,7 @@ To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must 
   
   Note: For Kubernetes 1.9+ users, you may have to modify the `install/common/rbac.yaml.sh` files to use `apiVersion: rbac.authorization.k8s.io/v1`, instead of `apiVersion: rbac.authorization.k8s.io/v1beta1`, since v1beta1 APIs may not work in certain newer clusters.
 
-- For Kubernetes users: A user with the `cluster admin` role
+- For OpenShift users: A user with the `cluster admin` role
   
   An example of how to add this role to an existing user would be:
 
