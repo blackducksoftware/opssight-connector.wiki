@@ -12,7 +12,6 @@
 
 - [[OpsSight Solution Installation]]
 - [[OpsSight Quick Start Guide]]
-- [[Installing OpsSight]]
 - [[OpsSight Connector Installation Guide]]
 - [[Black Duck Installation Guide]]
 - [[Installing Black Duck without the Operator]]
