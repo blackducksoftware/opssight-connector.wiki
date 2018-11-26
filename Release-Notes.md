@@ -1,3 +1,9 @@
+## Version 2.2.0
+*December 2018 (anticipated)*
+* Improved testing coverage through ["skyfire" automated testing](https://github.com/blackducksoftware/perceptor-skyfire)
+* Moved Synopsys Operator out of OpsSight Connector and into an [independent repo](https://github.com/blackducksoftware/synopsys-operator)
+* Improved documentation
+
 ## Version 2.1.0
 *October 2018*
 * Added support for Kuberenetes 1.12.
@@ -5,7 +11,7 @@
 * Introduced Black Duck Operator, which leverages Custom Resource Definitions (CRDs) to simplify deployment and management of Black Duck components 
 * Ability to distribute OpsSight data across multiple Black Duck instances for improved scalability
 * Added support for Black Duck 5.0
-* Fixed an issue in which images added by SHA (rather than by Tag) are scanned duplicatively
+* Fixed an issue in which images added by SHA (rather than by Tag) are scanned duplicately
 
 ## Version 2.0.3
 *September 2018*
