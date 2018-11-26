@@ -52,6 +52,8 @@ To install OpsSight Connector, follow the instructions in the [[OpsSight Connect
 
 Note: Although the OpsSight Connector requires a Black Duck instance, you can install the OpsSight Connector before your Black Duck instance is operational. Once Black Duck is installed with Synopsys Operator, OpsSight Connector will discover the Black Duck instance and connect to it.
 
+Note: If you want to install OpsSight Connector directly from the Red Hat Container Catalog, see this page: [[Installing OpsSight Connector from the Red Hat Container Catalog]].
+
 #### #3 - Installing Black Duck
 
 To install Black Duck, follow the instructions in the [[Black Duck Installation Guide]].
