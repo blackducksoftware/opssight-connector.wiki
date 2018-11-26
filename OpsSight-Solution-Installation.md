@@ -1,6 +1,6 @@
 ## Introduction
 
-This page describes how to install the OpsSight solution in your cluster.
+This page describes how to install an entire OpsSight _solution_ in your cluster.
 
 Note: The "OpsSight solution" in this case refers to the combination of the **Synopsys Operator**, the **OpsSight Connector**, and the **Black Duck** server. 
 
