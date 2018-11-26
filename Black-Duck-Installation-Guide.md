@@ -1,3 +1,31 @@
+# Latest info - more about an ephemeral Hub install... Needs some work.  
+
+### Ephemeral Black Duck Instance
+
+This page describes how to get up and running quickly with OpsSight. Although these instructions are best suited for creating an evaluation/testing deployment of OpsSight, OpsSight deployed in the manner described below could be modified over time to function in a production environment.
+
+To deploy OpsSight, you must install three components: The Black Duck Operator, the OpsSight Connector, and one or more Black Duck instances (the quick start instructions below will create one Black Duck instance). Once these are are installed, you can customize your OpsSight configuration to suit your needs.
+
+
+Now create a Black Duck instance:
+```
+kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.x/examples/hub_no_backup.yaml
+```
+## Post-installation Configuration
+
+### Fine tune the way you deploy Black Duck
+
+Black Duck can be deployed [using different proxy or certificate settings](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Post-Installation).  These can easily be set up before or after you install your Black Duck instance, whether or not it has started scanning data.
+
+### Setting up permanent Black Duck instances
+
+If you prefer to use persistent Black Duck instances for your data, follow the directions at [Making Hubs Persistent](https://github.com/blackducksoftware/opssight-connector/wiki/2.1.0-Making-Black-Duck-Instances-Persistent) page to create new Black Duck instances.  When you're done setting up Black Duck storage support, you can delete your existing ephemeral Black Duck instances and all your data will be rescanned and backed up in a durable fashion.
+
+As your Black Duck instances fill up with data over time, you can continue creating new ones or delete old ones and recreate them. OpsSight will do the "right thing" and figure out what needs to be rescanned if you lose data.
+
+
+
+
 # Prerequisites
 
 - The ability to provision a Linux cloud or compute infrastructure that runs Docker containers and has at least an allocatable 32GB of memory and 16 cores
