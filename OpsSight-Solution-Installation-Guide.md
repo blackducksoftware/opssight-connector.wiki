@@ -25,9 +25,10 @@ To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must 
   
   An example of how to add this role to an existing user would be:
 
-  `oc login -u system:admin`
-
-  `oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]`
+  ```
+  oc login -u system:admin
+  oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]
+  ```
 
 ## Installation Procedure
 
