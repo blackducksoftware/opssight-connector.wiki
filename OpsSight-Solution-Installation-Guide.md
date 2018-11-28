@@ -4,9 +4,9 @@ This page describes how to install an entire OpsSight _solution_ in your cluster
 
 Note: The "OpsSight solution" in this case refers to the combination of the [**Synopsys Operator**](https://github.com/blackducksoftware/synopsys-operator), the **OpsSight Connector**, and the **Black Duck** server. 
 
-## Cluster Prerequisites
+## Cluster Requirements
 
-OpsSight supports only **Kubernetes** and **Red Hat OpenShift**.  The prerequisites for each cluster type are given, below.
+OpsSight supports only **Kubernetes** and **Red Hat OpenShift**.  The requirements for each cluster type are given, below.
 
 To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must have:
 - A supported, conformant Kubernetes or OpenShift cluster
@@ -29,6 +29,10 @@ To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must 
   oc login -u system:admin
   oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]
   ```
+
+## Other Requirements
+
+Currently, OpsSight does not support [CRI-O](http://cri-o.io/). OpsSight requires Docker to function. If you have questions about this requirement, send an email to opssight-info@synopsys.com.
 
 ## Installation Procedure
 
