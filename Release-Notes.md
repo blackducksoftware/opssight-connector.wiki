@@ -3,7 +3,6 @@
 * Improved testing coverage through ["skyfire" automated testing](https://github.com/blackducksoftware/perceptor-skyfire)
 * Moved Synopsys Operator out of OpsSight Connector and into an [independent repo](https://github.com/blackducksoftware/synopsys-operator)
 * Improved documentation
-* Separated Black Duck Operator component into a separate product, now called Synopsys Operator
 
 ## Version 2.1.0
 *October 2018*
