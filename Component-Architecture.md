@@ -10,7 +10,6 @@ The OpsSight Connector consists of four containers on Kubernetes, and five on Op
 * **Image Scanner**: from the "[Perceptor Scanner](https://github.com/blackducksoftware/perceptor-scanner)" upstream project
 * **Pod Processor**: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project
 * **Image Processor**: from the "[Perceivers](https://github.com/blackducksoftware/perceivers)" upstream project - OpenShift only
-* **Black Duck Operator**: from the "[Perceptor Protform](https://github.com/blackducksoftware/perceptor-protoform)" upstream project
 
 ## Component Diagram
 ```
@@ -60,6 +59,3 @@ Sends pod events to opssight-core, and process security scan results for those p
 
 ### Image Processor
 Sends cloud image events that occur on your cluster to opssight-core, and process security scan results for those pods once they are completed.
-
-### Black Duck Operator
-The Black Duck Operator assists in the deployment and management of Black Duck components (the Black Duck server itself, OpsSight Connector, the Black Duck "Alert" component, etc.) in your cluster. The Black Duck Operator leverages [Custom Resource Definitions](https://kubernetes.io/docs/tasks/access-kubernetes-api/custom-resources/custom-resource-definitions/) (CRDs) to allow Black Duck-specific structured data to be stored and manipulated using Kubernetes and OpenShift primitives. The Black Duck Operator is implemented as a [custom controller](https://blog.couchbase.com/kubernetes-operators-game-changer/) that attempts to keep your Black Duck / OpsSight deployment in the desired, healthy state. It schedules the above components, and organizes their volume mounts and their security context constraints.
