@@ -30,7 +30,7 @@ To create a _custom_ OpsSight Connector configuration, see the steps, below.
 
 ### Installation Customizations
 
-There are a few parameters that you may want to edit before installing OpsSight Connector. These parameters are discussed, below.
+There are a few parameters that you may want to edit before installing OpsSight Connector.
 
 To create a custom configuration file, start with the file here:
 
@@ -42,6 +42,8 @@ and edit as needed.  Once you have made the customizations, deploy the OpsSight 
 ```
 kubectl create -f my_custom_config.json
 ```
+
+Commonly configured parameters are discussed, below.
 
 **enableImagePerceiver**
 
