@@ -18,7 +18,7 @@ Once Synopsys Operator is installed, installing OpsSight Connector is simply a m
 
 Note: OpenShift users should replace "kubectl" with "oc" in the commands, below.
 
-#### Quick Install
+### Quick Install
 
 To install OpsSight Connector with default parameters, simply run:
 ```
@@ -28,7 +28,7 @@ The command above will create the standard OpsSight Connector installation. Note
 
 To create a _custom_ OpsSight Connector configuration, see the steps, below.
 
-#### Installation Customizations
+### Installation Customizations
 
 There are a few parameters that you may want to edit before installing OpsSight Connector. These parameters are discussed, below.
 
