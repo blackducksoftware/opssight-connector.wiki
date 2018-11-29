@@ -1,4 +1,10 @@
-# This is how do do a "quick start" opssight connector installation
+## Introduction
+
+This page describes how to install **OpsSight Connector** using **[Synopsys Operator](https://github.com/blackducksoftware/opssight-connector/wiki)**.
+
+Note: If you do not already have Synopsys Operator installed, 
+
+Note: If you 
 
 ### OpsSight Connector
 
