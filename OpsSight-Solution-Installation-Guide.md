@@ -17,8 +17,6 @@ To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must 
 
 - A correctly-configured `kubectl` or `oc` client that is able to talk to the cluster with administrator credentials
 
-- The only container runtime supported by the OpsSight solution is **Docker**.  At this time, the CRI-O container runtime is not supported. If you would like to use CRI-O, please contact opssight-info@synopsys.com. 
-
 - For Kubernetes users: A user with `cluster-admin` rights (the ability to create ClusterRoleBinding objects) in the namespace you are installing OpsSight in
   
   Note: For Kubernetes 1.9+ users, you may have to modify the `install/common/rbac.yaml.sh` files to use `apiVersion: rbac.authorization.k8s.io/v1`, instead of `apiVersion: rbac.authorization.k8s.io/v1beta1`, since v1beta1 APIs may not work in certain newer clusters.
