@@ -1,14 +1,21 @@
 ## Introduction
 
-This page describes how to install **OpsSight Connector** using **[Synopsys Operator](https://github.com/blackducksoftware/opssight-connector/wiki)**.
+This page describes how to install **OpsSight Connector** using **[Synopsys Operator](https://github.com/blackducksoftware/synopsys-operator/wiki)**.
 
-Note: If you do not already have Synopsys Operator installed, 
+Note: If you would prefer to install the OpsSight Connector from the Red Hat Container catalog, see [[Installing OpsSight Connector from the Red Hat Container Catalog]].
 
-Note: If you 
+## Prerequisites
 
-### OpsSight Connector
+If you do not already have Synopsys Operator installed, go to the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide) and follow the instructions to install it.
 
-After you've installed the operator, you can create a new OpsSight Connector, by using `oc` or `kubectl` to create the following (openshift users, replace `kubectl` with `oc`).
+
+## OpsSight Connector Installation Instructions
+
+#### Overview
+
+Once Synopsys Operator is installed, installing the OpsSight Connector is simply a matter of creating a small configuration file and then running the appropriate "create" command using either kubectl or oc (for Kubernetes and OpenShift, respectively).
+
+#### Instructions
 
 ```
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/blob/release-2.1.0/examples/opssight_with_min_parameter.yaml
