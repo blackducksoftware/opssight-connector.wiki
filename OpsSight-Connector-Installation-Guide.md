@@ -57,7 +57,7 @@ This value, which defaults to 1300Mi, is the amount of memory requested for each
 
 **initialCount**
 
-The OpsSight Connector installer process has the ability to deploy one or more Black Duck servers as well.  The "hub" stanza in the configuration file gives the configuration parameters for Black Duck deployments. The "initialCount" value, which defaults to "0", indicates how many Black Duck servers are deployed when the OpsSight Connector is installed.  Because the number of configurable Black Duck installation parameters is large, we recommend installing your Black Duck servers separately, using the instructions described in the [[Black Duck Installation Guide]]. 
+The OpsSight Connector installer process has the ability to immediately deploy one or more Black Duck servers.  The "hub" stanza in the configuration file gives the configuration parameters for deploying Black Duck in this manner. The "initialCount" value, which defaults to "0", indicates how many Black Duck servers are deployed when the OpsSight Connector is installed.  Because the number of configurable Black Duck installation parameters is large, we recommend keeping the default of "0" and installing your Black Duck servers separately, using the instructions described in the [[Black Duck Installation Guide]]. 
 
 ??Do we still have a max num of concurrent scans parameter???
 
