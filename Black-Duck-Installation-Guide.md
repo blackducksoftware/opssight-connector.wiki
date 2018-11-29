@@ -1,5 +1,20 @@
 # Latest info - more about an ephemeral Hub install... Needs some work.  
 
+this might need to be moved somewhere
+
+## Now, install a Black Duck worker instance
+
+emphemeral hubs:
+ Make sure to set `hubType: worker`, so that OpsSight is made aware of this instance as a scanning target.
+
+## Maintenance mode: Installing more Black Duck instances over time.
+
+Your Black Duck instance will run out of capacity (soon if you have a large cluster)!  You'll want to continue monitoring your instance, and spinning new ones up over time.  You can work with Black Duck support to come up with an automation solution or do planning around how often you should create new instances / delete old instances to save cluster resources.
+
+In a typical production data center you may see containers being revved at a fast rate, so oftentimes having lots of instances that are continually 'rolled over' will give you a tight SLA you can rely on for being able to rapidly detect vulnerabilities and triage them.
+
+
+
 ### Ephemeral Black Duck Instance
 
 This page describes how to get up and running quickly with OpsSight. Although these instructions are best suited for creating an evaluation/testing deployment of OpsSight, OpsSight deployed in the manner described below could be modified over time to function in a production environment.
