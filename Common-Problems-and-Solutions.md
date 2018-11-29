@@ -1,8 +1,35 @@
-# Problem
+## Problem
+
+Image processor gives the following error:
+
+```
+ERROR: logging before flag.Parse: E1129 10:02:10.019552       1 reflector.go:205] github.com/blackducksoftware/opssight-connector/vendor/github.com/blackducksoftware/perceivers/pkg/controller/image_controller.go:110: Failed to list *v1.Image: images.image.openshift.io is forbidden: User "system:serviceaccount:opssight:opssight-processor" cannot list images.image.openshift.io at the cluster scope: User "system:serviceaccount:opssight:opssight-processor" cannot list all images.image.openshift.io in the cluster
+```
+
+#### Explanation
+
+opssight-image-processor cluster role and cluster role bindings need to be created correctly.  To see the bindings, use commands like these
+
+```
+oc get clusterrole opssight-image-processor -o yaml >> opssight-processor.yaml
+oc get clusterrolebinding opssight-image-processor -o yaml >> opssight-processor.yaml
+oc get rc opssight-image-processor -o yaml >> opssight-processor.yaml
+oc get clusterrole opssight-pod-processor -o yaml >> opssight-processor.yaml
+oc get clusterrolebinding opssight-pod-processor -o yaml >> opssight-processor.yaml
+oc get rc opssight-pod-processor -o yaml >> opssight-processor.yaml
+oc get scc privileged -o yaml >> opssight-processor.yaml
+oc get sa opssight-processor -o yaml >> opssight-processor.yaml
+```
+
+#### Solution
+
+clusterrolebinding had an incorrect namespace in its yaml. Change that and it should work.
+
+## Problem
 
 Many timeouts are indicated in the error logs (for the Perceptor container), related to projects and other api-calls.
 
-## Explanation:
+#### Explanation
 
 If your Black Duck instance is either busy, slow, or undergoing a period of slowness due to KB dependencies, you might see errors like this:
 
@@ -15,7 +42,7 @@ time="2018-04-16T17:48:01Z" level=error msg="error checking hub for completed sc
 
 These errors are not indicative of OpsSight failures _per se_, as long as progress is being made. But if you continue to see timeouts in the logs of your opssight-core container, you can `curl http://opssight-perceptor:3001/metrics`, which shows a "ScanStatusComplete" value that is increasing over time.
 
-### Solution
+#### Solution
 
 If, for several minutes, you see no scan status completed, do the following:
 
@@ -23,14 +50,14 @@ If, for several minutes, you see no scan status completed, do the following:
  - Ensure your webapp has at least 32GB of memory and 4 cores
  - Restart your Black Duck webapp. Then restart your perceptor, perceiver containers
 
-# Problem
+## Problem
 
 An image cannot be pulled by the standard image-getter container.
 
-## Explanation
+#### Explanation
 
 Some images (for example, mirror pods), maybe fundamentally impossible to pull, or find, in a long enough running cluster.  This may be because an image has no pullable registry, OpsSight is not capable of pulling from the images registry, or the registry itself is down. 
 
-### Solution
+#### Solution
 
 Restarting your opssight-core and opssight-image-processor or opssight-pod-processor components will refresh data based on running images, and scans that have occurred in the Hub.  This will clear out any ghost-images which aren't running, or aren't available. 
