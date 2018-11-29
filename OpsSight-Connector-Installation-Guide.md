@@ -34,7 +34,9 @@ There are a few parameters that you may want to edit before installing OpsSight 
 
 To create a custom configuration file, start with the file here:
 
-```https://github.com/blackducksoftware/opssight-connector/blob/release-2.2.0/examples/opssight.json```
+```
+https://github.com/blackducksoftware/opssight-connector/raw/release-2.2.0/examples/opssight.json
+```
 
 and edit as needed.  Once you have made the customizations, deploy the OpsSight Connector with a command of the form:
 ```
