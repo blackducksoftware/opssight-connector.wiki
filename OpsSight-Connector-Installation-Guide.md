@@ -33,7 +33,7 @@ See [[Installing OpsSight Connector from the Red Hat Container Catalog]] if you 
 
 ### Custom Installation
 
-If you want to take non-default OpsSight Connector configuration values, you'll want to create a custom configuration file. To create a custom configuration file, start with the file here:
+If you want to take non-default OpsSight Connector configuration values, you must create a custom configuration file. To create a custom configuration file, start with the file here:
 
 ```
 https://github.com/blackducksoftware/opssight-connector/raw/release-2.2.0/examples/opssight.json
