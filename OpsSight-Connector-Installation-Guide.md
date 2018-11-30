@@ -12,7 +12,7 @@ For a full list of requirements for the entire OpsSight solution, see the **Requ
 
 There are three installation approaches you can take:
 1. Quick Install
-1. Red Hat Container Catalog Install
+1. Secure Registry Installation
 1. Custom Install
 
 Each is described, below.
@@ -27,9 +27,9 @@ kubectl create -f https://github.com/blackducksoftware/opssight-connector/raw/re
 ```
 The command above will create the standard OpsSight Connector installation. Note that no Black Duck server installation will result from the above command with the default parameters. To create a _custom_ OpsSight Connector configuration, see the "Custom Installation" section, below.
 
-### Red Hat Container Catalog Installation
+### Secure Registry Installation
 
-See [[Installing OpsSight Connector from the Red Hat Container Catalog]] if you wish to pull images from Red Hat rather than from Docker Hub. (Most users will not need to do this.)
+Follow the instructions in [[Installing OpsSight Connector from a Secure Registry]] if you wish to pull images from a registry other than Docker Hub. One example would be installing from the Red Hat Container Catalog. (Most users will not need to do this.)
 
 ### Custom Installation
 
