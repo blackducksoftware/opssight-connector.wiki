@@ -4,9 +4,11 @@ OpsSight Connector images are published in two cloud-based container registries:
 * [Docker Hub](https://hub.docker.com/)
 * [Red Hat Container Catalog](https://access.redhat.com/containers/)
 
-By default, the OpsSight Connector installation mechanism will pull from Docker Hub. OpsSight Connector images in this case are based on *centos* and scratch. If you prefer, you can instruct the installation mechanism to pull OpsSight Connector images from the Red Hat Container Catalog, which provides the following features:
+By default, the OpsSight Connector installation mechanism will pull from Docker Hub. 
+
+You can optionally instruct the installation mechanism to pull OpsSight Connector images from the Red Hat Container Catalog, which provides the following features:
 * The images are independently vetted by Red Hat as being a secure and trusted component of the Red Hat Enterprise Linux ecosystem
-* These images are based on *RHEL* and scratch.
+* These images are based on *RHEL* and scratch, rather than *centos* and scratch.
 
 Follow the instructions below if you'd like to pull the OpsSight Connector images from the Red Hat Container Catalog.
 
