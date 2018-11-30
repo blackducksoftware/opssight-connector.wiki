@@ -1,6 +1,6 @@
-# OpsSight Connector Developers' Guide
+# OpsSight Solution Home
 
-Welcome to the OpsSight Connector Developers' Guide! This document describes the design and architecture of the OpsSight Connector. It also describes how to install the product, and to contribute to its development.
+Welcome to the OpsSight Developers' Guide! This document describes the design and architecture of the OpsSight solution. It also describes how to install the product, and to contribute to its development.
 
 ## Introduction
 The OpsSight Connector works with Black Duck to scan applications in your cloud-native environment (Kubernetes and OpenShift) for open-source security vulnerabilities. The OpsSight Connector:
