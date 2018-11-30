@@ -65,9 +65,13 @@ This value, which defaults to 1300Mi, is the amount of memory requested for each
 
 The OpsSight Connector installer process has the ability to immediately deploy one or more Black Duck servers.  The "hub" stanza in the configuration file gives the configuration parameters for deploying Black Duck in this manner. The "initialCount" value, which defaults to "0", indicates how many Black Duck servers are deployed when the OpsSight Connector is installed.  Because the number of configurable Black Duck installation parameters is large, we recommend keeping the default of "0" and installing your Black Duck servers separately, using the instructions described in the [[Black Duck Installation Guide]]. 
 
-??Do we still have a max num of concurrent scans parameter???
+**concurrentScanLimit**
 
+This value, which defaults to 2, specifies how many scans the OpsSight Connector can have active at any given time. This value helps ensure that cluster resources and the Black Duck server are not overloaded if many containers are added to the cluster during a short period of time.
 
+**totalScanLimit**
+
+This value, which defaults to 1000, specifies the maximum number of total scan requests the OpsSight Connector will send to a given Black Duck server. This value helps ensure that the OpsSight Connector will not overwhelm a Black Duck server with too much data. This value could be safely increased by a factor of two of three for Black Duck servers with substantial resources dedicated to them. Contact Synopsys support for guidance in this area.
 
 ## Post-installation Steps
 
