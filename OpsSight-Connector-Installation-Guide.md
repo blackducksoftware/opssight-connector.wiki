@@ -4,7 +4,7 @@ This page describes how to install **OpsSight Connector** using **[Synopsys Oper
 
 ## Prerequisites
 
-If you do not already have Synopsys Operator installed, go to the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide) and follow the instructions to install it.
+If you do not already have Synopsys Operator installed, go to the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide) and follow the instructions to install it, then proceed with the OpsSight Connector installation steps.
 
 For a full list of requirements for the entire OpsSight solution, see the **Requirements** sections in the [[OpsSight Solution Installation Guide]].
 
