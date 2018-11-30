@@ -2,8 +2,6 @@
 
 This page describes how to install **OpsSight Connector** using **[Synopsys Operator](https://github.com/blackducksoftware/synopsys-operator/wiki)**.
 
-Note: If you wish to install the OpsSight Connector from the Red Hat Container catalog, see [[Installing OpsSight Connector from the Red Hat Container Catalog]].
-
 ## Prerequisites
 
 If you do not already have Synopsys Operator installed, go to the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide) and follow the instructions to install it.
