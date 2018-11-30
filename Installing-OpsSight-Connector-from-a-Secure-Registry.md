@@ -1,6 +1,6 @@
 ## Introduction
 
-This page describes how to install the OpsSight Connector from the Red Hat Container Catalog rather than from Docker Hub.
+This page describes how to install the OpsSight Connector from a secure registry rather than from Docker Hub. This page covers installing from the Red Hat Container Catalog.
 
 ## Installation Steps
 
