@@ -14,7 +14,7 @@
 - [[OpsSight Connector Installation Guide]]
 - [[Black Duck Installation Guide]]
 - [[Installing Black Duck without the Operator]]
-- [[Installing OpsSight Connector from the Red Hat Container Catalog]]
+- [[Installing OpsSight Connector from a Secure Registry]]
 - [[Deploying OpsSight in Secured Clusters]]
 - [[Alternative OpsSight Deployments]]
 
