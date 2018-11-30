@@ -1,10 +1,11 @@
-** Introduction
+## Introduction
 
 This page describes how to install the OpsSight Connector from the Red Hat Container Catalog rather than from Docker Hub.
 
-** Installation Steps
+## Installation Steps
 
 - Login to Docker using the steps [here](https://github.com/blackducksoftware/synopsys-operator/wiki/Red-Hat-Container-Catalog-Special-Install-Instructions).
+
 
 - Download the OpsSight connector installer from [here](https://github.com/blackducksoftware/opssight-connector/releases).
 
