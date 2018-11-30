@@ -10,7 +10,12 @@ For a full list of requirements for the entire OpsSight solution, see the **Requ
 
 ## OpsSight Connector Installation Instructions
 
-Once Synopsys Operator is installed, installing OpsSight Connector is simply a matter of passing a small configuration file into the appropriate "create" command using either kubectl or oc (for Kubernetes and OpenShift, respectively). Details are given, below.
+There are three installation approaches you can take:
+1. Quick Install
+1. Red Hat Container Catalog Install
+1. Custom Install
+
+Each is described, below.
 
 Note: OpenShift users should replace "kubectl" with "oc" in the commands, below.
 
@@ -28,9 +33,7 @@ See [[Installing OpsSight Connector from the Red Hat Container Catalog]] if you 
 
 ### Custom Installation
 
-There are a few parameters that you may want to edit before installing OpsSight Connector.
-
-To create a custom configuration file, start with the file here:
+If you want to take non-default OpsSight Connector configuration values, you'll want to create a custom configuration file. To create a custom configuration file, start with the file here:
 
 ```
 https://github.com/blackducksoftware/opssight-connector/raw/release-2.2.0/examples/opssight.json
