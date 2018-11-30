@@ -8,8 +8,6 @@ Note: If you wish to install the OpsSight Connector from the Red Hat Container c
 
 If you do not already have Synopsys Operator installed, go to the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide) and follow the instructions to install it.
 
-The default installation process requires access to docker.io (Docker Hub). If your environment does not have that access, consult the instructions in [[Deploying OpsSight in Secured Clusters]].
-
 For a full list of requirements for the entire OpsSight solution, see the **Requirements** sections in the [[OpsSight Solution Installation Guide]].
 
 ## OpsSight Connector Installation Instructions
@@ -20,15 +18,17 @@ Note: OpenShift users should replace "kubectl" with "oc" in the commands, below.
 
 ### Quick Install
 
-To install OpsSight Connector with default parameters, simply run:
+To install OpsSight Connector with default parameters from Docker Hub, simply run:
 ```
 kubectl create -f https://github.com/blackducksoftware/opssight-connector/raw/release-2.2.0/examples/opssight.json
 ```
-The command above will create the standard OpsSight Connector installation. Note that no Black Duck server installation will result from the above command with the default parameters.
+The command above will create the standard OpsSight Connector installation. Note that no Black Duck server installation will result from the above command with the default parameters. To create a _custom_ OpsSight Connector configuration, see the "Custom Installation" section, below.
 
-To create a _custom_ OpsSight Connector configuration, see the steps, below.
+### Red Hat Container Catalog Installation
 
-### Installation Customizations
+See [[Installing OpsSight Connector from the Red Hat Container Catalog]] if you wish to pull images from Red Hat rather than from Docker Hub. (Most users will not need to do this.)
+
+### Custom Installation
 
 There are a few parameters that you may want to edit before installing OpsSight Connector.
 
