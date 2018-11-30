@@ -38,7 +38,7 @@ Before you begin: The Red Hat Connect Partner Registry (registry.connect.redhat.
 
 - Unzip the files and ```cd install/secured-registry```
 
-- Run Black Duck installer:
+- Run the install script to install Synopsys Operator:
   ```
   cd operator
   ./install.sh --registration-key <<BLACKDUCK_REGISTRATION_KEY>> --docker-config <<DOCKER_CONFIGURATION>>
