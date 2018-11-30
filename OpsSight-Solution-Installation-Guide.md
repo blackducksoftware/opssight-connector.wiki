@@ -49,7 +49,7 @@ Note: Before you begin any of the above steps, ensure that you have a Black Duck
 
 [Synopsys Operator](https://github.com/blackducksoftware/synopsys-operator) assists in the deployment and management of Synopsys software in cloud-native environments. (To learn more about the Synopsys Operator, go to the [Synopsys Operator wiki](https://github.com/blackducksoftware/synopsys-operator/wiki).)
 
-To install Synopsys Operator, follow the instructions in the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Installation-Guide).
+To install Synopsys Operator, follow the instructions in the [Synopsys Operator Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Synopsys-Operator-Installation-Guide).
 
 #### #2 - Installing OpsSight Connector
 
