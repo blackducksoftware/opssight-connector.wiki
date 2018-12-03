@@ -22,10 +22,6 @@
 - [[Common Configuration Tasks]]
 - [[OpsSight Configuration Parameters]]
 - [[Configuring an Ingress Controller]]
-- [[DB Config: Introduction]]
-- [[DB Config: DB Backups]]
-- [[DB Config: External Databases]]
-- [[DB Config: Persistent Storage]]
 - [[Scanning Complex Topologies]]
 - [[Tuning the Polling Interval]]
 
