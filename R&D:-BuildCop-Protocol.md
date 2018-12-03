@@ -22,6 +22,8 @@ During a test, a hub is deployed using the Blackduck Operator and then torn down
 
 # BuildCop notes:
 
+- 12/3: Blackduck conformance test failed to register with the Hub due to a 401 error (Unauthorized Access - Invalid Username or Password). 
+
 - 11/25, 11/27, 11/28: Blackduck conformance test fails due to occasionally not being able to register with the Blackduck. The Blackduck Hub team has been notified of this issue through Ticket https://jira.dc1.lan/browse/HUB-17861?filter=-2 .
 
 - 11/9: Blackduck conformance test broke due to a bug where the hub's webserver pod was not able to connect to the jobrunner service. The logs for the pod showed "nginx: [emerg] host not found in upstream "jobrunner" in /etc/nginx/nginx.conf:122". (Ticket: https://jira.dc1.lan/browse/HUB-17629)
