@@ -19,7 +19,6 @@
 ## Configuration
 
 - [[OpsSight Configuration Parameters]]
-- [[Configuring an Ingress Controller]]
 - [[Scanning Complex Topologies]]
 - [[Tuning the Polling Interval]]
 
