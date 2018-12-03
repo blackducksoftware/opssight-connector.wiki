@@ -25,6 +25,19 @@ Changing these settings is only for advanced users; consult with Black Duck Supp
 
 ## Configuration parameters
 
+#### OpsSight namespace filtering
+
+Namespace filtering in OpsSight allows you to scan containers in only a single namespace.  This is a way to make targeted demonstrations that don't scan "the entire cluster" at once.
+ 
+To scan a specific namespace, just add a single parameter to the default OpsSight Connector CRD before installing the Connector. Alternatively you could install a 2nd OpsSight that just focuses on one namespace, without altering your other OpsSight instance (but note that you will also be getting scans of images from other namespaces from the 1st OpsSight instance). You could also just keep one OpsSight instance, edit the opssight-core configmap to apply namespace filtering, and then restart the opssight-core pod to apply the changes.
+
+In any case, the following line is what you must add to enable namespace filtering:  
+```
+NamespaceFilter: blackduck-operator # Name of the specific namespace to be scanned
+```
+
+Note that you can only specify one namespace; we do not support specifying multiple namespaces. By default NamespaceFilter is set to "", in which case all namespaces in the cluster will be scanned.
+
 ### CPU usage
 
 Each container in a pod can specify the amount of CPU it requests on a node. The Kubernetes scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicores.
