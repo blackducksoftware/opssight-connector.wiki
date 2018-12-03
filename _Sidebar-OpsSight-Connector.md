@@ -18,7 +18,6 @@
 
 ## Configuration
 
-- [[Common Configuration Tasks]]
 - [[OpsSight Configuration Parameters]]
 - [[Configuring an Ingress Controller]]
 - [[Scanning Complex Topologies]]
