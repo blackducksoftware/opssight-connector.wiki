@@ -1,5 +1,5 @@
 ## Version 2.2.0
-*December 2018 (anticipated)*
+*December 2018*
 * Improved testing coverage through ["skyfire" automated testing](https://github.com/blackducksoftware/perceptor-skyfire)
 * Moved Synopsys Operator out of OpsSight Connector and into an [independent repo](https://github.com/blackducksoftware/synopsys-operator)
 * Improved documentation
