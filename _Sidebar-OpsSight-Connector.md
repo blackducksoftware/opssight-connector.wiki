@@ -15,7 +15,6 @@
 - [[Pushing OpsSight Images to a Secure Registry]]
 - [[Installing OpsSight Connector from a Secure Registry]]
 - [[Deploying OpsSight in Secured Clusters]]
-- [[Alternative OpsSight Deployments]]
 
 ## Configuration
 
@@ -42,6 +41,7 @@
 
 ## Development
 
+- [[Alternative Deployments]]
 - [[Collaboration]]
 - [[Custom Image Getters]]
 - [[OpsSight Container Scanning Targets]]
