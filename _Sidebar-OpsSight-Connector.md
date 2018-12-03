@@ -14,7 +14,6 @@
 - [[OpsSight Connector Installation Guide]]
 - [[Pushing OpsSight Images to a Secure Registry]]
 - [[Installing OpsSight Connector from a Secure Registry]]
-- [[Black Duck Installation Guide]]
 - [[Installing Black Duck without the Operator]]
 - [[Deploying OpsSight in Secured Clusters]]
 - [[Alternative OpsSight Deployments]]
