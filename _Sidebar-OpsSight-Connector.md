@@ -30,7 +30,6 @@
 
 - [[Common Problems and Solutions]]
 - [[Debugging Image Pull Failures]]
-- [[Debugging Scan Failures]]
 - [[Helpful Cluster Commands]]
 - [[Performance Diagnostics and Tuning]]
 - [[Tainting Nodes to Fix Infrastructure Issues]]
