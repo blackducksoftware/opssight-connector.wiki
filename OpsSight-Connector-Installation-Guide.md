@@ -23,7 +23,7 @@ Note: OpenShift users should replace "kubectl" with "oc" in the commands, below.
 
 To install OpsSight Connector with default parameters from Docker Hub, simply run:
 ```
-kubectl create -f https://github.com/blackducksoftware/opssight-connector/raw/release-2.2.0/examples/opssight.json
+kubectl create -f https://raw.githubusercontent.com/blackducksoftware/opssight-connector/release-2.2.x/examples/opssight.json
 ```
 The command above will create the standard OpsSight Connector installation. Note that no Black Duck server installation will result from the above command with the default parameters. To create a _custom_ OpsSight Connector configuration, see the "Custom Installation" section, below.
 
@@ -36,7 +36,7 @@ Follow the instructions in [[Installing OpsSight Connector from a Secure Registr
 If you want to take non-default OpsSight Connector configuration values, you must create a custom configuration file. To create a custom configuration file, start with the file here:
 
 ```
-https://github.com/blackducksoftware/opssight-connector/raw/release-2.2.0/examples/opssight.json
+https://raw.githubusercontent.com/blackducksoftware/opssight-connector/release-2.2.x/examples/opssight.json
 ```
 
 and edit as needed.  Once you have made the customizations, deploy the OpsSight Connector with a command of the form:
@@ -82,7 +82,7 @@ This value, which defaults to 1000, specifies the maximum number of total scan r
 
 #### Expose services as needed.
 
-OpsSight Connector services like Prometheus and Perceptor can be exposed for local access using `kubectl port-forward`. Exercise caution making these services available outside the cluster - consult your cluster administrator for guidance.
+OpsSight Connector services like Prometheus and opssight-core can be exposed for local access using `kubectl port-forward`. Exercise caution making these services available outside the cluster - consult your cluster administrator for guidance.
 
 #### Black Duck server installation
 
