@@ -50,6 +50,10 @@ Commonly configured parameters are discussed, below.
 
 This value, which defaults to false, specifies whether OpsSight Connector will look for images to scan in the **default OpenShift registry**.  If you are using OpenShift and wish to scan images in the default registry, set this value to "true".
 
+**namespaceFilter**
+
+This value, which by default is not set, can be used to instruct the OpsSight Connector to scan containers only in a single specified namespace. (By default, all containers in the cluster will be scanned.) To limit scanning to a single namespace, simply provide the name of the namespace to scan.
+
 **enableMetrics**
 
 This value, which defaults to true, specifies whether a Prometheus metrics server is enabled for the OpsSight Connector. Having a metrics server is optional, but highly recommended. It's a great way to learn about OpsSight as well as to learn about your Black Duck server's performance. Set this value to "false" if you plan to collect metrics on your own or have another Prometheus metrics master that you want to use.
