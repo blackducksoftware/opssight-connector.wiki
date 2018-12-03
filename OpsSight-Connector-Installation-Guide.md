@@ -86,6 +86,6 @@ OpsSight Connector services like Prometheus and Perceptor can be exposed for loc
 
 #### Black Duck server installation
 
-If you did not install a Black Duck instance as part of the OpsSight Connector installation, you should do this now following the [[Black Duck Installation Guide]].
+If you did not install a Black Duck instance as part of the OpsSight Connector installation, you should do this now following the [Black Duck Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Black-Duck-Installation-Guide).
 
 Note: Once you install one or more Black Duck servers using Synopsys Operator, OpsSight Connector will load-balance cans to the different Black Duck instances.
