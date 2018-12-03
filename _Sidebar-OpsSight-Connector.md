@@ -30,7 +30,6 @@
 
 - [[Common Problems and Solutions]]
 - [[Debugging Image Pull Failures]]
-- [[Performance Diagnostics and Tuning]]
 - [[Tainting Nodes to Fix Infrastructure Issues]]
 - [[Using Metrics for Troubleshooting]]
 - [[Image Starvation]]
