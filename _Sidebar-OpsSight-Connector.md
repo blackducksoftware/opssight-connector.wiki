@@ -14,7 +14,6 @@
 - [[OpsSight Connector Installation Guide]]
 - [[Pushing OpsSight Images to a Secure Registry]]
 - [[Installing OpsSight Connector from a Secure Registry]]
-- [[Deploying OpsSight in Secured Clusters]]
 
 ## Configuration
 
