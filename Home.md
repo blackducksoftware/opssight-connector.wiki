@@ -1,6 +1,6 @@
 ## OpsSight Solution Introduction
 
-Welcome to the OpsSight Developers' Guide! This document describes the design and architecture of the OpsSight solution. It also describes how to install the product, and to contribute to its development.
+This document describes the design and architecture of the OpsSight solution. It also describes how to install the product, and to contribute to its development.
 
 The "OpsSight solution" refers to the combination of the [**Synopsys Operator**](https://github.com/blackducksoftware/synopsys-operator/wiki), the **OpsSight Connector**, and the **Black Duck** server.
 
