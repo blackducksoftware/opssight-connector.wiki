@@ -1,5 +1,3 @@
-## Introduction
-
 This page describes how to grab the OpsSight images and push them into a secure registry.
 
 First, clone the opssight-connector repo:
@@ -13,7 +11,7 @@ cd download/opssight
 ./opssight-images.sh --push -r <DOCKER_REGISTRY> -p <DOCKER_PROJECT> -u <DOCKER_USER>
 ```
 
-Now, the images will be in this directory:
+The images will now be in this directory:
 ```
 download/opssight/opssight-images
 ```
