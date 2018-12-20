@@ -2,7 +2,7 @@
 
 # Current Buildcop(s): 
 
-Michael Hammer (as of 10/15/2018).
+Michael Hammer (as of 10/15/2018).  
 Vasiliy Sharapov (as of 12/15/2018).
 
 # New engineers on our perceptor team earn their stripes by being buildcop.
