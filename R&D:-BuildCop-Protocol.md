@@ -1,8 +1,9 @@
 # The blackduck operator upstream project has a build cop !
 
-# Current Buildcop: 
+# Current Buildcop(s): 
 
 Michael Hammer (as of 10/15/2018).
+Vasiliy Sharapov (as of 12/15/2018).
 
 # New engineers on our perceptor team earn their stripes by being buildcop.
 
@@ -21,6 +22,12 @@ Currently a test is run twice a day with the successful software images from the
 During a test, a hub is deployed using the Blackduck Operator and then torn down. 
 
 # BuildCop notes:
+
+- 12/15: Blackduck conformance test failed due to updating the operator for the SkyFire test. Old .yml files were not compatible with the new operator. Resolved the issue by updating the .yml files.
+
+- 12/10: Test failed due to Jenkins build name exceeding jenkins' 63 character limit. Dana has temporarily changed this to "dana".
+
+- 12/10: Hub was mistakenly patched to require authentication for /api/current-version (Ticket: https://jira.dc1.lan/browse/HUB-18024)
 
 - 12/3: Blackduck conformance test failed to register with the Hub due to a 401 error (Unauthorized Access - Invalid Username or Password). 
 
