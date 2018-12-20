@@ -2,8 +2,8 @@
 
 # Current Buildcop(s): 
 
-Michael Hammer (as of 10/15/2018).  
-Vasiliy Sharapov (as of 12/15/2018).
+ - Michael Hammer (as of 10/15/2018)  
+ - Vasiliy Sharapov (as of 12/15/2018)
 
 # New engineers on our perceptor team earn their stripes by being buildcop.
 
@@ -20,6 +20,20 @@ Buildcop continuously assesses the build operations to ensure that engineering u
 Currently a test is run twice a day with the successful software images from the previous day. This was determined to not be enough coverage by buildcop Mike Hammer. Tests are going to be run with updated images whenever a CI Test is successfully completed.
 
 During a test, a hub is deployed using the Blackduck Operator and then torn down. 
+
+# Basic rundown of detective procedure
+
+1. Make sure you're not looking at some unrelated build, e.g:  
+https://eng-jenkins-dev01.dc1.lan/job/Hub/job/Production/job/Master/job/Hub%20-%20CI/
+2. Look at the console log, it may have an obvious issue immediately visible, but you'll probably need to dig deeper:
+3. Log into the cluster
+4. Check that the expected pods are there:  
+`oc get pods -n $NS`  
+5. Look at the aggregate event log:
+`oc get events -n $NS`  
+6. Diagnose any failing pods:  
+`oc logs $POD -n $NS`  
+`oc describe pod $POD -n $NS`
 
 # BuildCop notes:
 
