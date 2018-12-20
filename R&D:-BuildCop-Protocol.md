@@ -38,7 +38,7 @@ https://eng-jenkins-dev01.dc1.lan/job/Hub/job/Production/job/Master/job/Hub%20-%
 # BuildCop notes:
 
 - 12/20: Blackduck conformance test failed due to registration being in use (allegedly):  
-`Registration is in use by another system. Invalid system ID '\''0a-58-0a-83-00-90'\''`
+`Registration is in use by another system. Invalid system ID '\''0a-58-0a-83-00-90'\''` resolved by re-running.
 
 - 12/15: Blackduck conformance test failed due to updating the operator for the SkyFire test. Old .yml files were not compatible with the new operator. Resolved the issue by updating the .yml files.
 
