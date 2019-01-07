@@ -37,6 +37,8 @@ https://eng-jenkins-dev01.dc1.lan/job/Hub/job/Production/job/Master/job/Hub%20-%
 
 # BuildCop notes:
 
+1/4: Blackduck conformance test failed due to postgres container getting status "ImagePullBackOff" from not being able to pull the image "registry.access.redhat.com/rhscl/postgresql-96-rhel7:1". Solution is unknown. The builds started performing normally after the weekend. We believe this may have been a network issue.
+
 - 12/20: Blackduck conformance test failed due to registration being in use (allegedly):  
 `Registration is in use by another system. Invalid system ID '\''0a-58-0a-83-00-90'\''` resolved by re-running.
 
