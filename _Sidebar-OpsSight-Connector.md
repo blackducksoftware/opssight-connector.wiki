@@ -6,7 +6,7 @@
 - [[Component Architecture]]
 - [[Release Notes]]
 - [[Contact Us]]
-- [Official Customer Docs](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/8355864/Black+Duck+OpsSight)
+- [Official Customer Docs](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34242566/OpsSight)
 
 ## Installation
 
