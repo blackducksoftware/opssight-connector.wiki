@@ -78,6 +78,32 @@ This value, which defaults to 2, specifies how many scans the OpsSight Connector
 
 This value, which defaults to 1000, specifies the maximum number of total scan requests the OpsSight Connector will send to a given Black Duck server. This value helps ensure that the OpsSight Connector will not overwhelm a Black Duck server with too much data. This value could be safely increased by a factor of two of three for Black Duck servers with substantial resources dedicated to them. Contact Synopsys support for guidance in this area.
 
+**hosts**
+
+By default, the OpsSight Connector will send scan data to all Black Duck instances that:
+1. exist in the cluster
+1. were installed using Synopsys Operator
+1. have a "type" value that exactly matches that of the OpsSight Connector
+
+For example, if:
+* your OpsSight Connector was installed with "type" set to "worker"
+* your cluster has three Black Duck instances
+* two of the three Black Duck instances have "type" set to "worker"
+then the OpsSight Connector would distribute scan data "round-robin" to the two Black Duck instances with the matching "type" field.
+
+The `hosts` field allows you to override this behavior and send OpsSight scan data to one more more Black Duck instances *outside the cluster*.
+
+To set this value in an OpsSight Connector JSON file, look for the "blackduck" stanza, then add a "hosts" stanza of the form:
+```
+   "blackduck": {
+     "hosts": [
+          "my-black-duck.mycompany.com",
+          "10.10.10.10"
+        ],
+   }
+```
+The entries in the list should be hostnames or IP addresses.
+
 ## Post-installation Steps
 
 #### Expose services as needed.
