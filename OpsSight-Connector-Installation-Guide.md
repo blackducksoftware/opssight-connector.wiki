@@ -104,6 +104,20 @@ To set this value in an OpsSight Connector JSON file, look for the "blackduck" s
 ```
 The entries in the list should be hostnames or IP addresses.
 
+**type**
+
+Your OpsSight Connector instance will have a "type" designation, and will send scan data to any Black Duck instance that has a matching type.  For example, if your OpsSight Connector's type is "worker" and you have one Black Duck instance whose type is blank and one Black Duck instance whose type is "worker", then the OpsSight Connector will send scan data only to the Hub whose type is "worker".
+
+You can set the type of your OpsSight Connector inside the nested "blackduck" and "blackduckSpec" stanzas as shown below:
+
+```
+    "blackduck": {
+      "blackduckSpec": {
+        "type": "worker"
+      }
+    }
+```
+
 ## Post-installation Steps
 
 #### Expose services as needed.
