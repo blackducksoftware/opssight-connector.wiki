@@ -30,10 +30,6 @@ To install the OpsSight solution in a Kubernetes or OpenShift cluster, you must 
   oc adm policy add-cluster-role-to-user cluster-admin [cluster-admin user]
   ```
 
-## Other Requirements
-
-Currently, OpsSight does not support [CRI-O](http://cri-o.io/). OpsSight requires Docker to function. If you have questions about this requirement, send an email to opssight-info@synopsys.com.
-
 ## Installation Procedure
 
 There are only three steps to getting OpsSight installed in a fresh cluster:
