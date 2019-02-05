@@ -1,3 +1,12 @@
+## Version 2.2.2
+*February 2019*
+* Support for Docker-less environments (CRI-O)
+* Support for Kubernetes 1.13
+
+## Version 2.2.1
+*January 2019*
+* Improved logging during communication issues between OpsSight Connector and Black Duck
+
 ## Version 2.2.0
 *December 2018*
 * Improved testing coverage through ["skyfire" automated testing](https://github.com/blackducksoftware/perceptor-skyfire)
