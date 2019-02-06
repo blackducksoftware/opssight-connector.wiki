@@ -78,6 +78,19 @@ This value, which defaults to 2, specifies how many scans the OpsSight Connector
 
 This value, which defaults to 1000, specifies the maximum number of total scan requests the OpsSight Connector will send to a given Black Duck server. This value helps ensure that the OpsSight Connector will not overwhelm a Black Duck server with too much data. This value could be safely increased by a factor of two or three for Black Duck servers with substantial resources dedicated to them. Contact Synopsys support for guidance in this area.
 
+**imagePullerType**
+
+This value can be used to ensure that OpsSight Connector functions properly in a [CRI-O](https://cri-o.io/) environment. In other words, use this value when your clusters uses an Open Container Initiative (OCI) compatible runtimes rather than Docker runtimes. OpsSight Connector supports CRI-O by leveraging the "[skopeo](https://github.com/containers/skopeo)" container utility. 
+
+To enable CRI-O environment support, set the `imagePullerType` value to `skopeo` in the `ImageFacade` stanza as follows:
+```
+"imageFacade": {
+ "imagePullerType": "skopeo"
+},
+```
+
+For an example of how this is set, consult the `opssight-crio.json` file in the examples directory of this repository.
+
 **hosts**
 
 By default, the OpsSight Connector will send scan data to all Black Duck instances that:
