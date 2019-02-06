@@ -44,11 +44,15 @@ and edit as needed.  Once you have made the customizations, deploy the OpsSight 
 kubectl create -f my_custom_config.json
 ```
 
+Note: See the `examples` directory in this repository for sample opssight initial-configuration files.
+
 Commonly configured parameters are discussed, below.
 
 **enableImagePerceiver**
 
-This value, which defaults to false, specifies whether OpsSight Connector will look for images to scan in the **default OpenShift registry**.  If you are using OpenShift and wish to scan images in the default registry, set this value to "true".
+This value, which defaults to false, specifies whether OpsSight Connector will look for images to scan in the **default OpenShift registry**.  If you are using OpenShift and wish to scan images in the default registry, set this value to "true" in the `perceiver` stanza of the configuration file.
+
+Note: For an example of how to set this value, see the `opssight_image_stream_enabled.json` file in the `examples` directory of this repository.
 
 **namespaceFilter**
 
