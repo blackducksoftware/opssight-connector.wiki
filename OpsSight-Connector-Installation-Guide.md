@@ -76,7 +76,7 @@ This value, which defaults to 2, specifies how many scans the OpsSight Connector
 
 **totalScanLimit**
 
-This value, which defaults to 1000, specifies the maximum number of total scan requests the OpsSight Connector will send to a given Black Duck server. This value helps ensure that the OpsSight Connector will not overwhelm a Black Duck server with too much data. This value could be safely increased by a factor of two of three for Black Duck servers with substantial resources dedicated to them. Contact Synopsys support for guidance in this area.
+This value, which defaults to 1000, specifies the maximum number of total scan requests the OpsSight Connector will send to a given Black Duck server. This value helps ensure that the OpsSight Connector will not overwhelm a Black Duck server with too much data. This value could be safely increased by a factor of two or three for Black Duck servers with substantial resources dedicated to them. Contact Synopsys support for guidance in this area.
 
 **hosts**
 
