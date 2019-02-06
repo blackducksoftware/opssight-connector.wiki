@@ -23,6 +23,32 @@ That said, deviating from the norm is expected, given that no two data centers a
 
 Changing these settings is only for advanced users; consult with Black Duck Support if you have any questions!
 
+## General Configuration Procedure
+
+To make a change to an OpsSight config-map value, the basic procedure is as follows:
+
+1. Bring up the config map for editing with the command `kubectl edit cm opssight -n <my_ns> -o yaml`
+1. Change the value of the appropriate environment variable(s)
+1. Save the changes to the config map (if using the "vi" editor, save with ":wq")
+
+Once you have saved the new config-map value(s), you may need to restart one or more OpsSight pods. If a pod needs to be restarted for a a change to a given config-map parameter, then the documentation below for that parameter will state which pods must be restarted.
+
+To restart a pod, you can either delete the pod (and have its associated deployment/replication controller restart it automatically), or, you can scale down and up the pod.
+
+#### To restart by deleting
+
+To get the names of the OpsSight pods, use this command:
+```kubectl get pods -n <namespace>```
+
+Then delete the pod of your choice with the command:
+```kubectl delete pod <pod name>```
+
+#### To restart by scaling down and up
+
+To scale a replication controller down, use this command:
+```kubectl scale rc -n <namespace> <rc name> --replicas=0```
+Then scale it back up by rerunning the command with the desired replicas value.
+
 ## Configuration parameters
 
 #### OpsSight namespace filtering
@@ -36,26 +62,34 @@ In any case, the following line is what you must add to enable namespace filteri
 NamespaceFilter: blackduck-operator # Name of the specific namespace to be scanned
 ```
 
-Note that you can only specify one namespace; we do not support specifying multiple namespaces. By default NamespaceFilter is set to "", in which case all namespaces in the cluster will be scanned.
+Note: You can only specify one namespace; OpsSight does not support specifying multiple namespaces. By default NamespaceFilter is set to "", in which case all namespaces in the cluster will be scanned.
 
-### CPU usage
+Note: If you modify this value, you must restart the **pod-processor** pod.
+
+#### CPU usage
 
 Each container in a pod can specify the amount of CPU it requests on a node. The Kubernetes scheduler uses CPU requests to find a node with an appropriate fit for a container. The default CPU request is 300 Millicores.
 
 CPU usage can be changed by modifying the appropriate value in the ConfigMaps and restarting the containers.  The scanner container is the most likely to benefit from increased CPU availability; this will allow it to scan images more quickly.
 
-### Memory usage
+Note: If you modify this value, you must restart **all** OpsSight Connector pods.
+
+#### Memory usage
 
 By default, a container is able to consume as much memory on the node as possible. In order to improve placement of pods in the cluster, specify the amount of memory required for a container to run. The default memory request is 1.3 Gigabytes. 
 
 Memory usage can be changed by modifying the appropriate value in the ConfigMaps and restarting the containers.
 The scanner container is the most likely container to require additional memory -- if it repeatedly fails to scan images due to memory limitations, it may benefit from increased memory resources.  If very large images need to be scanned (larger than 5 GBs), it may be beneficial to increase memory resources for the scanner containers.
 
-### Log Level
+Note: If you modify this value, you must restart **all** OpsSight Connector pods.
+
+#### Log Level
 
 The default Log level is _'info'_.  This controls the log messages that are produced by each individual OpsSight container.  
 
 Changing the log level to `debug` and restarting each container will cause them to produce additional logging output, which may help in debugging and understanding the OpsSight workflow.
+
+Note: If you modify this value, you must restart **all** OpsSight Connector pods.
 
 ### Hub Client Timeout of opssight-core container
 
@@ -65,7 +99,7 @@ This is the amount of time which HTTP requests from opssight-core to the Hub are
 
 In some cases, such as when the Black Duck Hub is not in the same cluster as OpsSight, the network connection between opssight-core and the Hub may be slow, causing requests to take longer.  While we recommend ensuring that the connection is fast, if that is impossible, it may be necessary to increase this timeout.  However, treat this with caution -- increasing the timeout may only exacerbate the problem.
 
-### Hub Client Timeout of opssight-scanner container
+#### Hub Client Timeout of opssight-scanner container
 
 The default Hub client timeout to download the scan client is _'120 seconds'_.
 
@@ -73,7 +107,7 @@ The opssight-scanner containers bootstrap themselves by downloading a scan clien
 
 This setting controls the amount of time the HTTP request is allowed to take before it is automatically canceled and treated as an error.  This option may be changed by editing the ConfigMap and restarting the opssight-scanner pods.
 
-### Concurrent scan limit
+#### Concurrent scan limit
 
 The default concurrent scan limit is _'7'_.  This controls the maximum number of concurrent scans that OpsSight will perform, in order to prevent the Hub from being overloaded.
 
@@ -81,7 +115,7 @@ If the Hub that OpsSight is using is very performant, this number may be increas
 
 This option may be changed by editing the ConfigMap and restarting the opssight-core pod.
 
-### OpenShift Internal Docker Registry
+#### OpenShift Internal Docker Registry
 
 This option only applies to OpenShift clusters.
 
