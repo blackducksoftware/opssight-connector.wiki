@@ -4,7 +4,7 @@ This page describes how sophisticated modifications can be made to the configura
 
 ## Caveats
 
-Note that this page describes very advanced scenarios.  Only users very well versed in Kubernetes or Openshift should attempt to modify the scheduling of OpsSight scanners.  This doc page thus does not go into the details of all the necessary Kubernetes concepts (such as affinity scheduling and node labelling), as it is assumed these are well understood by advanced users.
+Note that this page describes very advanced scenarios.  Only users very well versed in Kubernetes or OpenShift should attempt to modify the scheduling of OpsSight scanners.  This doc page thus does not go into the details of all the necessary Kubernetes concepts (such as affinity scheduling and node labelling), as it is assumed these are well understood by advanced users.
 
 Also note that, although this document exemplifies how to use scheduling primitives to modify the acquisition of images from special registries, you could use the exact same approach to schedule privileged containers or perceiver pods in special areas, if you have other, similar data center constraints about "where" things are run.
 
