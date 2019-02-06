@@ -1,6 +1,6 @@
 ## Overview
 
-The OpsSight Connector can be customized at every level.  Logging, memory usage, CPU, timeouts and other parameters can be changed any time to tune OpsSight for your cluster.  When you first install OpsSight, reasonable defaults are picked for you, and taken in from your command-line input.  Once OpsSight is running, you can manually edit the ConfigMap entities for OpsSight.  Each pod in OpsSight has its *own* ConfigMap, and understanding the configuration parameters, or playing with them in a test cluster, can give you insight into how OpsSight works, as well as how you might best set up or evolve your production cluster's configuration over time.
+The OpsSight Connector can be customized in many ways. Logging, memory usage, CPU, timeouts and other parameters can be changed any time to tune OpsSight for your cluster. When you first install OpsSight, reasonable defaults are picked for you, and taken in from your command-line input. Once OpsSight is running, you can manually edit the ConfigMap entities for OpsSight. Each pod in OpsSight has its *own* ConfigMap, and understanding the configuration parameters, or playing with them in a test cluster, can give you insight into how OpsSight works, as well as how you might best set up or evolve your production cluster's configuration over time.
 
 ## Use cases
 
