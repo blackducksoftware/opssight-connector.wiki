@@ -2,7 +2,7 @@ Once you have the OpsSight Connector up and running, it should automatically sta
 
 ## Viewing OpsSight Data
 
-You can of course view the results of OpsSight scans using the Black Duck user interface. You can inspect pod modifications made by OpsSight, using `kubectl` or `oc` (with namespace modifiers as needed), with commands like:
+You can view the results of OpsSight scans using the Black Duck user interface. You can inspect pod modifications made by OpsSight, using `kubectl` or `oc` (with namespace modifiers as needed), with commands like:
 
 ```kubectl get pod <pod name> -o yaml -n <namespace>```
 
