@@ -91,7 +91,16 @@ Changing the log level to `debug` and restarting each container will cause them 
 
 Note: If you modify this value, you must restart **all** OpsSight Connector pods.
 
-### Hub Client Timeout of opssight-core container
+#### Polling Interval
+
+For fast annotation of scanned pods/images, you can change OpsSight's polling interval (i.e. the rate at which the Perceiver components talk to Perceptor).  To do this, modify the `AnnotationIntervalSeconds` parameter to the desired amount (i.e. 5 seconds).
+```
+{"PerceptorHost": "opssight-core","PerceptorPort": "3001","AnnotationIntervalSeconds": "30","DumpIntervalMinutes": "30","Port": "3002","LogLevel": "info"}
+```
+
+Note: If you modify this value, you must restart **all** OpsSight Connector pods.
+
+#### Hub Client Timeout of opssight-core container
 
 The default Hub client timeout to talk with the Hub API is _'5 seconds'_.
 
