@@ -17,6 +17,7 @@
 
 ## Configuration
 
+- [[OpsSight Configuration Basics]]
 - [[OpsSight Configuration Parameters]]
 
 ## Usage
