@@ -18,8 +18,6 @@
 ## Configuration
 
 - [[OpsSight Configuration Parameters]]
-- [[Scanning Complex Topologies]]
-- [[Tuning the Polling Interval]]
 
 ## Usage
 
@@ -32,6 +30,10 @@
 - [[Using Metrics for Troubleshooting]]
 - [[Image Starvation]]
 
+## Advanced Topics
+
+- [[Scanning Complex Topologies]]
+
 ## Development
 
 - [[Alternative Deployments]]
@@ -42,4 +44,3 @@
 - [[OpsSight Security Model]]
 - [[Parsing OpsSight Data]]
 - [[Testing an OpsSight Release]]
-
