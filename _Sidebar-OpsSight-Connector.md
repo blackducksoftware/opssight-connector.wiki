@@ -14,6 +14,7 @@
 - [[OpsSight Connector Installation Guide]]
 - [[Pushing OpsSight Images to a Secure Registry]]
 - [[Installing OpsSight Connector from a Secure Registry]]
+- [[Image Registries with Rotating Authentication Tokens]]
 
 ## Configuration
 
