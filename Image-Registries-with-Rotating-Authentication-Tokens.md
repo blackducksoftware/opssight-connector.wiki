@@ -28,6 +28,7 @@ Note: The default credential refresh interval is 60 minutes. To change the defau
 #### Deployment
  
 To install the app, execute the `opssight-cloud-auth-ecr.yaml` using the command:
+
 ```kubectl create -f opssight-cloud-auth-ecr.yaml```
 
 ## GCR setup
@@ -45,4 +46,5 @@ Note: The default credential refresh interval is 60 minutes. To change the defau
 #### Deployment
  
 To install the app, execute the `opssight-cloud-auth-gcr.yaml` using the command:
+
 ```kubectl create -f opssight-cloud-auth-gcr.yaml```
