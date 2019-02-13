@@ -13,7 +13,7 @@ Note: Currently, only Amazon EKS and Google Cloud are supported. For help with o
 Before deploying the OpsSight Cloud Auth in your cluster, make sure that in `opssight` configmap,  there should be an entry for the image registry to be scanned without password token. 
 For e.g.
 ``` 
-"ImageFacade":{"PrivateDockerRegistries":[{"URL":<<IMAGE_REGISTRY>>,"User":"<<USER_NAME>>","Password": ""}]
+"ImageFacade":{"PrivateDockerRegistries":[{"URL":<<IMAGE_REGISTRY>>,"User":"<<USER_NAME>>","Password": ""}]}
 ``` 
 
 ## AWS EKS setup
