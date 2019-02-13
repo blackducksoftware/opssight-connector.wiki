@@ -29,7 +29,7 @@ The command above will create the standard OpsSight Connector installation. Note
 
 ### Secure Registry Installation
 
-Follow the instructions in [[Installing OpsSight Connector from a Secure Registry]] if you wish to pull images from a registry other than Docker Hub. One example would be installing from the Red Hat Container Catalog. (Most users will not need to do this.)
+Follow the instructions in [[Installing OpsSight Connector from a Secure Registry]] if you wish to pull the OpsSight installation images from a registry other than Docker Hub. One example would be installing from the Red Hat Container Catalog. (Most users will not need to do this.)
 
 ### Custom Installation
 
