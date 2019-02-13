@@ -5,9 +5,16 @@ OpsSight Connector contains a component called the "image getter" that is respon
 Synopsys provides an optional component ("OpsSight Cloud Auth") that can be installed that will automatically refresh the rotating token. This component can be found in the following GitHub Repository:
 https://github.com/blackducksoftware/opssight-connector/tree/release-2.2.x/cmd/opssight-cloud-auth
 
-To deploy OpsSight Cloud Auth in your cluster, you must first modify a few values in the appropriate YAML file, then you can invoke it to deploy `docker.io/blackducksoftware/opssight-cloud-auth:2.2.2-RC`. 
+To deploy OpsSight Cloud Auth in your cluster, you must first modify a few values in the appropriate YAML file. 
 
 Note: Currently, only Amazon EKS and Google Cloud are supported. For help with other cloud providers, please contact opssight-info@synopsys.com.
+
+## Pre-requisite
+Before deploying the OpsSight Cloud Auth in your cluster, make sure that in `opssight` configmap,  there should be an entry for the image registry to be scanned without password token. 
+For e.g.
+``` 
+"ImageFacade":{"PrivateDockerRegistries":[{"URL":<<IMAGE_REGISTRY>>,"User":"<<USER_NAME>>","Password": ""}]
+``` 
 
 ## AWS EKS setup
 
