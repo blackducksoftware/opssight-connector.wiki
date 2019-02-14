@@ -86,7 +86,7 @@ This value, which defaults to 1000, specifies the maximum number of total scan r
 
 This value can be used to ensure that OpsSight Connector functions properly in a [CRI-O](https://cri-o.io/) environment. In other words, use this value when your clusters uses an Open Container Initiative (OCI) compatible runtimes rather than Docker runtimes. OpsSight Connector supports CRI-O by leveraging the "[skopeo](https://github.com/containers/skopeo)" container utility. 
 
-To enable CRI-O environment support, set the `imagePullerType` value to `skopeo` in the `ImageFacade` stanza as follows:
+To enable CRI-O environment support, set the `imagePullerType` value to `skopeo` in the `imageFacade` stanza as follows:
 ```
 "imageFacade": {
  "imagePullerType": "skopeo"
@@ -94,6 +94,17 @@ To enable CRI-O environment support, set the `imagePullerType` value to `skopeo`
 ```
 
 For an example of how this is set, consult the `opssight-crio.json` file in the examples directory of this repository.
+
+**internalRegistries**
+
+You can use this configuration setting to allow the OpsSight Connector to pull images from secure registries for scanning. Examples of this would a private Docker registry, or Amazon's Elastic Container Registry (ECR), etc.
+
+To enable pulling images from a private registry, set the `internalRegistries` value in the `imageFacade` stanza as follows:
+```
+      "imageFacade": {
+        "internalRegistries": [{"URL":<<PRIVATE_DOCKER_REGISTRY_URL>>,"User":"<<DOCKER_USER>>","Password":"<<DOCKER_PASSWORD>>"}]
+      }
+```
 
 **hosts**
 
