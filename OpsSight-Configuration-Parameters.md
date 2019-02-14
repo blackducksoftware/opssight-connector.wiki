@@ -114,8 +114,14 @@ If the Hub that OpsSight is using is very performant, this number may be increas
 
 This option may be changed by editing the ConfigMap and restarting the opssight-core pod.
 
-#### OpenShift Internal Docker Registry
+#### Secured Docker Registry
 
-This option only applies to OpenShift clusters.
+OpsSight is able to scan images that live in an secured Docker registry. Examples of this would a private Docker registry, or Amazon's Elastic Container Registry (ECR), etc. This registry must be specified in the `opssight` ConfigMap in order to enable it to pull images from the registry.
 
-OpsSight is able to scan images which live in an OpenShift internal Docker registry.  This registry must be specified in the `opssight-image-getter` ConfigMap in order to enable it to pull images from the registry.
+To enable pulling images from a private registry, set the `PrivateDockerRegistries` value in the `imageFacade` stanza as follows:
+```
+      "imageFacade": {
+        "PrivateDockerRegistries": [{"URL":<<PRIVATE_DOCKER_REGISTRY_URL>>,"User":"<<DOCKER_USER>>","Password":"<<DOCKER_PASSWORD>>"}]
+      }
+```
+
