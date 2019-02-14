@@ -27,6 +27,7 @@
 
 ## Troubleshooting
 
+- [[OpsSight Diagnostics]]
 - [[Common Problems and Solutions]]
 - [[Debugging Image Pull Failures]]
 - [[Using Metrics for Troubleshooting]]
