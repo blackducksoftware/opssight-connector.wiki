@@ -39,7 +39,7 @@ The following values can be configured:
 * [Hub Client Timeout of opssight-core container](#hub-client-timeout-of-opssight-core-container)
 * [Hub Client Timeout of opssight-scanner container](#hub-client-timeout-of-opssight-scanner-container)
 * [Concurrent scan limit](#concurrent-scan-limit)
-* [OpenShift Internal Docker Registry](#openshift-internal-docker-registry)
+* [Secured Docker Registry](#secured-docker-registry)
 
 #### OpsSight namespace filtering
 
