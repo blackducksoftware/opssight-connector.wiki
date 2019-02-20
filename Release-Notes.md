@@ -1,6 +1,6 @@
 ## Version 2.2.2
 *February 2019*
-* Support for Docker-less environments (CRI-O)
+* Support for Docker-less runtime environments (CRI-O)
 * Support for Kubernetes 1.13
 * Support for rotating authentication tokens
 
