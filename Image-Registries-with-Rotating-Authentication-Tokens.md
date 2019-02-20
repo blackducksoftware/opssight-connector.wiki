@@ -1,17 +1,20 @@
 ## Introduction
 
-OpsSight Connector contains a component called the "image getter" that is responsible for extracting images from a container registry so that the images can be scanned. In certain environments access to the default container registry can be protected with a rotating authentication token that is replaced at regular intervals.  For example, in Amazon Elastic Container Services (EKS), the Elastic Container Registry (ECR) leverages tokens that expired by default after every 12 hours.  If the token expires, then when the OpsSight Connector asks the Docker daemon to extract the image, the extraction will fail.
+OpsSight Connector contains a component called the "image getter" that is responsible for extracting images from a container registry so that the images can be scanned. In certain environments, access to the default container registry can be protected with a rotating authentication token that is replaced at regular intervals.  For example, in Amazon Elastic Container Services (EKS), the Elastic Container Registry (ECR) leverages tokens that expired by default after every 12 hours.  If the token expires, then when the OpsSight Connector asks the Docker daemon to extract the image, the extraction will fail.
 
 Synopsys provides an optional component ("OpsSight Cloud Auth") that can be installed that will automatically refresh the rotating token. This component can be found in the following GitHub Repository:
+
 https://github.com/blackducksoftware/opssight-connector/tree/release-2.2.x/cmd/opssight-cloud-auth
 
 To deploy OpsSight Cloud Auth in your cluster, you must first modify a few values in the appropriate YAML file. 
 
 Note: Currently, only Amazon EKS and Google Cloud are supported. For help with other cloud providers, please contact opssight-info@synopsys.com.
 
-## Pre-requisite
-Before deploying the OpsSight Cloud Auth in your cluster, make sure that in `opssight` configmap,  there should be an entry for the image registry to be scanned without password token. 
-For e.g.
+## Prerequisites
+
+Before deploying the OpsSight Cloud Auth in your cluster, ensure that in `opssight` configmap there is an entry for the image registry to be scanned without password token.
+ 
+For example:
 ``` 
 "ImageFacade":{"PrivateDockerRegistries":[{"URL":<<IMAGE_REGISTRY>>,"User":"<<USER_NAME>>","Password": ""}]}
 ``` 
