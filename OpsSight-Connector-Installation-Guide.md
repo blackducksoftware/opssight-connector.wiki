@@ -157,3 +157,22 @@ OpsSight Connector services like Prometheus and opssight-core can be exposed for
 If you did not install a Black Duck instance as part of the OpsSight Connector installation, you should do this now following the [Black Duck Installation Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Black-Duck-Installation-Guide).
 
 Note: Once you install one or more Black Duck servers using Synopsys Operator, OpsSight Connector will load-balance cans to the different Black Duck instances.
+
+## Deleting and Upgrading OpsSight Connector
+
+#### Deleting OpsSight Connector
+
+To delete OpsSight Connector using Synopsys Operator, enter the following command:
+```
+kubectl delete opssights <opssight name>
+```
+
+For more information, refer to the [Synopsys Operator Usage Guide](https://github.com/blackducksoftware/synopsys-operator/wiki/Usage-Guide).
+
+#### Upgrading OpsSight Connector
+
+To upgrade OpsSight Connector:
+
+Delete the old version of OpsSight Connector as previously described, then deploy a new instance as previously described.
+
+It may require several minutes for the upgraded OpsSight Connector to synchronize with its Black Duck instance(s).
