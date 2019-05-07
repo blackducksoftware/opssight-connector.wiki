@@ -4,7 +4,7 @@
 - [[Before You Begin]]
 - [[Overview]]
 - [[Component Architecture]]
-- [[Release Notes]]
+- [Release Notes](https://github.com/blackducksoftware/opssight-connector/releases)
 - [[Contact Us]]
 - [Official Customer Docs](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34242566/OpsSight)
 
