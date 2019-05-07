@@ -1,0 +1,1 @@
+For information about pushing OpsSight images to a secure registry, please see the official Synopsys OpsSight documentation [here](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34406837/Pushing+OpsSight+Images+to+a+Secure+Registry).
