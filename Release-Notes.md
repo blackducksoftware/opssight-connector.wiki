@@ -1,3 +1,10 @@
+## Version 2.2.3
+*May 2019*
+* Add ability to read Black-Duck-instance-specific configuration.
+* Read secure-registry configuration from Kuberentes secrets.
+* Support for Kubernetes version 1.14.
+* Support for OpenShift 3.11.
+
 ## Version 2.2.2
 *February 2019*
 * Support for Docker-less runtime environments ([CRI-O](http://cri-o.io/))
