@@ -1,0 +1,1 @@
+For information on installing OpsSight Connector, please see the official Synopsys OpsSight documentation [here](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34341165/OpsSight+Connector+Installation+Guide).
