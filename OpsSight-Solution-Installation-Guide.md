@@ -1,0 +1,1 @@
+For information on installing all elements of the OpsSight solution, please see the official Synopsys customer documentation [here](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34406790/OpsSight+Installation+Guide).
