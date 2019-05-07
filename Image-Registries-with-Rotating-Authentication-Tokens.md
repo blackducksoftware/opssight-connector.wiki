@@ -1,0 +1,1 @@
+For information on how to use OpsSight with registries with rotating authentication tokens, please see the official Synopsys OpsSight documentation [here](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/68124701/Image+Registries+with+Rotating+Authentication+Tokens).
