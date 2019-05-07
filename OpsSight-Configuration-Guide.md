@@ -1,0 +1,1 @@
+For information on configuring an existing OpsSight deployment, please see the official Synopsys OpsSight documentation [here](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34373997/OpsSight+Configuration+Guide).
