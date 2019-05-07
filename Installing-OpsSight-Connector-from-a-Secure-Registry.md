@@ -1,0 +1,1 @@
+For information about installing OpsSight Connector from a secure registry, please see the official Synopsys OpsSight documentation [here](https://synopsys.atlassian.net/wiki/spaces/BDLM/pages/34341175/Installing+OpsSight+Connector+from+a+Secure+Registry).
